@@ -1,0 +1,38 @@
+{
+  "article_number": 85,
+  "title": "Term of House of Representatives",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Unless dissolved earlier pursuant to this Constitution, the term of the House of Representatives shall be five years.",
+      "textNp": "(१) यस संविधान बमोजिम अगावै बिघटन भएकोमा बाहेक प्रतिनिधि सभाको कार्यकाल पाँच बर्षको हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "Notwithstanding anything contained in clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": ", the term of the House of Representatives may be extended by a Federal Act for a period not exceeding one year in cases where a proclamation or order of a state of emergency is in effect.",
+      "textNp": "(१) मा जुनसुकै कुरा लेखिएको भए तापनि सङटकालीन अवस्थाको घोषणा वा आदेश लागू रहेको अवस्थामा संघीय ऐन बमोजिम प्रतिनिधि सभाको कार्यकाल एक बर्षमा नबढ्ने गरी थप गर्न सकिनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The term of the House of Representatives extended under clause",
+      "textNp": "(३) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "shall ipso facto expire upon the expiry of six months from the date of voidance of the proclamation or order of the state of emergency.",
+      "textNp": "(२) बमोजिम थप गरिएको प्रतिनिधि सभाको कार्यकाल सङटकालीन अवस्थाको घोषणा वा आदेश खारेज भएको मितिले छ महीना पुगेपछि स्वतः समाप्त हुनेछ ।"
+    }
+  ],
+  "part_number": 8,
+  "titleNp": "प्रतिनिधि सभाको कार्यकाल"
+}

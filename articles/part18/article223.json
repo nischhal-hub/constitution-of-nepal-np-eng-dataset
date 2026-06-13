@@ -1,0 +1,94 @@
+{
+  "article_number": 223,
+  "title": "Composition of Municipal Assembly",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Each Municipality shall have a Municipal Assembly.",
+      "textNp": "(१) प्रत्येक नगरपालिकामा एक नगर सभा रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "A Municipal Assembly under clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall consist of the Mayor and the Deputy Mayor of the Municipal Executive, Ward Chairpersons, and four members elected from each Ward and members of the Municipal Executive elected from Dalit or minority communities pursuant to clause",
+      "textNp": "(१) बमोजिमको नगर सभामा नगर कार्यपालिकाका प्रमुख र उपप्रमुख, बडा अध्यक्ष र प्रत्येक बडाबाट निर्वाचित चारजना सदस्य र धारा २१६ को उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "of Article 216.",
+      "textNp": "(४) बमोजिम दलित वा अल्पसंख्यक समुदायबाट निर्वाचित नगर कार्यपालिकाका सदस्य रहनेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "A Municipal Assembly to be formed under clause",
+      "textNp": "(३) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall have representation of at least two women from each Ward.",
+      "textNp": "(१) बमोजिम गठन हुने नगर सभामा प्रत्येक बडाबाट कम्तीमा दुईजना महिलाको प्रतिनिधित्व हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "Each ward of a Municipality shall have a Ward Committee composed of one Ward Chairperson and four members as provided for in the Federal law. Such Ward Chairperson and Ward members shall be elected in accordance with the first past the post electoral system.",
+      "textNp": "(४) संघीय कानून बमोजिम नगरपालिकामा रहने प्रत्येक बडामा बडा अध्यक्ष र चारजना सदस्यहरू रहेको बडा समिति गठन हुनेछ । त्यस्तो बडा अध्यक्ष र बडा सदस्यको निर्वाचन पहिलो हुने निर्वाचित हुने निर्वाचन प्रणाली बमोजिम हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "Every person who has completed the age of eighteen years and whose name is included in the electoral rolls of the Municipality shall have a right to vote as provided for in the Federal law.",
+      "textNp": "(५) अठार वर्ष उमेर पूरा भएको नगरपालिकाको मतदाता नामावलीमा नाम समावेश भएको व्यक्तिलाई संघीय कानून बमोजिम मतदान गर्ने अधिकार हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "A person who has the following qualification shall be qualified to be a candidate for the office of member of the Municipal Assembly:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "being a citizen of Nepal,",
+          "textNp": "(क) नेपाली नागरिक,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "having completed the age of twenty one years,",
+          "textNp": "(ख) एकाइस वर्ष उमेर पूरा भएको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "being his or her name included in the electoral rolls of the Municipality, and",
+          "textNp": "(ग) नगरपालिकाको मतदाता नामावलीमा नाम समावेश भएको, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "not being disqualified by any law.",
+          "textNp": "(घ) कुनै कानूनले अयोग्य नभएको ।"
+        }
+      ],
+      "textNp": "(६) देहायको योग्यता भएको व्यक्ति नगर सभाको सदस्यको पदमा उम्मेदवार हुन योग्य हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "Matters relating to the election to the Municipal Assembly and other matters pertaining thereto shall be as provided for in the Federal law.",
+      "textNp": "(७) नगर सभाको निर्वाचन र तत्सम्बन्धी अन्य व्यवस्था संघीय कानून बमोजिम हुनेछ ।"
+    }
+  ],
+  "part_number": 18,
+  "titleNp": "नगर सभाको गठन"
+}

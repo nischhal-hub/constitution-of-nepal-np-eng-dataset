@@ -1,0 +1,76 @@
+{
+  "article_number": 266,
+  "title": "National Security Council",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be a National Security Council for making recommendation to the Government of Nepal, Council of Ministers for the formulation of a policy on overall national interest, security and defence of Nepal, and for the mobilization and control of the Nepal Army, which shall consist of the following as the Chairperson and members:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "The Prime Minister -Chairperson",
+          "textNp": "(क) प्रधानमन्त्री - अध्यक्ष"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "Minister for Defence, Government of Nepal -Member",
+          "textNp": "(ख) नेपाल सरकारको रक्षा मन्त्री - सदस्य"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "Minister for Home, Government of Nepal -Member",
+          "textNp": "(ग) नेपाल सरकारको गृह मन्त्री - सदस्य"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "Minister for Foreign Affairs, Government of Nepal -Member",
+          "textNp": "(घ) नेपाल सरकारको परराष्ट्र मन्त्री - सदस्य"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "Minister for Finance, Government of Nepal -Member",
+          "textNp": "(ङ) नेपाल सरकारको अर्थ मन्त्री - सदस्य"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "f",
+          "text": "Chief Secretary of Government of Nepal -Member",
+          "textNp": "(च) नेपाल सरकारको मुख्य सचिव - सदस्य"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "g",
+          "text": "Commander-in-Chief, Nepal Army -Member",
+          "textNp": "(छ) प्रधान सेनापति, नेपाली सेना - सदस्य"
+        }
+      ],
+      "textNp": "(१) नेपालको समग्र राष्ट्रिय हित, सुरक्षा र प्रतिरक्षा सम्बन्धी नीति तर्जुमा गर्न तथा नेपाली सेनाको परिचालन वा नियन्त्रण गर्नका लागि नेपाल सरकार, मन्त्रिपरिषदलाई सिफारिस गर्न देहाय बमोजिमका अध्यक्ष र सदस्यहरू रहेको एक राष्ट्रिय सुरक्षा परिषद रहनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The secretary at the Ministry of Defence shall act as the member secretary of the National Security Council.",
+      "textNp": "(२) रक्षा मन्त्रालयको सचिवले राष्ट्रिय सुरक्षा परिषदको सदस्य-सचिव भई काम गर्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The National Security Council shall submit its annual report to the President, and the President shall cause the report to be laid through the Prime Minister before the Federal Parliament.",
+      "textNp": "(३) राष्ट्रिय सुरक्षा परिषद्ले आफ्नो वार्षिक प्रतिवेदन राष्ट्रपति समक्ष पेश गर्नेछ र राष्ट्रपतिले त्यस्तो प्रतिवेदन प्रधानमन्त्री मार्फत संघीय संसद समक्ष पेश गर्न लगाउनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "Other matters relating to the National Security Council shall be as provided by the Federal law.",
+      "textNp": "(४) राष्ट्रिय सुरक्षा परिषद सम्बन्धी अन्य व्यवस्था संघीय कानून बमोजिम हुनेछ।"
+    }
+  ],
+  "part_number": 28,
+  "titleNp": "राष्ट्रिय सुरक्षा परिषद"
+}

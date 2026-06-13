@@ -1,0 +1,34 @@
+{
+  "article_number": 7,
+  "title": "Official language",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The Nepali language in the Devnagari script shall be the official language of Nepal.",
+      "textNp": "(१) देवनागरी लिपिमा लेखिने नेपाली भाषा नेपालको सरकारी कामकाजको भाषा हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "A State may, by a State law, determine one or more than one languages of the nation spoken by a majority of people within the State as its official language",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "s",
+          "text": ", in addition to the Nepali language.",
+          "textNp": "नेपाली भाषाका अतिरिक्त ।"
+        }
+      ],
+      "textNp": "(२) नेपाली भाषाका अतिरिक्त प्रदेशले आफ्नो प्रदेशभित्र बहुसंख्यक जनताले बोल्ने एक वा एकभन्दा बढी अन्य राष्ट्रभाषालाई प्रदेश कानून बमोजिम प्रदेशको सरकारी कामकाजको भाषा निर्धारण गर्न सक्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "Other matters relating to language shall be as decided by the Government of Nepal, on recommendation of the Language Commission.",
+      "textNp": "(३) भाषा सम्बन्धी अन्य कुरा भाषा आयोगको सिफारिसमा नेपाल सरकारले निर्णय गरे बमोजिम हुनेछ ।"
+    }
+  ],
+  "part_number": 1,
+  "titleNp": "सरकारी कामकाजको भाषा"
+}

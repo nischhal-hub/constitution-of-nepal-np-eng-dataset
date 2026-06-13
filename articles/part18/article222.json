@@ -1,0 +1,94 @@
+{
+  "article_number": 222,
+  "title": "Composition of Village Assembly",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Each Village Body shall have a Village Assembly.",
+      "textNp": "(१) प्रत्येक गाउँपालिकामा एक गाउँ सभा रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "A Village Assembly under clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall consist of the Chairperson and Vice-Chairperson of the Village Executive, Ward Chairpersons, and four members elected from each ward and Members of the Village Executive elected from Dalit and minority communities pursuant to clause",
+      "textNp": "(१) बमोजिमको गाउँ सभामा गाउँ कार्यपालिका अध्यक्ष र उपाध्यक्ष, बडा अध्यक्ष र प्रत्येक बडाबाट निर्वाचित चारजना सदस्य र धारा २१४ को उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "of Article 215.",
+      "textNp": "(४) बमोजिम दलित वा अल्पसंख्यक समुदायबाट निर्वाचित गाउँ कार्यपालिकाका सदस्य रहनेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "A Village Assembly to be formed under clause",
+      "textNp": "(३) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall have representation of at least two women from each ward.",
+      "textNp": "(१) बमोजिम गठन हुने गाउँ सभामा प्रत्येक बडाबाट कम्तीमा दुईजना महिलाको प्रतिनिधित्व हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "Each ward of a Village Body under the Federal law shall have a Ward Committee composed of the Ward Chairperson and four members. Such Ward Chairperson and Ward members shall be elected in accordance with the first past the post electoral system.",
+      "textNp": "(४) संघीय कानून बमोजिम गाउँपालिकामा रहने प्रत्येक बडामा बडा अध्यक्ष र चारजना सदस्यहरू रहेको बडा समिति गठन हुनेछ । त्यस्तो बडा अध्यक्ष र बडा सदस्यको निर्वाचन पहिलो हुने निर्वाचित हुने निर्वाचन प्रणाली बमोजिम हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "Every person who has completed the age of eighteen years and whose name is included in the electoral rolls of the Village Body shall have a right to vote as provided for in the Federal law.",
+      "textNp": "(५) अठार वर्ष उमेर पूरा भएको गाउँपालिकाको मतदाता नामावलीमा नाम समावेश भएको व्यक्तिलाई संघीय कानूनमा व्यवस्था भए बमोजिम मतदान गर्ने अधिकार हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "A person who has the following qualification shall be qualified to become a candidate for the office of the Member of the Village Assembly:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "being a citizen of Nepal,",
+          "textNp": "(क) नेपाली नागरिक,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "having completed the age of twenty one years,",
+          "textNp": "(ख) एकाइस वर्ष उमेर पूरा भएको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "being his or her name included in the electoral rolls of the Village Body, and",
+          "textNp": "(ग) गाउँपालिकाको मतदाता नामावलीमा नाम समावेश भएको, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "not being disqualified by any law.",
+          "textNp": "(घ) कुनै कानूनले अयोग्य नभएको ।"
+        }
+      ],
+      "textNp": "(६) देहायको योग्यता भएको व्यक्ति गाउँ सभाको सदस्यको पदमा उम्मेदवार हुन योग्य हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "Matters relating to the election to the Village Assembly and other matters pertaining thereto shall be as provided for in the Federal law.",
+      "textNp": "(७) गाउँ सभाको निर्वाचन र तत्सम्बन्धी अन्य व्यवस्था संघीय कानून बमोजिम हुनेछ ।"
+    }
+  ],
+  "part_number": 18,
+  "titleNp": "गाउँ सभाको गठन"
+}

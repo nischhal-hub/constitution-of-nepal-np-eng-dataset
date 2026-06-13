@@ -1,0 +1,58 @@
+{
+  "article_number": 178,
+  "title": "Qualification for member of State Assembly",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "A person who has the following qualification shall be qualified to become a member of the State Assembly:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "being a citizen of Nepal,",
+          "textNp": "(क) नेपाली नागरिक,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "being a voter of the concerned State,",
+          "textNp": "(ख) सम्बन्धित प्रदेशको मतदाता रहेको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "having completed the age of twenty five years,",
+          "textNp": "(ग) पच्चीस बर्ष उमेर पूरा भएको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "not having been convicted of a criminal offense involving moral turpitude,",
+          "textNp": "(घ) नैतिक पतन देखिने फौजदारी कसूरमा सजाय नपाएको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "not being disqualified by any law, and",
+          "textNp": "(ङ) कुनै कानूनले अयोग्य नभएको, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "f",
+          "text": "not holding any office of profit. Explanation: For the purposes of this clause, \"office of profit\" means any position, other than a political position which is to be filled by election or nomination, for which a remuneration or economic benefit is paid out of a government fund.",
+          "textNp": "(च) कुनै लाभको पदमा बहाल नरहेको।\nस्पष्टीकरण: यस खण्डको प्रयोजनका लागि \"लाभको पद\" भन्नाले निर्बाचन वा मनोनयनद्वारा पूर्ति गरिने राजनीतिक पद बाहेक सरकारी कोषबाट पारिश्रमिक वा आर्थिक सबिधा पाउने अन्य पद सम्झनु पर्छ।"
+        }
+      ],
+      "textNp": "(१) देहायको योग्यता भएको व्यक्ति प्रदेश सभाको सदस्य हुन योग्य हुनेछ:"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "If a person who holds a political office to be filled by way of election, nomination or appointment is elected as a member of the State Assembly under this Part, his or her such office shall ipso facto be vacant with effect from the day on which he or she takes an oath of such office.",
+      "textNp": "(२) निर्बाचन, मनोनयन वा नियुक्ति हुने राजनीतिक पद्मा बहाल रहेको व्यक्ति यस भाग बमोजिम प्रदेश सभाको सदस्य पदमा निर्बाचित भएमा त्यस्तो पदको शपथ ग्रहण गरेको दिनदेखि निजको त्यस्तो पद स्वतः रिक्त हुनेछ।"
+    }
+  ],
+  "part_number": 14,
+  "titleNp": "प्रदेश सभाको सदस्यका लागि योग्यता"
+}

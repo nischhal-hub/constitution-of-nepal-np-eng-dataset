@@ -1,0 +1,76 @@
+{
+  "article_number": 91,
+  "title": "Speaker and Deputy Speaker of House of Representatives",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The members of the House of Representatives shall, not later than fifteen days of the date of holding of the first meeting of the House of Representatives, elect a Speaker and a Deputy Speaker from amongst themselves.",
+      "textNp": "(१) प्रतिनिधि सभाको पहिलो बैठक प्रारम्भ भएको मितिले पन्थ्र दिनभित्र प्रतिनिधि सभाका सदस्यहरूले आफूमध्येवाट प्रतिनिधि सभाको सभामुख र उपसभामुखको निर्वाचन गर्नेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "Election under clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall be so held that there is one woman out of the Speaker and the Deputy Speaker, and the Speaker and the Deputy Speaker of the House of Representatives shall be representatives from different parties. Provided that if there is no representation of more than one party in the House of Representatives or no candidacy is filed by more than one party in spite of representation, nothing shall prevent the members of the same party from being the Speaker and the Deputy Speaker of the House of Representatives.",
+      "textNp": "(१) बमोजिम निर्वाचन गर्दा प्रतिनिधि सभाको सभामुख र उपसभामुख मध्ये एक जना महिला हुने गरी गर्नु पर्नेछ र प्रतिनिधि सभाको सभामुख र उपसभामुख फरक फरक दलको प्रतिनिधि हुनु पर्नेछ । तर प्रतिनिधि सभामा एकभन्दा बढी दलको प्रतिनिधित्व नभएको वा प्रतिनिधित्व भएर पनि उम्मेदबारी नदिएको अवस्थामा एकै दलको सदस्य प्रतिनिधि सभाको सभामुख र उपसभामुख हुन बाधा पर्ने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "If the office of the Speaker or the Deputy Speaker falls vacant, the members of the House of Representatives shall fill the vacancy by electing the Speaker or Deputy Speaker from amongst themselves.",
+      "textNp": "(३) प्रतिनिधि सभाको सभामुख वा उपसभामुखको पद रिक्त भएमा प्रतिनिधि सभाका सदस्यहरूले आफूमध्येवाट प्रतिनिधि सभाको सभामुख र उपसभामुखको निर्वाचन गरी रिक्त स्थानको पूर्ति गर्ने छन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The Deputy Speaker shall, in the absence of the Speaker, chair the House of Representatives.",
+      "textNp": "(४) प्रतिनिधि सभाको सभामुखको अनुपस्थितिमा उपसभामुखले प्रतिनिधि सभाको अध्यक्षता गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "If election to the Speaker and the Deputy Speaker is not held or if both the positions become vacant, the attending member who is by age the senior-most shall chair the meeting of the House of Representatives.",
+      "textNp": "(५) प्रतिनिधि सभाको सभामुख र उपसभामुखको निर्वाचन नभएको वा दुबै पद रिक्त भएको अवस्थामा प्रतिनिधि सभाको बैठकको अध्यक्षता उपस्थित सदस्य मध्ये उमेरको हिसाबले ज्येष्ठ सदस्यले गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "The office of the Speaker or Deputy Speaker of the House of Representatives shall become vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she ceases to be a member of the House of Representatives, Provided that, in the event of dissolution of the House of Representatives, the Speaker and the Deputy Speaker of the House of Representatives holding their respective offices shall continue in office until the previous day of the filing of nominations for another election to the House of Representatives,",
+          "textNp": "(क) निज प्रतिनिधि सभाको सदस्य नरहेमा, तर प्रतिनिधि सभा बिघटन भएको अवस्थामा आफ्नो पदमा बहाल रहेका प्रतिनिधि सभाका सभामुख र उपसभामुख प्रतिनिधि सभाका लागि हुने अर्को निर्वाचनको उम्मेदबारी दाखिल गर्ने अघिल्लो दिनसम्म आफ्नो पदमा बहाल रहनेछन् ।"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if he or she tenders resignation in writing,",
+          "textNp": "(ख) निजले लिखित राजीनामा दिएमा ।"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if a resolution is passed by a majority of two-thirds of the total number of the then members of the House of Representatives that his or her conduct is not compatible with his or her office.",
+          "textNp": "(ग) निजले पद अनुकूल आचरण नगरेको भन्ने प्रस्ताव प्रतिनिधि सभाको तत्काल कायम रहेको सम्पूर्ण सदस्य संख्याको दुई तिहाइ बहुमतबाट पारित भएमा ।"
+        }
+      ],
+      "textNp": "(६) देहायको कुनै अवस्थामा प्रतिनिधि सभाको सभामुख वा उपसभामुखको पद रिक्त हुनेछः-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "The Deputy Speaker shall chair a meeting at which deliberations are to be held on a resolution that the conduct of the Speaker of the House of Representatives is not compatible with his or her office. The Speaker of the House of Representatives may take part and vote in the deliberations on such resolution.",
+      "textNp": "(७) प्रतिनिधि सभाको सभामुखले पद अनुकूलको आचरण नगरेको भन्ने प्रस्ताव उपर छलफल हुने बैठकको अध्यक्षता प्रतिनिधि सभाको उपसभामुखले गर्नेछ । त्यस्तो प्रस्तावको छलफलमा प्रतिनिधि सभाको सभामुखले भाग लिन र मत दिन पाउनेछ ।"
+    }
+  ],
+  "part_number": 8,
+  "titleNp": "प्रतिनिधि सभाको सभामुख र उपसभामुख"
+}

@@ -1,0 +1,2104 @@
+{
+  "title": "Constitution of Nepal",
+  "preamble": {
+    "title": "Preamble",
+    "file": "articles/preamble.json",
+    "titleNp": "प्रस्तावना"
+  },
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "Preliminary",
+      "articles": [
+        {
+          "article_number": 1,
+          "title": "Constitution as the fundamental law",
+          "file": "articles/part1/article1.json",
+          "titleNp": "संविधान मूल कानून"
+        },
+        {
+          "article_number": 2,
+          "title": "Sovereignty and state authority",
+          "file": "articles/part1/article2.json",
+          "titleNp": "सार्वभौमसत्ता र राजकीयसत्ता"
+        },
+        {
+          "article_number": 3,
+          "title": "Nation",
+          "file": "articles/part1/article3.json",
+          "titleNp": "राष्ट्र"
+        },
+        {
+          "article_number": 4,
+          "title": "State of Nepal",
+          "file": "articles/part1/article4.json",
+          "titleNp": "नेपाल राज्य"
+        },
+        {
+          "article_number": 5,
+          "title": "National interest",
+          "file": "articles/part1/article5.json",
+          "titleNp": "राष्ट्रिय हित"
+        },
+        {
+          "article_number": 6,
+          "title": "Languages of the nation",
+          "file": "articles/part1/article6.json",
+          "titleNp": "राष्ट्रभाषा"
+        },
+        {
+          "article_number": 7,
+          "title": "Official language",
+          "file": "articles/part1/article7.json",
+          "titleNp": "सरकारी कामकाजको भाषा"
+        },
+        {
+          "article_number": 8,
+          "title": "National flag",
+          "file": "articles/part1/article8.json",
+          "titleNp": "राष्ट्रिय झण्डा"
+        },
+        {
+          "article_number": 9,
+          "title": "National anthem etc",
+          "file": "articles/part1/article9.json",
+          "titleNp": "राष्ट्रिय गान इत्यादि"
+        }
+      ],
+      "titleNp": "प्रारम्भिक"
+    },
+    {
+      "part_number": 2,
+      "title": "Citizenship",
+      "articles": [
+        {
+          "article_number": 10,
+          "title": "Not to deprive of citizenship",
+          "file": "articles/part2/article10.json",
+          "titleNp": "नागरिकताबाट बञ्चित नगरिने"
+        },
+        {
+          "article_number": 11,
+          "title": "To be citizens of Nepal",
+          "file": "articles/part2/article11.json",
+          "titleNp": "नेपालको नागरिक ठहनें"
+        },
+        {
+          "article_number": 12,
+          "title": "Citizenship with identity of descent and gender",
+          "file": "articles/part2/article12.json",
+          "titleNp": "बंशीय आधार तथा लैङ्किक पहिचान सहितको नागरिकता"
+        },
+        {
+          "article_number": 13,
+          "title": "Acquisition, reacquisition and termination of citizenship",
+          "file": "articles/part2/article13.json",
+          "titleNp": "नागरिकताको प्राप्ति, पुन"
+        },
+        {
+          "article_number": 14,
+          "title": "Power to grant non-resident Nepalese citizenship",
+          "file": "articles/part2/article14.json",
+          "titleNp": "गैरआबासीय नेपाली नागरिकता प्रदान गर्न सकिने"
+        },
+        {
+          "article_number": 15,
+          "title": "Other provisions relating to citizenship of Nepal",
+          "file": "articles/part2/article15.json",
+          "titleNp": "नेपालको नागरिकता सम्बन्धी अन्य व्यवस्था"
+        }
+      ],
+      "titleNp": "नागरिकता"
+    },
+    {
+      "part_number": 3,
+      "title": "Fundamental Rights and Duties",
+      "articles": [
+        {
+          "article_number": 16,
+          "title": "Right to live with dignity",
+          "file": "articles/part3/article16.json",
+          "titleNp": "सम्मानपूर्वक बाँच्न पाउने हक"
+        },
+        {
+          "article_number": 17,
+          "title": "Right to freedom",
+          "file": "articles/part3/article17.json",
+          "titleNp": "स्वतन्त्रताको हक"
+        },
+        {
+          "article_number": 18,
+          "title": "Right to equality",
+          "file": "articles/part3/article18.json",
+          "titleNp": "समानताको हक"
+        },
+        {
+          "article_number": 19,
+          "title": "Right to communication",
+          "file": "articles/part3/article19.json",
+          "titleNp": "सञ्चारको हक"
+        },
+        {
+          "article_number": 20,
+          "title": "Rights relating to justice",
+          "file": "articles/part3/article20.json",
+          "titleNp": "न्याय सम्बन्धी हक"
+        },
+        {
+          "article_number": 21,
+          "title": "Right of victim of crime",
+          "file": "articles/part3/article21.json",
+          "titleNp": "अपराध पीडितको हक"
+        },
+        {
+          "article_number": 22,
+          "title": "Right against torture",
+          "file": "articles/part3/article22.json",
+          "titleNp": "यातना विरुद्धको हक"
+        },
+        {
+          "article_number": 23,
+          "title": "Right against preventive detention",
+          "file": "articles/part3/article23.json",
+          "titleNp": "निबारक नजरबन्द विरुद्धको हक"
+        },
+        {
+          "article_number": 24,
+          "title": "Right against untouchability and discrimination",
+          "file": "articles/part3/article24.json",
+          "titleNp": "छुबाछूत तथा भेदभाव विरुद्धको हक"
+        },
+        {
+          "article_number": 25,
+          "title": "Right relating to property",
+          "file": "articles/part3/article25.json",
+          "titleNp": "सम्पत्तिको हक"
+        },
+        {
+          "article_number": 26,
+          "title": "Right to freedom of religion",
+          "file": "articles/part3/article26.json",
+          "titleNp": "धार्मिक स्वतन्त्रताको हक"
+        },
+        {
+          "article_number": 27,
+          "title": "Right to information",
+          "file": "articles/part3/article27.json",
+          "titleNp": "सूचनाको हक"
+        },
+        {
+          "article_number": 28,
+          "title": "Right to privacy",
+          "file": "articles/part3/article28.json",
+          "titleNp": "गोपनीयताको हक"
+        },
+        {
+          "article_number": 29,
+          "title": "Right against exploitation",
+          "file": "articles/part3/article29.json",
+          "titleNp": "शोषण विरुद्धको हक"
+        },
+        {
+          "article_number": 30,
+          "title": "Right to clean environment",
+          "file": "articles/part3/article30.json",
+          "titleNp": "स्वच्छ बाताबरणको हक"
+        },
+        {
+          "article_number": 31,
+          "title": "Right relating to education",
+          "file": "articles/part3/article31.json",
+          "titleNp": "शिक्षा सम्बन्धी हक"
+        },
+        {
+          "article_number": 32,
+          "title": "Right to language and culture",
+          "file": "articles/part3/article32.json",
+          "titleNp": "भाषा तथा संस्कृतिको हक"
+        },
+        {
+          "article_number": 33,
+          "title": "Right to employment",
+          "file": "articles/part3/article33.json",
+          "titleNp": "रोजगारीको हक"
+        },
+        {
+          "article_number": 34,
+          "title": "Right to labour",
+          "file": "articles/part3/article34.json",
+          "titleNp": "श्रमको हक"
+        },
+        {
+          "article_number": 35,
+          "title": "Right relating to health",
+          "file": "articles/part3/article35.json",
+          "titleNp": "स्वास्थ्य सम्बन्धी हक"
+        },
+        {
+          "article_number": 36,
+          "title": "Right relating to food",
+          "file": "articles/part3/article36.json",
+          "titleNp": "खाद्य सम्बन्धी हक"
+        },
+        {
+          "article_number": 37,
+          "title": "Right to housing",
+          "file": "articles/part3/article37.json",
+          "titleNp": "आवासको हक"
+        },
+        {
+          "article_number": 38,
+          "title": "Rights of women",
+          "file": "articles/part3/article38.json",
+          "titleNp": "महिलाको हक"
+        },
+        {
+          "article_number": 39,
+          "title": "Rights of the child",
+          "file": "articles/part3/article39.json",
+          "titleNp": "बालबालिकाको हक"
+        },
+        {
+          "article_number": 40,
+          "title": "Rights of Dalit",
+          "file": "articles/part3/article40.json",
+          "titleNp": "दलितको हक"
+        },
+        {
+          "article_number": 41,
+          "title": "Rights of senior citizens",
+          "file": "articles/part3/article41.json",
+          "titleNp": "ज्येष्ठ नागरिकको हक"
+        },
+        {
+          "article_number": 42,
+          "title": "Right to social justice",
+          "file": "articles/part3/article42.json",
+          "titleNp": "सामाजिक न्यायको हक"
+        },
+        {
+          "article_number": 43,
+          "title": "Right to social security",
+          "file": "articles/part3/article43.json",
+          "titleNp": "सामाजिक सुरक्षाको हक"
+        },
+        {
+          "article_number": 44,
+          "title": "Rights of the consumer",
+          "file": "articles/part3/article44.json",
+          "titleNp": "उपभोक्ताको हक"
+        },
+        {
+          "article_number": 45,
+          "title": "Right against exile",
+          "file": "articles/part3/article45.json",
+          "titleNp": "देश निकाला बिरुद्धको हक"
+        },
+        {
+          "article_number": 46,
+          "title": "Right to constitutional remedies",
+          "file": "articles/part3/article46.json",
+          "titleNp": "संबैधानिक उपचारको हक"
+        },
+        {
+          "article_number": 47,
+          "title": "Implementation of fundamental rights",
+          "file": "articles/part3/article47.json",
+          "titleNp": "मौलिक हकको कार्यान्वयन"
+        },
+        {
+          "article_number": 48,
+          "title": "Duties of citizens",
+          "file": "articles/part3/article48.json",
+          "titleNp": "नागरिकका कर्तव्य"
+        }
+      ],
+      "titleNp": "मौलिक हक र कर्तव्य"
+    },
+    {
+      "part_number": 4,
+      "title": "Directive Principles, Policies and Obligations of the State",
+      "articles": [
+        {
+          "article_number": 49,
+          "title": "To be guiding principles",
+          "file": "articles/part4/article49.json",
+          "titleNp": "मार्गनिर्देशनका रूपमा रहने"
+        },
+        {
+          "article_number": 50,
+          "title": "Directive principles",
+          "file": "articles/part4/article50.json",
+          "titleNp": "निर्देशक सिद्धान्तहरू"
+        },
+        {
+          "article_number": 51,
+          "title": "Policies of the State",
+          "file": "articles/part4/article51.json",
+          "titleNp": "राज्यका नीतिहरू"
+        },
+        {
+          "article_number": 52,
+          "title": "Obligations of the State",
+          "file": "articles/part4/article52.json",
+          "titleNp": "राज्यको दायित्व"
+        },
+        {
+          "article_number": 53,
+          "title": "To submit report",
+          "file": "articles/part4/article53.json",
+          "titleNp": "प्रतिवेदन पेश गर्ने"
+        },
+        {
+          "article_number": 54,
+          "title": "Provisions relating to monitoring",
+          "file": "articles/part4/article54.json",
+          "titleNp": "अनुगमन सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 55,
+          "title": "Questions not to be raised in court",
+          "file": "articles/part4/article55.json",
+          "titleNp": "अदालतमा प्रश्न उठाउन नसकिने"
+        }
+      ],
+      "titleNp": "राज्यका निर्देशक सिद्धान्त, नीति तथा दायित्व"
+    },
+    {
+      "part_number": 5,
+      "title": "Structure of State and Distribution of State Power",
+      "articles": [
+        {
+          "article_number": 56,
+          "title": "Structure of State",
+          "file": "articles/part5/article56.json",
+          "titleNp": "राज्यको संरचना"
+        },
+        {
+          "article_number": 57,
+          "title": "Distribution of State power",
+          "file": "articles/part5/article57.json",
+          "titleNp": "राज्यशक्तिको बाँडफाँड"
+        },
+        {
+          "article_number": 58,
+          "title": "Residual powers",
+          "file": "articles/part5/article58.json",
+          "titleNp": "अवशिष्ट अधिकार"
+        },
+        {
+          "article_number": 59,
+          "title": "Exercise of financial powers",
+          "file": "articles/part5/article59.json",
+          "titleNp": "आर्थिक अधिकारको प्रयोग"
+        },
+        {
+          "article_number": 60,
+          "title": "Distribution of sources of revenue",
+          "file": "articles/part5/article60.json",
+          "titleNp": "राजस्व स्रोतको बाँडफाँड"
+        }
+      ],
+      "titleNp": "राज्यको संरचना र राज्यशक्तिको बाँडफाँड"
+    },
+    {
+      "part_number": 6,
+      "title": "President and Vice-President",
+      "articles": [
+        {
+          "article_number": 61,
+          "title": "President",
+          "file": "articles/part6/article61.json",
+          "titleNp": "राष्ट्रपति"
+        },
+        {
+          "article_number": 62,
+          "title": "Election of President",
+          "file": "articles/part6/article62.json",
+          "titleNp": "राष्ट्रपतिको निर्वाचन"
+        },
+        {
+          "article_number": 63,
+          "title": "Term of office of President",
+          "file": "articles/part6/article63.json",
+          "titleNp": "राष्ट्रपतिको पदाबधि"
+        },
+        {
+          "article_number": 64,
+          "title": "Qualification for President",
+          "file": "articles/part6/article64.json",
+          "titleNp": "राष्ट्रपतिको योग्यता"
+        },
+        {
+          "article_number": 65,
+          "title": "Vacation of office of President",
+          "file": "articles/part6/article65.json",
+          "titleNp": "राष्ट्रपतिको पद रिक्त हुने अवस्था"
+        },
+        {
+          "article_number": 66,
+          "title": "Functions, duties and powers of President",
+          "file": "articles/part6/article66.json",
+          "titleNp": "राष्ट्रपतिको काम, कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 67,
+          "title": "Vice-President",
+          "file": "articles/part6/article67.json",
+          "titleNp": "उपराष्ट्रपति"
+        },
+        {
+          "article_number": 68,
+          "title": "Vacation of office of Vice-president",
+          "file": "articles/part6/article68.json",
+          "titleNp": "उपराष्ट्रपतिको पद रिक्त हुने अवस्था"
+        },
+        {
+          "article_number": 69,
+          "title": "Other provisions relating to Vice-President",
+          "file": "articles/part6/article69.json",
+          "titleNp": "उपराष्ट्रपति सम्बन्धी अन्य व्यवस्था"
+        },
+        {
+          "article_number": 70,
+          "title": "President and Vice-President to be from different sex or community",
+          "file": "articles/part6/article70.json",
+          "titleNp": "राष्ट्रपति र उपराष्ट्रपति फरक फरक लिङ्ग वा समुदायको हुने"
+        },
+        {
+          "article_number": 71,
+          "title": "Oath by President and Vice-President",
+          "file": "articles/part6/article71.json",
+          "titleNp": "राष्ट्रपति र उपराष्ट्रपतिको शपथ"
+        },
+        {
+          "article_number": 72,
+          "title": "Remuneration and facilities of President and Vice-President",
+          "file": "articles/part6/article72.json",
+          "titleNp": "राष्ट्रपति र उपराष्ट्रपतिको पारिश्रमिक तथा सुविधा"
+        },
+        {
+          "article_number": 73,
+          "title": "Office of President and Vice-President",
+          "file": "articles/part6/article73.json",
+          "titleNp": "राष्ट्रपति र उपराष्ट्रपतिको कार्यालय"
+        }
+      ],
+      "titleNp": "राष्ट्रपति र उपराष्ट्रपति"
+    },
+    {
+      "part_number": 7,
+      "title": "Federal Executive",
+      "articles": [
+        {
+          "article_number": 74,
+          "title": "Form of government",
+          "file": "articles/part7/article74.json",
+          "titleNp": "शासकीय स्वरूप"
+        },
+        {
+          "article_number": 75,
+          "title": "Executive power",
+          "file": "articles/part7/article75.json",
+          "titleNp": "कार्यकारिणी अधिकार"
+        },
+        {
+          "article_number": 76,
+          "title": "Constitution of Council of Ministers",
+          "file": "articles/part7/article76.json",
+          "titleNp": "मन्त्रिपरिषदको गठन"
+        },
+        {
+          "article_number": 77,
+          "title": "Vacation of office of Prime Minister and Minister",
+          "file": "articles/part7/article77.json",
+          "titleNp": "प्रधानमन्त्री तथा मन्त्रीको पद रिक्त हुने अवस्था"
+        },
+        {
+          "article_number": 78,
+          "title": "Non-member of Federal Parliament to be Minister",
+          "file": "articles/part7/article78.json",
+          "titleNp": "संघीय संसदको सदस्य नभएको व्यक्ति मन्त्री हुने"
+        },
+        {
+          "article_number": 79,
+          "title": "Remuneration and other facilities of Prime Minister and Ministers",
+          "file": "articles/part7/article79.json",
+          "titleNp": "प्रधानमन्त्री र मन्त्रीको पारिश्रमिक तथा अन्य सुबिधा"
+        },
+        {
+          "article_number": 80,
+          "title": "Oath",
+          "file": "articles/part7/article80.json",
+          "titleNp": "शपथ"
+        },
+        {
+          "article_number": 81,
+          "title": "To inform President",
+          "file": "articles/part7/article81.json",
+          "titleNp": "राष्ट्रपतिलाई जानकारी दिने"
+        },
+        {
+          "article_number": 82,
+          "title": "Transaction of business of Government of Nepal",
+          "file": "articles/part7/article82.json",
+          "titleNp": "नेपाल सरकारको कार्य सज्चालन"
+        }
+      ],
+      "titleNp": "संघीय कार्यपालिका"
+    },
+    {
+      "part_number": 8,
+      "title": "Federal Legislature",
+      "articles": [
+        {
+          "article_number": 83,
+          "title": "Federal Legislature",
+          "file": "articles/part8/article83.json",
+          "titleNp": "संघीय व्यवस्थापिका"
+        },
+        {
+          "article_number": 84,
+          "title": "Composition of House of Representatives",
+          "file": "articles/part8/article84.json",
+          "titleNp": "प्रतिनिधि सभाको गठन"
+        },
+        {
+          "article_number": 85,
+          "title": "Term of House of Representatives",
+          "file": "articles/part8/article85.json",
+          "titleNp": "प्रतिनिधि सभाको कार्यकाल"
+        },
+        {
+          "article_number": 86,
+          "title": "Composition of National Assembly and term of office of its members",
+          "file": "articles/part8/article86.json",
+          "titleNp": "राष्ट्रिय सभाको गठन र सदस्यहरूको पदाबधि"
+        },
+        {
+          "article_number": 87,
+          "title": "Qualification for member",
+          "file": "articles/part8/article87.json",
+          "titleNp": "सदस्यका लागि योग्यता"
+        },
+        {
+          "article_number": 88,
+          "title": "Oath",
+          "file": "articles/part8/article88.json",
+          "titleNp": "शपथ"
+        },
+        {
+          "article_number": 89,
+          "title": "Vacation of seat",
+          "file": "articles/part8/article89.json",
+          "titleNp": "स्थानको रिक्तता"
+        },
+        {
+          "article_number": 90,
+          "title": "Decision as to disqualification of member",
+          "file": "articles/part8/article90.json",
+          "titleNp": "सदस्यका लागि अयोग्यता सम्बन्धी निर्णय"
+        },
+        {
+          "article_number": 91,
+          "title": "Speaker and Deputy Speaker of House of Representatives",
+          "file": "articles/part8/article91.json",
+          "titleNp": "प्रतिनिधि सभाको सभामुख र उपसभामुख"
+        },
+        {
+          "article_number": 92,
+          "title": "Chairperson and Vice-Chairperson of National Assembly",
+          "file": "articles/part8/article92.json",
+          "titleNp": "राष्ट्रिय सभाको अध्यक्ष र उपाध्यक्ष"
+        },
+        {
+          "article_number": 93,
+          "title": "Summoning and prorogation of session",
+          "file": "articles/part8/article93.json",
+          "titleNp": "अधिवेशनको आव्हान र अन्त्य"
+        },
+        {
+          "article_number": 94,
+          "title": "Quorum",
+          "file": "articles/part8/article94.json",
+          "titleNp": "गणपूरक संख्या"
+        },
+        {
+          "article_number": 95,
+          "title": "Address by President",
+          "file": "articles/part8/article95.json",
+          "titleNp": "राष्ट्रपतिबाट सम्बोधन"
+        },
+        {
+          "article_number": 96,
+          "title": "Deputy Prime Minister, Minister, Minister of State and Assistant Minister entitled to take part in both Houses",
+          "file": "articles/part8/article96.json",
+          "titleNp": "उपप्रधानमन्त्री, मन्त्री, राज्य मन्त्री र सहायक मन्त्रीले दुवै सदनको बैठकमा भाग लिन पाउने"
+        },
+        {
+          "article_number": 97,
+          "title": "Formation of committees",
+          "file": "articles/part8/article97.json",
+          "titleNp": "समितिको गठन"
+        },
+        {
+          "article_number": 98,
+          "title": "Transaction of business in case of vacancy in seat of member",
+          "file": "articles/part8/article98.json",
+          "titleNp": "सदस्यको स्थान रिक्त रहेको अवस्थामा सदनको कार्य सज्चालन"
+        },
+        {
+          "article_number": 99,
+          "title": "Voting",
+          "file": "articles/part8/article99.json",
+          "titleNp": "मतदान"
+        },
+        {
+          "article_number": 100,
+          "title": "Provisions relating to vote of confidence and motion of no-confidence",
+          "file": "articles/part8/article100.json",
+          "titleNp": "विश्वासको मत र अविश्वासको प्रस्ताव सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 101,
+          "title": "Impeachment",
+          "file": "articles/part8/article101.json",
+          "titleNp": "महाभियोग"
+        },
+        {
+          "article_number": 102,
+          "title": "Penalty for unauthorized presence or voting",
+          "file": "articles/part8/article102.json",
+          "titleNp": "अनधिकार उपस्थित भएमा वा मतदान गरेमा सजाय"
+        },
+        {
+          "article_number": 103,
+          "title": "Privileges",
+          "file": "articles/part8/article103.json",
+          "titleNp": "विशेषाधिकार"
+        },
+        {
+          "article_number": 104,
+          "title": "Procedures relating to conduct of business",
+          "file": "articles/part8/article104.json",
+          "titleNp": "कार्य सञ्चालन बिधि"
+        },
+        {
+          "article_number": 105,
+          "title": "Restriction on discussion",
+          "file": "articles/part8/article105.json",
+          "titleNp": "बहसमा बन्देज"
+        },
+        {
+          "article_number": 106,
+          "title": "Secretary General and Secretary of Federal Parliament",
+          "file": "articles/part8/article106.json",
+          "titleNp": "संघीय संसदको महासचिव र सचिव"
+        },
+        {
+          "article_number": 107,
+          "title": "Secretariat of Federal Parliament",
+          "file": "articles/part8/article107.json",
+          "titleNp": "संघीय संसदको सचिवालय"
+        },
+        {
+          "article_number": 108,
+          "title": "Remuneration",
+          "file": "articles/part8/article108.json",
+          "titleNp": "पारिश्रमिक"
+        }
+      ],
+      "titleNp": "संघीय व्यवस्थापिका"
+    },
+    {
+      "part_number": 9,
+      "title": "Federal Legislative Procedures",
+      "articles": [
+        {
+          "article_number": 109,
+          "title": "Legislative powers of Federal Parliament",
+          "file": "articles/part9/article109.json",
+          "titleNp": "संघीय संसदको व्यवस्थापिकीय अधिकार"
+        },
+        {
+          "article_number": 110,
+          "title": "Procedures for introduction of Bills",
+          "file": "articles/part9/article110.json",
+          "titleNp": "विधेयक प्रस्तुत गर्ने विधि"
+        },
+        {
+          "article_number": 111,
+          "title": "Procedures for passage of Bills",
+          "file": "articles/part9/article111.json",
+          "titleNp": "विधेयक पारित गर्ने बिधि"
+        },
+        {
+          "article_number": 112,
+          "title": "Withdrawal of Bills",
+          "file": "articles/part9/article112.json",
+          "titleNp": "विधेयक फिर्ता लिने"
+        },
+        {
+          "article_number": 113,
+          "title": "Assent on Bills",
+          "file": "articles/part9/article113.json",
+          "titleNp": "विधेयकमा प्रमाणीकरण"
+        },
+        {
+          "article_number": 114,
+          "title": "Provisions relating to Ordinance",
+          "file": "articles/part9/article114.json",
+          "titleNp": "अध्यादेश"
+        }
+      ],
+      "titleNp": "संघीय व्यवस्थापन कार्यविधि"
+    },
+    {
+      "part_number": 10,
+      "title": "Federal Financial Procedures",
+      "articles": [
+        {
+          "article_number": 115,
+          "title": "No tax to be levied or loan to be raised",
+          "file": "articles/part10/article115.json",
+          "titleNp": "कर लगाउन वा ऋण लिन नपाइने"
+        },
+        {
+          "article_number": 116,
+          "title": "Federal Consolidated Fund",
+          "file": "articles/part10/article116.json",
+          "titleNp": "संघीय सञ्चित कोष"
+        },
+        {
+          "article_number": 117,
+          "title": "Expenditures from Consolidated Fund or Government Fund",
+          "file": "articles/part10/article117.json",
+          "titleNp": "संघीय सञ्चित कोष वा संघीय सरकारी कोषबाट व्यय"
+        },
+        {
+          "article_number": 118,
+          "title": "Expenditures chargeable on Federal Consolidated Fund",
+          "file": "articles/part10/article118.json",
+          "titleNp": "संघीय सञ्चित कोषमाथि व्ययभार"
+        },
+        {
+          "article_number": 119,
+          "title": "Estimates of revenues and expenditures",
+          "file": "articles/part10/article119.json",
+          "titleNp": "राजस्व र व्ययको अनुमान"
+        },
+        {
+          "article_number": 120,
+          "title": "Appropriation Act",
+          "file": "articles/part10/article120.json",
+          "titleNp": "विनियोजन ऐन"
+        },
+        {
+          "article_number": 121,
+          "title": "Supplementary estimates",
+          "file": "articles/part10/article121.json",
+          "titleNp": "पूरक अनुमान"
+        },
+        {
+          "article_number": 122,
+          "title": "Votes on account",
+          "file": "articles/part10/article122.json",
+          "titleNp": "पेश्की खर्च"
+        },
+        {
+          "article_number": 123,
+          "title": "Votes of credit",
+          "file": "articles/part10/article123.json",
+          "titleNp": "उधारो खर्च"
+        },
+        {
+          "article_number": 124,
+          "title": "Federal contingency fund",
+          "file": "articles/part10/article124.json",
+          "titleNp": "संघीय आकस्मिक कोष"
+        },
+        {
+          "article_number": 125,
+          "title": "Act relating to financial procedures",
+          "file": "articles/part10/article125.json",
+          "titleNp": "आर्थिक कार्यविधि सम्बन्धी ऐन"
+        }
+      ],
+      "titleNp": "संघीय आर्थिक कार्यप्रणाली"
+    },
+    {
+      "part_number": 11,
+      "title": "Judiciary",
+      "articles": [
+        {
+          "article_number": 126,
+          "title": "Courts to exercise powers relating to justice",
+          "file": "articles/part11/article126.json",
+          "titleNp": "न्याय सम्बन्धी अधिकार अदालतबाट प्रयोग हुने"
+        },
+        {
+          "article_number": 127,
+          "title": "Courts",
+          "file": "articles/part11/article127.json",
+          "titleNp": "अदालतहरू"
+        },
+        {
+          "article_number": 128,
+          "title": "Supreme Court",
+          "file": "articles/part11/article128.json",
+          "titleNp": "सर्वोच्च अदालत"
+        },
+        {
+          "article_number": 129,
+          "title": "Appointment and qualification of Chief Justice of Nepal and Judges of Supreme Court",
+          "file": "articles/part11/article129.json",
+          "titleNp": "नेपालको प्रधान न्यायाधीश तथा सर्वोच्च अदालतका न्यायाधीशको नियुक्ति र योग्यता"
+        },
+        {
+          "article_number": 130,
+          "title": "Conditions of service and facilities of Chief Justice and Judges",
+          "file": "articles/part11/article130.json",
+          "titleNp": "प्रधान न्यायाधीश तथा न्यायाधीशको सेबाका शर्त तथा सुबिधा"
+        },
+        {
+          "article_number": 131,
+          "title": "Vacation of office of Chief Justice or Judge of Supreme Court",
+          "file": "articles/part11/article131.json",
+          "titleNp": "प्रधान न्यायाधीश वा सर्वोच्च अदालतको न्यायाधीशको पद रिक्त हुने"
+        },
+        {
+          "article_number": 132,
+          "title": "Chief Justice and Judges of Supreme Court not to be engaged in any other office",
+          "file": "articles/part11/article132.json",
+          "titleNp": "प्रधान न्यायाधीश तथा सर्वोच्च अदालतको न्यायाधीशलाई अन्य कुनै काममा लगाउन नहुने"
+        },
+        {
+          "article_number": 133,
+          "title": "Jurisdiction of Supreme Court",
+          "file": "articles/part11/article133.json",
+          "titleNp": "सर्वोच्च अदालतको अधिकार क्षेत्र"
+        },
+        {
+          "article_number": 134,
+          "title": "Power to transfer of cases",
+          "file": "articles/part11/article134.json",
+          "titleNp": "मुद्दा सार्न सक्ने"
+        },
+        {
+          "article_number": 135,
+          "title": "Not to be engaged in practice of law",
+          "file": "articles/part11/article135.json",
+          "titleNp": "बहस पैरवी गर्न नपाउने"
+        },
+        {
+          "article_number": 136,
+          "title": "Responsibility of Chief Justice",
+          "file": "articles/part11/article136.json",
+          "titleNp": "प्रधान न्यायाधीशको जिम्मेबारी"
+        },
+        {
+          "article_number": 137,
+          "title": "Formation of Constitutional Bench",
+          "file": "articles/part11/article137.json",
+          "titleNp": "संबैधानिक इजलासको गठन"
+        },
+        {
+          "article_number": 138,
+          "title": "Annual report",
+          "file": "articles/part11/article138.json",
+          "titleNp": "वार्षिक प्रतिवेदन"
+        },
+        {
+          "article_number": 139,
+          "title": "High Courts",
+          "file": "articles/part11/article139.json",
+          "titleNp": "उच्च अदालत"
+        },
+        {
+          "article_number": 140,
+          "title": "Appointment and qualification of Chief Judge and Judges of High Court",
+          "file": "articles/part11/article140.json",
+          "titleNp": "उच्च अदालतका मुख्य न्यायाधीश तथा न्यायाधीशको नियुक्ति र योग्यता"
+        },
+        {
+          "article_number": 141,
+          "title": "Conditions of service and facilities of Chief Judge and Judges",
+          "file": "articles/part11/article141.json",
+          "titleNp": "मुख्य न्यायाधीश तथा न्यायाधीशको सेबाका शर्त तथा सुविधा"
+        },
+        {
+          "article_number": 142,
+          "title": "Vacation of office of Chief Judge or Judge",
+          "file": "articles/part11/article142.json",
+          "titleNp": "मुख्य न्यायाधीश वा न्यायाधीशको पद रिक्त हुने"
+        },
+        {
+          "article_number": 143,
+          "title": "Chief Judge and Judges not to be engaged in any other office and provisions relating to transfer",
+          "file": "articles/part11/article143.json",
+          "titleNp": "मुख्य न्यायाधीश तथा न्यायाधीशलाई अन्य कुनै काममा लगाउन नहुने र सरुवा सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 144,
+          "title": "Jurisdiction of High Court",
+          "file": "articles/part11/article144.json",
+          "titleNp": "उच्च अदालतको अधिकार क्षेत्र"
+        },
+        {
+          "article_number": 145,
+          "title": "Power to transfer cases",
+          "file": "articles/part11/article145.json",
+          "titleNp": "मुद्दा सार्न सक्ने"
+        },
+        {
+          "article_number": 146,
+          "title": "To be engaged in practice of law",
+          "file": "articles/part11/article146.json",
+          "titleNp": "बहस पैरवी गर्न पाउने"
+        },
+        {
+          "article_number": 147,
+          "title": "Responsibility of Chief Judge",
+          "file": "articles/part11/article147.json",
+          "titleNp": "मुख्य न्यायाधीशको जिम्मेबारी"
+        },
+        {
+          "article_number": 148,
+          "title": "District Courts",
+          "file": "articles/part11/article148.json",
+          "titleNp": "जिल्ला अदालत"
+        },
+        {
+          "article_number": 149,
+          "title": "Appointment, qualification, remuneration and other conditions of service of Judges of District Courts",
+          "file": "articles/part11/article149.json",
+          "titleNp": "जिल्ला अदालतको न्यायाधीशको नियुक्ति योग्यता तथा पारिश्रमिक र सेबाका अन्य शर्त"
+        },
+        {
+          "article_number": 150,
+          "title": "District Judges not to be engaged in any other office and provisions relating to transfer",
+          "file": "articles/part11/article150.json",
+          "titleNp": "जिल्ला न्यायाधीशलाई अन्य कुनै काममा लगाउन नहुने र सरुवा सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 151,
+          "title": "Jurisdiction of District Court",
+          "file": "articles/part11/article151.json",
+          "titleNp": "जिल्ला अदालतको अधिकार क्षेत्र"
+        },
+        {
+          "article_number": 152,
+          "title": "Specialized courts",
+          "file": "articles/part11/article152.json",
+          "titleNp": "बिशिष्टीकृत अदालत"
+        },
+        {
+          "article_number": 153,
+          "title": "Judicial Council",
+          "file": "articles/part11/article153.json",
+          "titleNp": "न्याय परिषद"
+        },
+        {
+          "article_number": 154,
+          "title": "Judicial Service Commission",
+          "file": "articles/part11/article154.json",
+          "titleNp": "न्याय सेवा आयोग"
+        },
+        {
+          "article_number": 155,
+          "title": "Provisions relating to conditions of service and facilities",
+          "file": "articles/part11/article155.json",
+          "titleNp": "सेबाका शर्त र सुविधा सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 156,
+          "title": "Provisions relating to State Judicial Service Commission",
+          "file": "articles/part11/article156.json",
+          "titleNp": "प्रदेश न्याय सेवा आयोग सम्बन्धी व्यवस्था"
+        }
+      ],
+      "titleNp": "न्यायपालिका"
+    },
+    {
+      "part_number": 12,
+      "title": "Attorney General",
+      "articles": [
+        {
+          "article_number": 157,
+          "title": "Attorney General",
+          "file": "articles/part12/article157.json",
+          "titleNp": "महान्यायाधिबक्ता"
+        },
+        {
+          "article_number": 158,
+          "title": "Functions, duties and powers of Attorney General",
+          "file": "articles/part12/article158.json",
+          "titleNp": "महान्यायाधिबक्ताको काम, कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 159,
+          "title": "Annual report",
+          "file": "articles/part12/article159.json",
+          "titleNp": "वार्षिक प्रतिवेदन"
+        },
+        {
+          "article_number": 160,
+          "title": "Chief Attorney",
+          "file": "articles/part12/article160.json",
+          "titleNp": "मुख्य न्यायाधिवक्ता"
+        },
+        {
+          "article_number": 161,
+          "title": "Provisions relating to conditions of service and facilities",
+          "file": "articles/part12/article161.json",
+          "titleNp": "सेवाका शर्त र सुविधा सम्बन्धी व्यवस्था"
+        }
+      ],
+      "titleNp": "महान्यायाधिबक्ता"
+    },
+    {
+      "part_number": 13,
+      "title": "State Executive",
+      "articles": [
+        {
+          "article_number": 162,
+          "title": "Executive power of State",
+          "file": "articles/part13/article162.json",
+          "titleNp": "प्रदेशको कार्यकारिणी अधिकार"
+        },
+        {
+          "article_number": 163,
+          "title": "Provisions relating to Chief of State",
+          "file": "articles/part13/article163.json",
+          "titleNp": "प्रदेश प्रमुख सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 164,
+          "title": "Qualification for Chief of State",
+          "file": "articles/part13/article164.json",
+          "titleNp": "प्रदेश प्रमुखको योग्यता"
+        },
+        {
+          "article_number": 165,
+          "title": "Vacation of office of Chief of State",
+          "file": "articles/part13/article165.json",
+          "titleNp": "प्रदेश प्रमुखको पद रिक्त हुने अवस्था"
+        },
+        {
+          "article_number": 166,
+          "title": "Functions, duties and powers of Chief of State",
+          "file": "articles/part13/article166.json",
+          "titleNp": "प्रदेश प्रमुखको काम, कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 167,
+          "title": "Oath by Chief of State",
+          "file": "articles/part13/article167.json",
+          "titleNp": "प्रदेश प्रमुखको शपथ"
+        },
+        {
+          "article_number": 168,
+          "title": "Constitution of State Council of Ministers",
+          "file": "articles/part13/article168.json",
+          "titleNp": "प्रदेश मन्त्रिपरिषद्को गठन"
+        },
+        {
+          "article_number": 169,
+          "title": "Vacation of office of Chief Minister and Minister",
+          "file": "articles/part13/article169.json",
+          "titleNp": "मुख्यमन्त्री तथा मन्त्रीको पद रिक्त हुने अवस्था"
+        },
+        {
+          "article_number": 170,
+          "title": "Appointment of non-member of State Assembly as Minister",
+          "file": "articles/part13/article170.json",
+          "titleNp": "प्रदेश सभाको सदस्य नभएको व्यक्ति मन्त्री हुन सक्ने"
+        },
+        {
+          "article_number": 171,
+          "title": "Remuneration and other Facilities of Chief Minister and Minister",
+          "file": "articles/part13/article171.json",
+          "titleNp": "मुख्यमन्त्री र मन्त्रीको पारिश्रमिक तथा अन्य सुविधा"
+        },
+        {
+          "article_number": 172,
+          "title": "Oath",
+          "file": "articles/part13/article172.json",
+          "titleNp": "शपथ"
+        },
+        {
+          "article_number": 173,
+          "title": "To give information to Chief of State",
+          "file": "articles/part13/article173.json",
+          "titleNp": "प्रदेश प्रमुखलाई जानकारी दिने"
+        },
+        {
+          "article_number": 174,
+          "title": "Transaction of business of State Government",
+          "file": "articles/part13/article174.json",
+          "titleNp": "प्रदेश सरकारको कार्य सञ्चालन"
+        }
+      ],
+      "titleNp": "प्रदेश कार्यपालिका"
+    },
+    {
+      "part_number": 14,
+      "title": "State Legislature",
+      "articles": [
+        {
+          "article_number": 175,
+          "title": "State Legislature",
+          "file": "articles/part14/article175.json",
+          "titleNp": "प्रदेश व्यवस्थापिका"
+        },
+        {
+          "article_number": 176,
+          "title": "Composition of State Assembly",
+          "file": "articles/part14/article176.json",
+          "titleNp": "प्रदेश सभाको गठन"
+        },
+        {
+          "article_number": 177,
+          "title": "Term of State Assembly",
+          "file": "articles/part14/article177.json",
+          "titleNp": "प्रदेश सभाको कार्यकाल"
+        },
+        {
+          "article_number": 178,
+          "title": "Qualification for member of State Assembly",
+          "file": "articles/part14/article178.json",
+          "titleNp": "प्रदेश सभाको सदस्यका लागि योग्यता"
+        },
+        {
+          "article_number": 179,
+          "title": "Oath of member of State Assembly",
+          "file": "articles/part14/article179.json",
+          "titleNp": "प्रदेश सभाका सदस्यको शपथ"
+        },
+        {
+          "article_number": 180,
+          "title": "Vacation of seat of member of State Assembly",
+          "file": "articles/part14/article180.json",
+          "titleNp": "प्रदेश सभा सदस्यको स्थान रिक्त हुने"
+        },
+        {
+          "article_number": 181,
+          "title": "Decision as to disqualification of member",
+          "file": "articles/part14/article181.json",
+          "titleNp": "प्रदेश सभा सदस्यको अयोग्यता सम्बन्धी निर्णय"
+        },
+        {
+          "article_number": 182,
+          "title": "Speaker and Deputy Speaker of State Assembly",
+          "file": "articles/part14/article182.json",
+          "titleNp": "प्रदेश सभाको सभामुख र उपसभामुख"
+        },
+        {
+          "article_number": 183,
+          "title": "Summoning and prorogation of session of State Assembly",
+          "file": "articles/part14/article183.json",
+          "titleNp": "प्रदेश सभाको अधिवेशनको आव्हान र अन्त्य"
+        },
+        {
+          "article_number": 184,
+          "title": "Address by Chief of State",
+          "file": "articles/part14/article184.json",
+          "titleNp": "प्रदेश प्रमुखबाट सम्बोधन"
+        },
+        {
+          "article_number": 185,
+          "title": "Quorum of State Assembly",
+          "file": "articles/part14/article185.json",
+          "titleNp": "प्रदेश सभाको गणपूरक संख्या"
+        },
+        {
+          "article_number": 186,
+          "title": "Voting in State Assembly",
+          "file": "articles/part14/article186.json",
+          "titleNp": "प्रदेश सभामा मतदान"
+        },
+        {
+          "article_number": 187,
+          "title": "Privileges of State Assembly",
+          "file": "articles/part14/article187.json",
+          "titleNp": "प्रदेश सभाको विशेषाधिकार"
+        },
+        {
+          "article_number": 188,
+          "title": "Provisions relating to vote of confidence and motion of no-confidence",
+          "file": "articles/part14/article188.json",
+          "titleNp": "विश्वासको मत र अविश्वासको प्रस्ताव सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 189,
+          "title": "Minister, Minister of State and Assistant Minister entitled to take part in meetings of State Assembly",
+          "file": "articles/part14/article189.json",
+          "titleNp": "मन्त्री, राज्यमन्त्री र सहायक मन्त्रीले प्रदेश सभाको बैठकमा भाग लिन पाउने"
+        },
+        {
+          "article_number": 190,
+          "title": "Penalty for unauthorized presence or voting in State Assembly",
+          "file": "articles/part14/article190.json",
+          "titleNp": "प्रदेश सभामा अनधिकार उपस्थित भएमा वा मतदान गरेमा सजाय"
+        },
+        {
+          "article_number": 191,
+          "title": "Restriction on discussion",
+          "file": "articles/part14/article191.json",
+          "titleNp": "बहसमा बन्देज"
+        },
+        {
+          "article_number": 192,
+          "title": "Transaction of business in case of vacancy in seat of member",
+          "file": "articles/part14/article192.json",
+          "titleNp": "सदस्यको स्थान रिक्त रहेको अवस्थामा प्रदेश सभाको कार्य सञ्चालन"
+        },
+        {
+          "article_number": 193,
+          "title": "Power of State Assembly to form committees",
+          "file": "articles/part14/article193.json",
+          "titleNp": "प्रदेश सभाले समिति गठन गर्न सक्ने"
+        },
+        {
+          "article_number": 194,
+          "title": "Procedures relating to conduct of business of State Assembly",
+          "file": "articles/part14/article194.json",
+          "titleNp": "प्रदेश सभाको कार्य सञ्चालन विधि"
+        },
+        {
+          "article_number": 195,
+          "title": "Secretary and Secretariat of State Assembly",
+          "file": "articles/part14/article195.json",
+          "titleNp": "प्रदेश सभाको सचिव र सचिवालय"
+        },
+        {
+          "article_number": 196,
+          "title": "Remuneration",
+          "file": "articles/part14/article196.json",
+          "titleNp": "पारिश्रमिक"
+        }
+      ],
+      "titleNp": "प्रदेश व्यवस्थापिका"
+    },
+    {
+      "part_number": 15,
+      "title": "State Legislative Procedures",
+      "articles": [
+        {
+          "article_number": 197,
+          "title": "Legislative powers of State Assembly",
+          "file": "articles/part15/article197.json",
+          "titleNp": "प्रदेश सभाको व्यवस्थापिकीय अधिकार"
+        },
+        {
+          "article_number": 198,
+          "title": "Procedures for introduction of Bills in State Assembly",
+          "file": "articles/part15/article198.json",
+          "titleNp": "प्रदेश सभामा विधेयक प्रस्तुत गर्ने विधि"
+        },
+        {
+          "article_number": 199,
+          "title": "Procedures for passage of Bills",
+          "file": "articles/part15/article199.json",
+          "titleNp": "विधेयक पारित गर्ने बिधि"
+        },
+        {
+          "article_number": 200,
+          "title": "Withdrawal of Bills",
+          "file": "articles/part15/article200.json",
+          "titleNp": "विधेयक फिर्ता लिन सक्ने"
+        },
+        {
+          "article_number": 201,
+          "title": "Assent on Bills",
+          "file": "articles/part15/article201.json",
+          "titleNp": "विधेयकमा प्रमाणीकरण"
+        },
+        {
+          "article_number": 202,
+          "title": "Ordinance",
+          "file": "articles/part15/article202.json",
+          "titleNp": "अध्यादेश"
+        }
+      ],
+      "titleNp": "प्रदेश व्यवस्थापन कार्यविधि"
+    },
+    {
+      "part_number": 16,
+      "title": "State Financial Procedures",
+      "articles": [
+        {
+          "article_number": 203,
+          "title": "No tax to be levied or loan to be raised",
+          "file": "articles/part16/article203.json",
+          "titleNp": "कर लगाउन वा ऋण लिन नपाइने"
+        },
+        {
+          "article_number": 204,
+          "title": "State Consolidated Fund",
+          "file": "articles/part16/article204.json",
+          "titleNp": "प्रदेश सञ्चित कोष"
+        },
+        {
+          "article_number": 205,
+          "title": "Expenditures from State Consolidated Fund or State Government Fund",
+          "file": "articles/part16/article205.json",
+          "titleNp": "प्रदेश सञ्चित कोष वा प्रदेश सरकारी कोषबाट व्यय"
+        },
+        {
+          "article_number": 206,
+          "title": "Expenditures chargeable on State Consolidated Fund",
+          "file": "articles/part16/article206.json",
+          "titleNp": "प्रदेश सञ्चित कोषमाथि व्ययभार"
+        },
+        {
+          "article_number": 207,
+          "title": "Estimates of revenues and expenditures",
+          "file": "articles/part16/article207.json",
+          "titleNp": "राजस्व र व्ययको अनुमान"
+        },
+        {
+          "article_number": 208,
+          "title": "State Appropriation Act",
+          "file": "articles/part16/article208.json",
+          "titleNp": "प्रदेश विनियोजन ऐन"
+        },
+        {
+          "article_number": 209,
+          "title": "Supplementary estimates",
+          "file": "articles/part16/article209.json",
+          "titleNp": "पूरक अनुमान"
+        },
+        {
+          "article_number": 210,
+          "title": "Votes on Account",
+          "file": "articles/part16/article210.json",
+          "titleNp": "पेश्की खर्च"
+        },
+        {
+          "article_number": 211,
+          "title": "Votes of Credit",
+          "file": "articles/part16/article211.json",
+          "titleNp": "उधारो खर्च"
+        },
+        {
+          "article_number": 212,
+          "title": "State Contingency Fund",
+          "file": "articles/part16/article212.json",
+          "titleNp": "प्रदेश आकस्मिक कोष"
+        },
+        {
+          "article_number": 213,
+          "title": "Act relating to financial procedures",
+          "file": "articles/part16/article213.json",
+          "titleNp": "आर्थिक कार्यविधि सम्बन्धी ऐन"
+        }
+      ],
+      "titleNp": "प्रदेश आर्थिक कार्यप्रणाली"
+    },
+    {
+      "part_number": 17,
+      "title": "Local Executive",
+      "articles": [
+        {
+          "article_number": 214,
+          "title": "Executive power of Local Level",
+          "file": "articles/part17/article214.json",
+          "titleNp": "स्थानीय तहको कार्यकारिणी अधिकार"
+        },
+        {
+          "article_number": 215,
+          "title": "Provisions relating to Chairperson and Vice-Chairperson of Village Executive",
+          "file": "articles/part17/article215.json",
+          "titleNp": "गाउँ कार्यपालिका अध्यक्ष र उपाध्यक्ष सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 216,
+          "title": "Provisions relating to Mayor and Deputy Mayor of Municipal Executive",
+          "file": "articles/part17/article216.json",
+          "titleNp": "नगर कार्यपालिका प्रमुख र उपप्रमुख सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 217,
+          "title": "Judicial Committee",
+          "file": "articles/part17/article217.json",
+          "titleNp": "न्यायिक समिति"
+        },
+        {
+          "article_number": 218,
+          "title": "Conduct of business of Village Executive and Municipal Executive",
+          "file": "articles/part17/article218.json",
+          "titleNp": "गाउँ कार्यपालिका र नगर कार्यपालिकाको कार्य सञ्चालन"
+        },
+        {
+          "article_number": 219,
+          "title": "Other provisions relating to Local Level Executive",
+          "file": "articles/part17/article219.json",
+          "titleNp": "स्थानीय तहको कार्यकारिणी सम्बन्धी अन्य व्यवस्था"
+        },
+        {
+          "article_number": 220,
+          "title": "District Assembly and District Coordination Committee",
+          "file": "articles/part17/article220.json",
+          "titleNp": "जिल्ला सभा र जिल्ला समन्वय समिति"
+        }
+      ],
+      "titleNp": "स्थानीय कार्यपालिका"
+    },
+    {
+      "part_number": 18,
+      "title": "Local Legislature",
+      "articles": [
+        {
+          "article_number": 221,
+          "title": "Legislative powers of Local Level",
+          "file": "articles/part18/article221.json",
+          "titleNp": "स्थानीय तहको व्यवस्थापिकीय अधिकार"
+        },
+        {
+          "article_number": 222,
+          "title": "Composition of Village Assembly",
+          "file": "articles/part18/article222.json",
+          "titleNp": "गाउँ सभाको गठन"
+        },
+        {
+          "article_number": 223,
+          "title": "Composition of Municipal Assembly",
+          "file": "articles/part18/article223.json",
+          "titleNp": "नगर सभाको गठन"
+        },
+        {
+          "article_number": 224,
+          "title": "Chairperson and Vice-Chairperson of Village Assembly and Municipal Assembly",
+          "file": "articles/part18/article224.json",
+          "titleNp": "गाउँ सभा र नगर सभाको अध्यक्ष र उपाध्यक्ष"
+        },
+        {
+          "article_number": 225,
+          "title": "Term of Village Assembly and Municipal Assembly",
+          "file": "articles/part18/article225.json",
+          "titleNp": "गाउँ सभा र नगर सभाको कार्यकाल"
+        },
+        {
+          "article_number": 226,
+          "title": "Powers to make law",
+          "file": "articles/part18/article226.json",
+          "titleNp": "कानून बनाउन सक्ने"
+        },
+        {
+          "article_number": 227,
+          "title": "Other provisions relating to Village Assembly and Municipal Assembly",
+          "file": "articles/part18/article227.json",
+          "titleNp": "गाउँ सभा र नगर सभा सम्बन्धी अन्य व्यवस्था"
+        }
+      ],
+      "titleNp": "स्थानीय व्यवस्थापिका"
+    },
+    {
+      "part_number": 19,
+      "title": "Local Financial Procedures",
+      "articles": [
+        {
+          "article_number": 228,
+          "title": "No tax to be levied or loan to be raised",
+          "file": "articles/part19/article228.json",
+          "titleNp": "कर लगाउन वा ऋण लिन नपाइने"
+        },
+        {
+          "article_number": 229,
+          "title": "Local Consolidated Fund",
+          "file": "articles/part19/article229.json",
+          "titleNp": "स्थानीय सञ्चित कोष"
+        },
+        {
+          "article_number": 230,
+          "title": "Estimates of revenues and expenditures of Village Body and Municipality",
+          "file": "articles/part19/article230.json",
+          "titleNp": "गाउँपालिका र नगरपालिकाको राजस्व र व्ययको अनुमान"
+        }
+      ],
+      "titleNp": "स्थानीय आर्थिक कार्यप्रणाली"
+    },
+    {
+      "part_number": 20,
+      "title": "Interrelations between Federation, State and Local Level",
+      "articles": [
+        {
+          "article_number": 231,
+          "title": "Legislative interrelations between Federation and States",
+          "file": "articles/part20/article231.json",
+          "titleNp": "संघ र प्रदेश बीचको व्यवस्थापिकीय अन्तरसम्बन्ध"
+        },
+        {
+          "article_number": 232,
+          "title": "Relations between Federation, State and Local level",
+          "file": "articles/part20/article232.json",
+          "titleNp": "संघ, प्रदेश र स्थानीय तह बीचको सम्बन्ध"
+        },
+        {
+          "article_number": 233,
+          "title": "Relations between States",
+          "file": "articles/part20/article233.json",
+          "titleNp": "प्रदेश-प्रदेश बीचको सम्बन्ध"
+        },
+        {
+          "article_number": 234,
+          "title": "Inter-State Council",
+          "file": "articles/part20/article234.json",
+          "titleNp": "अन्तर प्रदेश परिषद"
+        },
+        {
+          "article_number": 235,
+          "title": "Coordination between Federation, State and Local Level",
+          "file": "articles/part20/article235.json",
+          "titleNp": "संघ, प्रदेश र स्थानीय तह बीचको समन्वय"
+        },
+        {
+          "article_number": 236,
+          "title": "Inter-State trade",
+          "file": "articles/part20/article236.json",
+          "titleNp": "अन्तर प्रदेश व्यापार"
+        },
+        {
+          "article_number": 237,
+          "title": "Not to affect jurisdiction of Constitutional Bench of Supreme Court",
+          "file": "articles/part20/article237.json",
+          "titleNp": "सर्वोच्च अदालतको संबैधानिक इजलासको अधिकार क्षेत्रमा असर नपनें"
+        }
+      ],
+      "titleNp": "संघ, प्रदेश र स्थानीय तह बीच अन्तरसम्बन्ध"
+    },
+    {
+      "part_number": 21,
+      "title": "Commission for the Investigation of Abuse of Authority",
+      "articles": [
+        {
+          "article_number": 238,
+          "title": "Commission for the Investigation of Abuse of Authority",
+          "file": "articles/part21/article238.json",
+          "titleNp": "अख्तियार दुरुपयोग अनुसन्धान आयोग"
+        },
+        {
+          "article_number": 239,
+          "title": "Functions, duties and powers of the Commission for the Investigation of Abuse of Authority",
+          "file": "articles/part21/article239.json",
+          "titleNp": "अख्तियार दुरुपयोग अनुसन्धान आयोगको काम, कर्तव्य र अधिकार"
+        }
+      ],
+      "titleNp": "अख्तियार दुरुपयोग अनुसन्धान आयोग"
+    },
+    {
+      "part_number": 22,
+      "title": "Auditor General",
+      "articles": [
+        {
+          "article_number": 240,
+          "title": "Auditor General",
+          "file": "articles/part22/article240.json",
+          "titleNp": "महालेखा परीक्षक"
+        },
+        {
+          "article_number": 241,
+          "title": "Functions, duties and powers of Auditor-General",
+          "file": "articles/part22/article241.json",
+          "titleNp": "महालेखा परीक्षकको काम, कर्तव्य र अधिकार"
+        }
+      ],
+      "titleNp": "महालेखा परीक्षक"
+    },
+    {
+      "part_number": 23,
+      "title": "Public Service Commission",
+      "articles": [
+        {
+          "article_number": 242,
+          "title": "Public Service Commission",
+          "file": "articles/part23/article242.json",
+          "titleNp": "लोक सेवा आयोग"
+        },
+        {
+          "article_number": 243,
+          "title": "Functions, duties and powers of the Public Service Commission",
+          "file": "articles/part23/article243.json",
+          "titleNp": "लोक सेवा आयोगको काम कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 244,
+          "title": "Provisions relating to State Public Service Commission",
+          "file": "articles/part23/article244.json",
+          "titleNp": "प्रदेश लोक सेवा आयोग सम्बन्धी व्यवस्था"
+        }
+      ],
+      "titleNp": "लोक सेवा आयोग"
+    },
+    {
+      "part_number": 24,
+      "title": "Election Commission",
+      "articles": [
+        {
+          "article_number": 245,
+          "title": "Election Commission",
+          "file": "articles/part24/article245.json",
+          "titleNp": "निर्वाचन आयोग"
+        },
+        {
+          "article_number": 246,
+          "title": "Functions, duties and powers of the Election Commission",
+          "file": "articles/part24/article246.json",
+          "titleNp": "निर्वाचन आयोगको काम, कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 247,
+          "title": "To provide necessary assistance to Election Commission",
+          "file": "articles/part24/article247.json",
+          "titleNp": "आवश्यक सहयोग गर्नु पर्ने"
+        }
+      ],
+      "titleNp": "निर्वाचन आयोग"
+    },
+    {
+      "part_number": 25,
+      "title": "National Human Rights Commission",
+      "articles": [
+        {
+          "article_number": 248,
+          "title": "National Human Rights Commission",
+          "file": "articles/part25/article248.json",
+          "titleNp": "राष्ट्रिय मानव अधिकार आयोग"
+        },
+        {
+          "article_number": 249,
+          "title": "Functions, duties and powers of National Human Rights Commission",
+          "file": "articles/part25/article249.json",
+          "titleNp": "राष्ट्रिय मानव अधिकार आयोगको काम, कर्तव्य र अधिकार"
+        }
+      ],
+      "titleNp": "राष्ट्रिय मानव अधिकार आयोग"
+    },
+    {
+      "part_number": 26,
+      "title": "National Natural Resources and Fiscal Commission",
+      "articles": [
+        {
+          "article_number": 250,
+          "title": "National Natural Resources and Fiscal Commission",
+          "file": "articles/part26/article250.json",
+          "titleNp": "राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग"
+        },
+        {
+          "article_number": 251,
+          "title": "Functions, duties and powers of National Natural Resources and Fiscal Commission",
+          "file": "articles/part26/article251.json",
+          "titleNp": "राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोगको काम, कर्तव्य र अधिकार"
+        }
+      ],
+      "titleNp": "राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग"
+    },
+    {
+      "part_number": 27,
+      "title": "Other Commissions",
+      "articles": [
+        {
+          "article_number": 252,
+          "title": "National Women Commission",
+          "file": "articles/part27/article252.json",
+          "titleNp": "राष्ट्रिय महिला आयोग"
+        },
+        {
+          "article_number": 253,
+          "title": "Functions, duties and powers of National Women Commission",
+          "file": "articles/part27/article253.json",
+          "titleNp": "राष्ट्रिय महिला आयोगको काम, कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 254,
+          "title": "Powers to establish offices in States",
+          "file": "articles/part27/article254.json",
+          "titleNp": "प्रदेशमा कार्यालय स्थापना गर्न सक्ने"
+        },
+        {
+          "article_number": 255,
+          "title": "National Dalit Commission",
+          "file": "articles/part27/article255.json",
+          "titleNp": "राष्ट्रिय दलित आयोग"
+        },
+        {
+          "article_number": 256,
+          "title": "Functions, duties and powers of National Dalit Commission",
+          "file": "articles/part27/article256.json",
+          "titleNp": "राष्ट्रिय दलित आयोगको काम, कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 257,
+          "title": "Powers to establish offices in States",
+          "file": "articles/part27/article257.json",
+          "titleNp": "प्रदेशमा कार्यालय स्थापना गर्न सक्ने"
+        },
+        {
+          "article_number": 258,
+          "title": "National Inclusion Commission",
+          "file": "articles/part27/article258.json",
+          "titleNp": "राष्ट्रिय समावेशी आयोग"
+        },
+        {
+          "article_number": 259,
+          "title": "Functions, duties and powers of National Inclusion Commission",
+          "file": "articles/part27/article259.json",
+          "titleNp": "राष्ट्रिय समावेशी आयोगको काम, कर्तव्य र अधिकार"
+        },
+        {
+          "article_number": 260,
+          "title": "Powers to establish offices in States",
+          "file": "articles/part27/article260.json",
+          "titleNp": "प्रदेशमा कार्यालय स्थापना गर्न सक्ने"
+        },
+        {
+          "article_number": 261,
+          "title": "Indigenous Nationalities Commission",
+          "file": "articles/part27/article261.json",
+          "titleNp": "आदिबासी जनजाति आयोग"
+        },
+        {
+          "article_number": 262,
+          "title": "Madhesi Commission",
+          "file": "articles/part27/article262.json",
+          "titleNp": "मधेशी आयोग"
+        },
+        {
+          "article_number": 263,
+          "title": "Tharu Commission",
+          "file": "articles/part27/article263.json",
+          "titleNp": "थारू आयोग"
+        },
+        {
+          "article_number": 264,
+          "title": "Muslim Commission",
+          "file": "articles/part27/article264.json",
+          "titleNp": "मुस्लिम आयोग"
+        },
+        {
+          "article_number": 265,
+          "title": "Review of Commissions",
+          "file": "articles/part27/article265.json",
+          "titleNp": "आयोगको पुनरावलोकन"
+        }
+      ],
+      "titleNp": "अन्य आयोगहरू"
+    },
+    {
+      "part_number": 28,
+      "title": "Provisions Relating to National Security",
+      "articles": [
+        {
+          "article_number": 266,
+          "title": "National Security Council",
+          "file": "articles/part28/article266.json",
+          "titleNp": "राष्ट्रिय सुरक्षा परिषद"
+        },
+        {
+          "article_number": 267,
+          "title": "Provisions relating to Nepal Army",
+          "file": "articles/part28/article267.json",
+          "titleNp": "नेपाली सेना सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 268,
+          "title": "Provisions Relating to Nepal Police, Armed Police Force, Nepal and National Investigation Department",
+          "file": "articles/part28/article268.json",
+          "titleNp": "नेपाल प्रहरी, सशस्त्र प्रहरी बल, नेपाल र राष्ट्रिय अनुसन्धान सङ्गठन सम्बन्धी व्यवस्था"
+        }
+      ],
+      "titleNp": "राष्ट्रिय सुरक्षा सम्बन्धी व्यवस्था"
+    },
+    {
+      "part_number": 29,
+      "title": "Provisions Relating to Political Parties",
+      "articles": [
+        {
+          "article_number": 269,
+          "title": "Formation, registration and operation of political parties",
+          "file": "articles/part29/article269.json",
+          "titleNp": "राजनीतिक दलको गठन, दर्ता र सञ्चालन"
+        },
+        {
+          "article_number": 270,
+          "title": "Prohibition on imposition of restrictions on political parties",
+          "file": "articles/part29/article270.json",
+          "titleNp": "राजनीतिक दललाई प्रतिबन्ध लगाउन बन्देज"
+        },
+        {
+          "article_number": 271,
+          "title": "Registration required for securing recognition for the purpose of contesting elections as political party",
+          "file": "articles/part29/article271.json",
+          "titleNp": "राजनीतिक दलको रूपमा निर्वाचनका लागि मान्यता प्राप्त गर्न दर्ता गराउनु पर्ने"
+        },
+        {
+          "article_number": 272,
+          "title": "Other provisions relating to political parties",
+          "file": "articles/part29/article272.json",
+          "titleNp": "राजनीतिक दल सम्बन्धी अन्य व्यवस्था"
+        }
+      ],
+      "titleNp": "राजनीतिक दल सम्बन्धी व्यवस्था"
+    },
+    {
+      "part_number": 30,
+      "title": "Emergency Power",
+      "articles": [
+        {
+          "article_number": 273,
+          "title": "Emergency power",
+          "file": "articles/part30/article273.json",
+          "titleNp": "सङटकालीन व्यवस्था"
+        }
+      ],
+      "titleNp": "सङटकालीन अधिकार"
+    },
+    {
+      "part_number": 31,
+      "title": "Amendment to the Constitution",
+      "articles": [
+        {
+          "article_number": 274,
+          "title": "Amendment to Constitution",
+          "file": "articles/part31/article274.json",
+          "titleNp": "संविधान संशोधन"
+        }
+      ],
+      "titleNp": "संविधान संशोधन"
+    },
+    {
+      "part_number": 32,
+      "title": "Miscellaneous",
+      "articles": [
+        {
+          "article_number": 275,
+          "title": "Provisions relating to referendum",
+          "file": "articles/part32/article275.json",
+          "titleNp": "जनमत सङ्ग्रह सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 276,
+          "title": "Pardons",
+          "file": "articles/part32/article276.json",
+          "titleNp": "माफ़ी"
+        },
+        {
+          "article_number": 277,
+          "title": "Titles, honours and decorations",
+          "file": "articles/part32/article277.json",
+          "titleNp": "उपाधि, सम्मान र विभूषण"
+        },
+        {
+          "article_number": 278,
+          "title": "Power to make treaties",
+          "file": "articles/part32/article278.json",
+          "titleNp": "सन्धि सम्पन्न गर्ने अधिकार"
+        },
+        {
+          "article_number": 279,
+          "title": "Ratification of, accession to, acceptance of, or approval of, treaties or agreements",
+          "file": "articles/part32/article279.json",
+          "titleNp": "सन्धि वा सम्झौताको अनुमोदन, सम्मिलन, स्वीकृति वा समर्थन"
+        },
+        {
+          "article_number": 280,
+          "title": "Special provision relating to discharge of functions of President",
+          "file": "articles/part32/article280.json",
+          "titleNp": "राष्ट्रपतिको कार्य गर्ने सम्बन्धी विशेष व्यवस्था"
+        },
+        {
+          "article_number": 281,
+          "title": "Appraisal and review of special rights",
+          "file": "articles/part32/article281.json",
+          "titleNp": "विशेष अधिकारको समीक्षा तथा पुनरावलोकन"
+        },
+        {
+          "article_number": 282,
+          "title": "Ambassadors and special emissaries",
+          "file": "articles/part32/article282.json",
+          "titleNp": "राजदूत र विशेष प्रतिनिधि"
+        },
+        {
+          "article_number": 283,
+          "title": "Appointments to be made in accordance with inclusive principle",
+          "file": "articles/part32/article283.json",
+          "titleNp": "समावेशी सिद्धान्त बमोजिम नियुक्ति गर्नु पर्ने"
+        },
+        {
+          "article_number": 284,
+          "title": "Provisions relating to Constitutional Council",
+          "file": "articles/part32/article284.json",
+          "titleNp": "संबंधानिक परिषद सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 285,
+          "title": "Constitution of government service",
+          "file": "articles/part32/article285.json",
+          "titleNp": "सरकारी सेबाको गटन"
+        },
+        {
+          "article_number": 286,
+          "title": "Election Constituency Delimitation Commission",
+          "file": "articles/part32/article286.json",
+          "titleNp": "निर्बांचन क्षेत्र निर्धारण आयोग"
+        },
+        {
+          "article_number": 287,
+          "title": "Language Commission",
+          "file": "articles/part32/article287.json",
+          "titleNp": "भाषा आयोग"
+        },
+        {
+          "article_number": 288,
+          "title": "Capital",
+          "file": "articles/part32/article288.json",
+          "titleNp": "राजधानी"
+        },
+        {
+          "article_number": 289,
+          "title": "Special provision relating to citizenship of officials",
+          "file": "articles/part32/article289.json",
+          "titleNp": "पदाधिकारीको नागरिकता सम्बन्धी विशेष व्यवस्था"
+        },
+        {
+          "article_number": 290,
+          "title": "Provisions relating to Guthi (trusts)",
+          "file": "articles/part32/article290.json",
+          "titleNp": "गुठी सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 291,
+          "title": "Not to be qualified for appointment",
+          "file": "articles/part32/article291.json",
+          "titleNp": "नियुक्तिका लागि योग्य नहुने"
+        },
+        {
+          "article_number": 292,
+          "title": "Provisions relating to parliamentary hearings",
+          "file": "articles/part32/article292.json",
+          "titleNp": "संसदीय सुनुवाई सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 293,
+          "title": "Monitoring of functioning of Constitutional Bodies",
+          "file": "articles/part32/article293.json",
+          "titleNp": "संबैधानिक निकायको काम कारबाहीको अनुगमन"
+        },
+        {
+          "article_number": 294,
+          "title": "Annual reports of Constitutional Bodies",
+          "file": "articles/part32/article294.json",
+          "titleNp": "संबैधानिक निकायको बार्षिक प्रतिवेदन"
+        }
+      ],
+      "titleNp": "विविध"
+    },
+    {
+      "part_number": 33,
+      "title": "Transitional Provisions",
+      "articles": [
+        {
+          "article_number": 295,
+          "title": "Constitution of Federal Commission",
+          "file": "articles/part33/article295.json",
+          "titleNp": "संघीय आयोगको गटन"
+        },
+        {
+          "article_number": 296,
+          "title": "Constituent Assembly to be converted into Legislature-Parliament",
+          "file": "articles/part33/article296.json",
+          "titleNp": "संविधान सभा व्यवस्थापिका-संसदमा रूपान्तरण हुने"
+        },
+        {
+          "article_number": 297,
+          "title": "Provisions relating to the President and the Vice-President",
+          "file": "articles/part33/article297.json",
+          "titleNp": "राष्ट्रपति र उपराष्ट्रपति सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 298,
+          "title": "Provisions relating to formation of Council of Ministers",
+          "file": "articles/part33/article298.json",
+          "titleNp": "मन्त्रिपरिषदको गठन सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 299,
+          "title": "Provisions relating to Speaker and Deputy Speaker",
+          "file": "articles/part33/article299.json",
+          "titleNp": "सभामुख र उपसभामुख सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 300,
+          "title": "Provisions relating to Judiciary",
+          "file": "articles/part33/article300.json",
+          "titleNp": "न्यायपालिका सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 301,
+          "title": "Provisions relating to Constitutional Bodies and officials thereof",
+          "file": "articles/part33/article301.json",
+          "titleNp": "संवैधानिक निकाय र पदाधिकारी सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 302,
+          "title": "Formation and operation of government services at State and Local levels",
+          "file": "articles/part33/article302.json",
+          "titleNp": "प्रदेश र स्थानीय तहमा सरकारी सेवाहरूको गठन र सञ्चालन"
+        },
+        {
+          "article_number": 303,
+          "title": "Provisions relating to Local Bodies",
+          "file": "articles/part33/article303.json",
+          "titleNp": "स्थानीय निकाय सम्बन्धी व्यवस्था"
+        },
+        {
+          "article_number": 304,
+          "title": "Existing laws to remain in force",
+          "file": "articles/part33/article304.json",
+          "titleNp": "वर्तमान कानून लागू रहने"
+        },
+        {
+          "article_number": 305,
+          "title": "Power to remove difficulties",
+          "file": "articles/part33/article305.json",
+          "titleNp": "बाधा अड्काउ फुकाउने अधिकार"
+        }
+      ],
+      "titleNp": "संक्रमणकालीन व्यवस्था"
+    },
+    {
+      "part_number": 34,
+      "title": "Definitions and Interpretations",
+      "articles": [
+        {
+          "article_number": 306,
+          "title": "Definitions and interpretations",
+          "file": "articles/part34/article306.json",
+          "titleNp": "परिभाषा र व्याख्या"
+        }
+      ],
+      "titleNp": "परिभाषा र व्याख्या"
+    },
+    {
+      "part_number": 35,
+      "title": "Short Title, Commencement and Repeal",
+      "articles": [
+        {
+          "article_number": 307,
+          "title": "Short title and commencement",
+          "file": "articles/part35/article307.json",
+          "titleNp": "संक्षिप्त नाम र प्रारम्भ"
+        },
+        {
+          "article_number": 308,
+          "title": "Repeal",
+          "file": "articles/part35/article308.json",
+          "titleNp": "खारेजी"
+        }
+      ],
+      "titleNp": "संक्षिप्त नाम, प्रारम्भ र खारेजी"
+    }
+  ],
+  "titleNp": "नेपालको संविधान"
+}

@@ -1,0 +1,102 @@
+{
+  "article_number": 220,
+  "title": "District Assembly and District Coordination Committee",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be a District Assembly to make coordination between the Village Bodies and Municipalities within the district.",
+      "textNp": "(१) जिल्ला भित्रका गाउँपालिका र नगरपालिकाहरू बीच समन्वय गर्न एक जिल्ला सभा रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The District Assembly shall consist of Chairpersons and Vice- Chairpersons of Village Executives, and Mayors and Deputy Mayors of Municipal Executives within the district. The first meeting of the District Assembly shall be held no later than thirty days of the date of final results of the election to the Village Assemblies and the Municipal Assemblies.",
+      "textNp": "(२) जिल्ला सभामा जिल्ला भित्रका गाउँ कार्यपालिका अध्यक्ष र उपाध्यक्ष तथा नगर कार्यपालिका प्रमुख र उपप्रमुख सदस्य रहनेछन् । गाउँ सभा र नगर सभाको निर्वाचनको अन्तिम परिणाम प्राप्त भएको मितिले तीस दिनभित्र जिल्ला सभाको पहिलो बैठक बस्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The District Assembly shall elect the District Coordination Committee consisting of a maximum of nine Members including one Chief, one Deputy Chief, at least three women and at least one Dalit or minority. The District Coordination Committee shall discharge all functions required to be discharged by the District Assembly.",
+      "textNp": "(३) जिल्ला सभाले एक जना प्रमुख, एक जना उपप्रमुख, कम्तीमा तीन जना महिला र कम्तीमा एक जना दलित वा अल्पसंख्यक सहित बढीमा नौ जना सदस्य रहेको जिल्ला समन्वय समितिको निर्वाचन गर्नेछ । जिल्ला समन्वय समितिले जिल्ला सभाको तर्फबाट गर्नु पर्ने सम्पूर्ण कार्य सम्पादन गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "A Member of a Village Assembly or Municipal Assembly within the concerned district shall be eligible to be a candidate for the office of Chief, Deputy Chief or Member of the District Coordination Committee. If elected to the office of Chief, Deputy Chief or Member of the District Coordination Committee, his or her office of Member of Village Assembly or of Municipal Assembly shall ipso facto lapse.",
+      "textNp": "(४) सम्बन्धित जिल्लाभित्रको गाउँ सभा वा नगर सभाको सदस्य जिल्ला समन्वय समितिको प्रमुख, उपप्रमुख वा सदस्य पदको उम्मेदवार हुन योग्य हुनेछ । जिल्ला समन्वय समितिको प्रमुख, उपप्रमुख वा सदस्यको पदमा निर्वाचित भएमा त्यस्तो व्यक्तिको गाउँ सभा वा नगर सभाको सदस्य पद स्वतः रिक्त हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "The term of office of the Chief, Deputy Chief and member of the District Coordination Committee shall be five years after the date of being elected.",
+      "textNp": "(५) जिल्ला समन्वय समितिको प्रमुख, उपप्रमुख र सदस्यको पदावधि निर्वाचित भएको मितिले पाँच वर्षको हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "The office of the Chief, Deputy Chief and member of the District Coordination Committee shall become vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if the Chief tenders resignation in writing before the Deputy Chief, and if the Deputy Chief or member tenders resignation in writing before the Chief,",
+          "textNp": "(क) प्रमुखले उपप्रमुख समक्ष र उपप्रमुख वा सदस्यले प्रमुख समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if his or her term of office expires,",
+          "textNp": "(ख) निजको पदावधि समाप्त भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if he or she dies.",
+          "textNp": "(ग) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(६) देहायको कुनै अवस्थामा जिल्ला समन्वय समितिको प्रमुख, उपप्रमुख वा सदस्यको पद रिक्त हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "The functions, duties and powers of the District Assembly shall be as follows:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "to make coordination between the Village Bodies and Municipalities within the district,",
+          "textNp": "(क) जिल्लाभित्रका गाउँपालिका र नगरपालिका बीच समन्वय गर्ने,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "to monitor development and construction works to make balance of such works,",
+          "textNp": "(ख) विकास तथा निर्माण सम्बन्धी कार्यमा सन्तुलन कायम गर्न सोको अनुगमन गर्ने,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "to make coordination between the Federal and the State Government offices and Village Bodies and Municipalities in the district,",
+          "textNp": "(ग) जिल्लामा रहने संघीय र प्रदेश सरकारी कार्यालय र गाउँपालिका र नगरपालिका बीच समन्वय गर्ने,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "to perform other functions as provided for in the State law.",
+          "textNp": "(घ) प्रदेश कानून बमोजिमका अन्य कार्यहरू गर्ने ।"
+        }
+      ],
+      "textNp": "(७) जिल्ला सभाको काम, कर्तव्य र अधिकार देहाय बमोजिम हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": "Provisions relating to the conduct of the District Assembly, facilities of Members of the District Coordination Committee and other matters relating to the District Assembly shall be as provided for in the State law. Part-18 Local Legislature",
+      "textNp": "(८) जिल्ला सभाको सञ्चालन, जिल्ला समन्वय समितिका सदस्यले पाउने सुविधा तथा जिल्ला सभा सम्बन्धी अन्य व्यवस्था प्रदेश कानून बमोजिम हुनेछ ।\n\nभाग-१८\nस्थानीय व्यवस्थापिका"
+    }
+  ],
+  "part_number": 17,
+  "titleNp": "जिल्ला सभा र जिल्ला समन्वय समिति"
+}

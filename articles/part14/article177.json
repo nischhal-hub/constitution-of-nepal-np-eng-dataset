@@ -1,0 +1,38 @@
+{
+  "article_number": 177,
+  "title": "Term of State Assembly",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Unless dissolved earlier pursuant to this Constitution, the term of the State Assembly shall be five years.",
+      "textNp": "(१) यस संविधान बमोजिम अगाबै बिघटन भएकोमा बाहेक प्रदेश सभाको कार्यकाल पाँच बर्षको हुनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "Notwithstanding anything contained in clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": ", the term of the State Assembly may be extended by a State Act for a period not exceeding one year in cases where a proclamation or order of a state of emergency is in effect.",
+      "textNp": "(१) मा जुनसुकै कुरा लेखिएको भए तापनि सम्बन्धित प्रदेशमा सङटकालीन अवस्थाको घोषणा वा आदेश लागू रहेको अवस्थामा प्रदेश ऐन बमोजिम प्रदेश सभाको कार्यकाल एक बर्षमा नबढ्ने गरी थप गर्न सकिनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The term of the State Assembly extended under clause",
+      "textNp": "(३) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "shall ipso facto be terminated after the expiry of six months from the date of voidance of the proclamation or order of the state of emergency in the concerned State.",
+      "textNp": "(२) बमोजिम थप गरिएको प्रदेश सभाको कार्यकाल सम्बन्धित प्रदेशमा सङटकालीन अवस्थाको घोषणा वा आदेश खारेज भएको मितिले छ महीना पुगेपछि स्वतः समाप्त हुनेछ।"
+    }
+  ],
+  "part_number": 14,
+  "titleNp": "प्रदेश सभाको कार्यकाल"
+}

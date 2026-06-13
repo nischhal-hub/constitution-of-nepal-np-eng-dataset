@@ -1,0 +1,32 @@
+{
+  "article_number": 35,
+  "title": "Right relating to health",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Every citizen shall have the right to free basic health services from the State, and no one shall be deprived of emergency health services.",
+      "textNp": "(१) प्रत्येक नागरिकलाई राज्यबाट आधारभूत स्वास्थ्य सेवा निःशुल्क प्राप्त गर्ने हक हुनेछ र कसैलाई पनि आकस्मिक स्वास्थ्य सेबाबाट बञ्चित गरिने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "Every person shall have the right to get information about his or her medical treatment.",
+      "textNp": "(२) प्रत्येक व्यक्तिलाई आफ्नो स्वास्थ्य उपचारको सम्बन्धमा जानकारी पाउने हक हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "Every citizen shall have equal access to health services.",
+      "textNp": "(३) प्रत्येक नागरिकलाई स्वास्थ्य सेबामा समान पहुँच्को हक हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "Every citizen shall have the right of access to clean drinking water and sanitation.",
+      "textNp": "(४) प्रत्येक नागरिकलाई स्वच्छ खानेपानी तथा सरसफाइमा पहुँच्को हक हुनेछ ।"
+    }
+  ],
+  "part_number": 3,
+  "titleNp": "स्वास्थ्य सम्बन्धी हक"
+}

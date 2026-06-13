@@ -1,0 +1,58 @@
+{
+  "article_number": 202,
+  "title": "Ordinance",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "If, at any time, except when the State Assembly is in session, a circumstance exists which renders it necessary to take immediate action, the Chief of State may, on the recommendation of the State Council of Ministers, promulgate an Ordinance.",
+      "textNp": "(१) प्रदेश सभाको अधिवेशन चलिरहेको अवस्थामा बाहेक अन्य अवस्थामा तत्काल केही गर्न आवश्यक परेमा प्रदेश मन्त्रिपरिषदको सिफारिसमा प्रदेश प्रमुखले अध्यादेश जारी गर्न सक्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "An Ordinance promulgated under clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall have the same force and effect as an Act. Provided that every such Ordinance:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "shall be tabled at the session of the State Assembly held after the promulgation, and if not passed by the State Assembly, it shall ipso facto cease to be effective,",
+          "textNp": "(क) जारी भएपछि बसेको प्रदेश सभाको बैठकमा पेश गरिनेछ र प्रदेश सभाले स्वीकार नगरेमा स्वतः निष्क्रिय हुनेछ।"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "may be repealed at any time by the Chief of State, and",
+          "textNp": "(ख) प्रदेश प्रमुखबाट जुनसुकै बखत खारेज हुन सक्नेछ र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "shall, unless rendered ineffective or repealed under sub- clause",
+          "textNp": "(ग) खण्ड"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "or",
+          "textNp": "(क) वा"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": ", ipso facto cease to be effective at the expiration of sixty days after the day on which a meeting of the State Assembly is held. Part -16 State Financial Procedures",
+          "textNp": "(ख) बमोजिम निष्क्रिय वा खारेज नभएमा प्रदेश सभाको बैठक बसेको साठी दिनपछि स्वतः निष्क्रिय हुनेछ ।\n\nभाग-१६: प्रदेश आर्थिक कार्यप्रणाली"
+        }
+      ],
+      "textNp": "(१) बमोजिम जारी भएको अध्यादेश ऐन सरह मान्य हुनेछ । तर त्यस्तो प्रत्येक अध्यादेश:-"
+    }
+  ],
+  "part_number": 15,
+  "titleNp": "अध्यादेश"
+}

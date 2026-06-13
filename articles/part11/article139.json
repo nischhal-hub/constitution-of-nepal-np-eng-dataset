@@ -1,0 +1,26 @@
+{
+  "article_number": 139,
+  "title": "High Courts",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be a High Court in each State.",
+      "textNp": "(१) प्रत्येक प्रदेशमा एक उच्च अदालत रहनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "If anyone makes obstruction in the dispensation of justice by, or disregard any order or judgment handed down by, it or any of its subordinate courts or judicial bodies, the High Court may initiate proceedings on and impose punishment for contempt, as provided for in the Federal law.",
+      "textNp": "(२) उच्च अदालतले आफ्नो र आफ्ना मातहतका अदालत वा न्यायिक निकायहरूबाट हुन न्याय सम्पादनको कार्यमा कसैले अबरोध गरेमा वा आदेश वा फैसलाको अबज्ञा गरेमा संघीय कानून बमोजिम अबहेलनामा कारबाही चलाई सजाय गर्न सक्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "Each High Court shall consist of such number of Judges, in addition to the Chief Judge, as provided for in the Federal law.",
+      "textNp": "(३) प्रत्येक उच्च अदालतमा मुख्य न्यायाधीशका अतिरिक्त संघीय कानूनमा व्यवस्था भए बमोजिमको संख्यामा न्यायाधीशहरू रहनेछन्।"
+    }
+  ],
+  "part_number": 11,
+  "titleNp": "उच्च अदालत"
+}

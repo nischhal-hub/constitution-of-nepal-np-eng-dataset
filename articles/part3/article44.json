@@ -1,0 +1,20 @@
+{
+  "article_number": 44,
+  "title": "Rights of the consumer",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Every consumer shall have the right to obtain quality goods and services.",
+      "textNp": "(१) प्रत्येक उपभोक्तालाई गुणस्तरीय वस्तु तथा सेवा प्राप्त गर्ने हक हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "A person who has suffered injury from any substandard goods or services shall have the right to obtain compensation in accordance with law.",
+      "textNp": "(२) गुणस्तरहीन वस्तु वा सेबाबाट क्षति पुगेको व्यक्तिलाई कानून बमोजिम क्षतिपूर्ति पाउने हक हुनेछ ।"
+    }
+  ],
+  "part_number": 3,
+  "titleNp": "उपभोक्ताको हक"
+}

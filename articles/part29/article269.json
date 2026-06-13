@@ -1,0 +1,90 @@
+{
+  "article_number": 269,
+  "title": "Formation, registration and operation of political parties",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Persons who are committed to common political ideology, philosophy and program may, subject to laws made under sub-clause",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "of clause",
+          "textNp": "(२) को खण्ड"
+        }
+      ],
+      "textNp": "(१) समान राजनीतिक विचारधारा, दर्शन र कार्यक्रममा प्रतिबद्ध व्यक्तिहरूले धारा १७ को उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "of Article 17, form and operate political parties, and generate, or cause to be generated, publicity in order to secure support and cooperation from the general public for their ideology, philosophy and program or carry out other necessary activity for this purpose.",
+      "textNp": "(ग) अन्तर्गत बनेको कानूनको अधीनमा रही राजनीतिक दल गठन गरी सञ्चालन गर्न र दलको विचारधारा, दर्शन र कार्यक्रमप्रति जनसाधारणको समर्थन र सहयोग प्राप्त गर्नका लागि त्यसको प्रचार र प्रसार गर्न, गराउन वा सो प्रयोजनका लागि अन्य आवश्यक काम गर्न सक्नेछन्।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "A political party formed in accordance with clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "must register the party with the Election Commission upon fulfilment of the procedures established by law.",
+      "textNp": "(१) बमोजिम गठन भएका राजनीतिक दलले कानून बमोजिमको कार्यविधि पूरा गरी निर्वाचन आयोगमा दल दर्ता गराउनु पर्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "A petition to be made for the purpose of registration of a party in accordance with clause",
+      "textNp": "(३) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "must be accompanied by the constitution and manifesto of the concerned political party and such other documents as required by the Federal law.",
+      "textNp": "(२) बमोजिम दल दर्ता गराउने प्रयोजनका लागि निवेदन पेश गर्दा सम्बन्धित राजनीतिक दलको विधान र घोषणापत्रका अतिरिक्त संघीय कानून बमोजिमका अन्य कागजात पेश गर्नु पर्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "For a petition to be made for the registration of a party in accordance with clause",
+      "textNp": "(४) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": ", the political party must fulfil the following conditions:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "its constitution and rules must be democratic,",
+          "textNp": "(क) राजनीतिक दलको विधान र नियमावली लोकतान्त्रिक हुनु पर्छ,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "its constitution must provide for election of each of the office- bearers of the party at the Federal and State levels at least once in every five years; provided that nothing shall bar the making of provision by the constitution of a political party to hold such election within six months in the event of failure to hold election of its office- bearers within five years because of a special circumstance.",
+          "textNp": "(ख) राजनीतिक दलको विधानमा कम्तीमा पाँच बर्षमा एक पटक सो दलका संघीय र प्रदेश तहका प्रत्येक पदाधिकारीको निर्वाचन हुने व्यवस्था हुनु पर्छ,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "there must be a provision of such inclusive representation in its executive committees at various levels as may be reflecting the diversity of Nepal.",
+          "textNp": "(ग) दलको विभिन्न तहका कार्यकारिणी समितिमा नेपालको विविधतालाई प्रतिबिम्बित गर्ने गरी समावेशी प्रतिनिधित्वको व्यवस्था गरिएको हुनु पर्छ।"
+        }
+      ],
+      "textNp": "(२) बमोजिम दल दर्ताका लागि निवेदन दिंदा राजनीतिक दलले देहायका शर्त पूरा गर्नु पर्नेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "If the name, objective, insignia or flag of a political party is of such a nature as to jeopardize the religious and communal unity of the country or to fragment the country, that party shall not be registered.",
+      "textNp": "(५) कुनै राजनीतिक दलको नाम, उद्देश्य, चिन्ह वा झण्डा देशको धार्मिक वा साम्प्रदायिक एकतामा खलल पार्ने वा देशलाई बिखण्डित गर्ने प्रकृतिको रहेछ भने त्यस्तो राजनीतिक दल दर्ता हुने छैन।"
+    }
+  ],
+  "part_number": 29,
+  "titleNp": "राजनीतिक दलको गठन, दर्ता र सञ्चालन"
+}

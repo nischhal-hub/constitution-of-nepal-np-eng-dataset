@@ -1,0 +1,38 @@
+{
+  "article_number": 18,
+  "title": "Right to equality",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "All citizens shall be equal before law. No person shall be denied the equal protection of law.",
+      "textNp": "(१) सबै नागरिक कानूनको दृष्टिमा समान हुनेछन् । कसैलाई पनि कानूनको समान संरक्षणबाट बञ्चित गरिने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "No discrimination shall be made in the application of general laws on grounds of origin, religion, race, caste, tribe, sex, physical condition, condition of health, marital status, pregnancy, economic condition, language or region, ideology or on similar other grounds.",
+      "textNp": "(२) सामान्य कानूनको प्रयोगमा उत्पत्ति, धर्म, बर्ण, जात, जाति, लिङ्ग, शारीरिक अवस्था, अपाङ्गता, स्वास्थ्य स्थिति, बैबाहिक स्थिति, गर्भावस्था, आर्थिक अवस्था, भाषा वा क्षेत्र, बैचारिक आस्था वा यस्तै अन्य कुनै आधारमा भेदभाव गरिने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The State shall not discriminate citizens on grounds of origin, religion, race, caste, tribe, sex, economic condition, language, region, ideology or on similar other grounds. Provided that nothing shall be deemed to prevent the making of special provisions by law for the protection, empowerment or development of the citizens including the socially or culturally backward women, Dalit, indigenous people, indigenous nationalities, Madhesi, Tharu, Muslim, oppressed class, Pichhada class, minorities, the marginalized, farmers, labours, youths, children, senior citizens, gender and sexual minorities, persons with disabilities, persons in pregnancy, incapacitated or helpless, backward region and indigent Khas Arya. Explanation: For the purposes of this Part and Part 4, \"indigent\" means a person who earns income less than that specified by the Federal law.",
+      "textNp": "(३) राज्यले नागरिकहरूका बीच उत्पत्ति, धर्म, बर्ण, जात, जाति, लिङ्ग, आर्थिक अवस्था, भाषा, क्षेत्र, बैचारिक आस्था वा यस्तै अन्य कुनै आधारमा भेदभाव गर्ने छैन । \n\nतर सामाजिक वा सांस्कृतिक दृष्टिले पिछडिएका महिला, दलित, आदिबासी, आदिबासी जनजाति, मधेशी, थारू, मुस्लिम, उत्पीडित बर्ग, पिछड्डा बर्ग, अल्पसंख्यक, सीमान्तीकृत, किसान, श्रमिक, युबा, बालबालिका, ज्येष्ठ नागरिक, लैङ्गिक तथा यौनिक अल्पसंख्यक, अपाङ्गता भएका व्यक्ति, गर्भावस्थाका व्यक्ति, अशक्त वा असहाय, पिछडिएको क्षेत्र र आर्थिक रूपले बिपन्न खस आर्य लगायत नागरिकको संरक्षण, सशक्तीकरण वा विकासका लागि कानून बमोजिम विशेष व्यवस्था गर्न रोक लगाएको मानिने छैन । स्पष्टीकरण: यस भाग र भाग ४ को प्रयोजनका लागि \"आर्थिक रूपले बिपन्न\" भन्नाले संघीय कानूनमा तोकिएको आयभन्दा कम आय भएको व्यक्ति सम्झनु पर्छ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "No discrimination shall be made on the ground of gender with regard to remuneration and social security for the same work.",
+      "textNp": "(४) समान कामका लागि लैङ्गिक आधारमा पारिश्रमिक तथा सामाजिक सुरक्षामा कुनै भेदभाव गरिने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "All offspring shall have the equal right to the ancestral property without discrimination on the ground of gender.",
+      "textNp": "(५) पैतृक सम्पत्तिमा लैङ्गिक भेदभाव बिना सबै सन्तानको समान हक हुनेछ ।"
+    }
+  ],
+  "part_number": 3,
+  "titleNp": "समानताको हक"
+}

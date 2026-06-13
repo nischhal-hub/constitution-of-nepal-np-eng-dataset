@@ -1,0 +1,58 @@
+{
+  "article_number": 114,
+  "title": "Provisions relating to Ordinance",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "If, at any time, except when both Houses of the Federal Parliament are in session, circumstances exist which render it necessary to take immediate action, the President may, on recommendation of the Council of Ministers, promulgate an Ordinance.",
+      "textNp": "(१) संघीय संसदको दुवै सदनको अधिवेशन चलिरहेको अवस्थामा बाहेक अन्य अवस्थामा तत्काल केही गर्न आवश्यक परेमा मन्त्रिपरिषदको सिफारिसमा राष्ट्रपतिले अध्यादेश जारी गर्न सक्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "An Ordinance promulgated under clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall have the same force and effect as an Act. Provided that every such Ordinance:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "shall be tabled at the session of both Houses of the Federal Parliament held after the promulgation, and if not passed by both Houses, it shall ipso facto cease to be effective,",
+          "textNp": "(क) जारी भएपछि बसेको संघीय संसदको दुवै सदनमा पेश गरिनेछ र दुवै सदनले स्वीकार नगरेमा स्वतः निष्क्रिय हुनेछ,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "may be repealed at any time by the President, and",
+          "textNp": "(ख) राष्ट्रपतिबाट जुनसुकै बखत खारेज हुन सक्नेछ, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "shall, unless rendered ineffective or repealed under sub- clause",
+          "textNp": "(ग) खण्ड"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "or",
+          "textNp": "(क) वा"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": ", ipso facto cease to be effective at the expiration of sixty days after the day on which a meeting of both Houses is held. Explanation: For the purposes of this clause, \"day on which a meeting of both Houses is held\" means the day on which a session or meeting of both Houses of the Federal Parliament commences or is held, and this term means the later day on which a meeting of the House is held if the Houses of the Federal Parliament meet on different dates. Part-10 Federal Financial Procedures",
+          "textNp": "(ख) बमोजिम निष्क्रिय वा खारेज नभएमा दुवै सदनको बैठक बसेको साठी दिन पछि स्वतः निष्क्रिय हुनेछ। स्पष्टीकरण: यस उपधाराको प्रयोजनका लागि \"दुवै सदनको बैठक बसेको दिन\" भन्नाले संघीय संसदका दुवै सदनको अधिवेशन प्रारम्भ भएको वा बैठक बसेको दिन सम्झनु पर्छ र सो शब्दले संघीय संसदका सदनहरूको बैठक अधिपछि गरी बसेको अवस्थामा जुन सदनको बैठक पछि बसेको छ सोही दिनलाई जनाउँछ।\n\nभाग-१०, संघीय आर्थिक कार्यप्रणाली,"
+        }
+      ],
+      "textNp": "(१) बमोजिम जारी भएको अध्यादेश ऐन सरह मान्य हुनेछ। तर त्यस्तो प्रत्येक अध्यादेश:"
+    }
+  ],
+  "part_number": 9,
+  "titleNp": "अध्यादेश"
+}

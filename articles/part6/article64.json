@@ -1,0 +1,46 @@
+{
+  "article_number": 64,
+  "title": "Qualification for President",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "A person who has the following qualification shall be qualified to become the President:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "being qualified to become a member of the Federal Parliament,",
+          "textNp": "(क) संघीय संसदको सदस्य हुन योग्य भएको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "having completed the age of at least forty five years, and",
+          "textNp": "(ख) कम्तीमा पैंतालिस बर्ष उमेर पूरा भएको, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "not being disqualified by any law.",
+          "textNp": "(ग) कुनै कानूनले अयोग्य नभएको ।"
+        }
+      ],
+      "textNp": "(१) देहायको योग्यता भएको व्यक्ति राष्ट्रपति हुनका लागि योग्य हुनेछः-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "Notwithstanding anything contained in clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": ", a person who has already been elected twice as the President shall not become a candidate in the election to the President.",
+      "textNp": "(१) मा जुनसुकै कुरा लेखिएको भए तापनि दुई पटक राष्ट्रपति निर्बाचित भइसकेको व्यक्ति राष्ट्रपतिको निर्बाचनमा उम्मेदबार हुन सक्ने छैन ।"
+    }
+  ],
+  "part_number": 6,
+  "titleNp": "राष्ट्रपतिको योग्यता"
+}

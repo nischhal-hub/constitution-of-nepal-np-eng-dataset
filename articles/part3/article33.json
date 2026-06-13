@@ -1,0 +1,20 @@
+{
+  "article_number": 33,
+  "title": "Right to employment",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Every citizen shall have the right to employment. The terms and conditions of employment, and unemployment benefit shall be as provided for in the Federal law.",
+      "textNp": "(१) प्रत्येक नागरिकलाई रोजगारीको हक हुनेछ । रोजगारीको शर्त, अबस्था र बेरोजगार सहायता संघीय कानून बमोजिम हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "Every citizen shall have the right to choose employment.",
+      "textNp": "(२) प्रत्येक नागरिकलाई रोजगारीको छूनीट गर्न पाउने हक हुनेछ ।"
+    }
+  ],
+  "part_number": 3,
+  "titleNp": "रोजगारीको हक"
+}

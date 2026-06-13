@@ -1,0 +1,34 @@
+{
+  "article_number": 121,
+  "title": "Supplementary estimates",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The Minister for Finance of the Government of Nepal may lay before the House of Representatives a supplementary estimate if it is found in any financial year,-",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "that the sum authorized to be spent for a particular service by the Appropriation Act for the current financial year is insufficient, or that a need has arisen for expenditures on some new service not provided for by the Appropriation Act for that year, or",
+          "textNp": "(क) चालू आर्थिक वर्षका लागि विनियोजन ऐनले कुनै सेवाका लागि खर्च गर्न अस्तियारी दिएको रकम अपर्याप्त भएमा वा त्यस वर्षका लागि विनियोजन ऐनले अख्तियारी नदिएको नयाँ सेवामा खर्च गर्न आवश्यक भएमा, वा"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "that the expenditures made during that financial year are in excess of the amount authorized by the Appropriation Act.",
+          "textNp": "(ख) चालू आर्थिक वर्षमा विनियोजन ऐनले अख्तियारी दिएको रकमभन्दा बढी खर्च हुन गएमा।"
+        }
+      ],
+      "textNp": "(१) कुनै आर्थिक वर्षमा देहायको अवस्था पर्न आएमा नेपाल सरकारको अर्थमन्त्रीले प्रतिनिधि सभामा पूरक अनुमान पेश गर्न सक्नेछ:"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The sums included in the supplementary estimate shall be specified under the related heads in a Supplementary Appropriation Bill.",
+      "textNp": "(२) पूरक अनुमानमा राखिएको रकम सम्बन्धित शीर्षकमा उल्लेख गरी पूरक विनियोजन विधेयकमा राखिनेछ।"
+    }
+  ],
+  "part_number": 10,
+  "titleNp": "पूरक अनुमान"
+}

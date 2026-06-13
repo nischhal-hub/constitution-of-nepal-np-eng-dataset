@@ -1,0 +1,26 @@
+{
+  "article_number": 210,
+  "title": "Votes on Account",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Notwithstanding anything contained elsewhere in this Part, a portion of the expenditure estimated for the financial year may, when a State Appropriation Bill is under consideration, be incurred in advance under a State Act.",
+      "textNp": "(१) यस भागमा अन्यत्र जुनसुकै कुरा लेखिएको भए तापनि प्रदेश विनियोजन विधेयक बिचाराधीन रहेको अवस्थामा आर्थिक बर्षका लागि अनुमान गरिएको व्ययको कुनै अंश पेश्कीका रूपमा प्रदेश ऐन बमोजिम खर्च गर्न सकिनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "A Vote on Account Bill shall not be introduced until the estimates of revenues and expenditures have been laid in accordance with Article 207, and the sums involved in the Vote on Account shall not exceed one-third of the estimate of expenditures for the financial year.",
+      "textNp": "(२) धारा २०७ बमोजिम राजस्व र व्ययको अनुमान पेश नगरिएसम्म पेश्की खर्च विधेयक प्रस्तुत गरिने छैन र पेश्कीको रकम आर्थिक बर्षको व्यय अनुमानको एक तिहाइ भन्दा बढी हुने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The expenditures incurred in accordance with the State Vote on Account Act shall be included in the State Appropriation Bill.",
+      "textNp": "(३) प्रदेश पेश्की खर्च ऐन बमोजिम खर्च भएको रकम प्रदेश विनियोजन विधेयकमा समावेश गरिनेछ ।"
+    }
+  ],
+  "part_number": 16,
+  "titleNp": "पेश्की खर्च"
+}

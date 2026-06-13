@@ -1,0 +1,58 @@
+{
+  "article_number": 154,
+  "title": "Judicial Service Commission",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "In appointing, transferring or promoting gazetted officers of the Federal Judicial Service or taking departmental action concerning such officers in accordance with law, the Government of Nepal shall act on recommendation of the Judicial Service Commission. Provided that in making new permanent appointments to gazetted posts of the Federal Judicial Service from persons who are not already in the Federal Government Service or making promotions from non-gazetted posts of the Federal Judicial Service to gazetted ones of that Service, the Government of Nepal shall act on the recommendation of the Public Service Commission. Explanation: For the purposes of this Article, the Public Service Commission shall hold open and internal competitive examinations to be held for appointments to Gazetted posts of the Federal Judicial Service.",
+      "textNp": "(१) नेपाल सरकारले कानून बमोजिम संघीय न्याय सेबाको राजपत्रांकित पदमा नियुक्ति, सरुवा, बढुवा गर्दा वा त्यस्तो पदमा बहाल रहेको कुनै कर्मचारीलाई विभागीय सजाय गर्दा न्याय सेवा आयोगको सिफारिस बमोजिम गर्नेछ । तर संघीय सरकारी सेबामा बहाल नरहेको व्यत्तिलाई संघीय न्याय सेबाको राजपत्रांकित पदमा नयाँ भर्नाद्वारा स्थायी नियुक्ति गर्दा वा संघीय न्याय सेबाको राजपत्र अनहित पदबाट सोही सेबाको राजपत्रांकित पदमा बढुवा गर्दा नेपाल सरकारले लोक सेवा आयोगको सिफारिस बमोजिम गर्नु पर्नेछ । स्पष्टीकरण: यस धाराको प्रयोजनका लागि संघीय न्याय सेबाको राजपत्रांकित पदमा नियुक्ति गर्दा लिइने खुला र आन्तरिक प्रतियोगितात्मक परीक्षा लोक सेवा आयोगले लिनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The Judicial Service Commission shall consist of the following as its chairperson and members:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "The Chief Justice - Chairperson",
+          "textNp": "(क) प्रधान न्यायाधीश —अध्यक्ष,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "The Federal Minister for Law and Justice - Member",
+          "textNp": "(ख) संघीय कानून तथा न्याय मन्त्री —सदस्य,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "The seniormost Judge of the Supreme Court - Member",
+          "textNp": "(ग) सर्वोच्च अदालतको बरिष्ठतम न्यायाधीश —सदस्य,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "The Chairperson of the Public Service Commission - Member",
+          "textNp": "(घ) लोक सेवा आयोगको अध्यक्ष —सदस्य,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "The Attorney General - Member",
+          "textNp": "(ङ) महान्यायाधिबक्ता —सदस्य ।"
+        }
+      ],
+      "textNp": "(२) न्याय सेवा आयोगमा देहाय बमोजिमका अध्यक्ष र सदस्यहरू हुनेछन्:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "Other functions, duties, powers and procedures of the Judicial Service Commission shall be as provided for in the Federal law.",
+      "textNp": "(३) न्याय सेवा आयोगको अन्य काम, कर्तव्य, अधिकार र कार्यबिधि संघीय कानून बमोजिम हुनेछ ।"
+    }
+  ],
+  "part_number": 11,
+  "titleNp": "न्याय सेवा आयोग"
+}

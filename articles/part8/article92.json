@@ -1,0 +1,76 @@
+{
+  "article_number": 92,
+  "title": "Chairperson and Vice-Chairperson of National Assembly",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The members of the National Assembly shall, not later than fifteen days of the date of holding of its first meeting, elect the Chairperson and the Vice-Chairperson of the National Assembly from amongst themselves.",
+      "textNp": "(१) राष्ट्रिय सभाको पहिलो बैठक प्रारम्भ भएको मितिले पन्थ्र दिनभित्र राष्ट्रिय सभाका सदस्यहरूले आफूमध्येवाट राष्ट्रिय सभाको अध्यक्ष र उपाध्यक्षको निर्वाचन गर्नेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "Election under clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall be so held that there is one woman out of the Chairperson and the Vice-Chairperson of the National Assembly.",
+      "textNp": "(१) बमोजिम निर्वाचन गर्दा राष्ट्रिय सभाको अध्यक्ष र उपाध्यक्ष मध्ये एक जना महिला हुने गरी गर्नु पर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "If the office of the Chairperson or Vice-Chairperson of the National Assembly falls vacant, the members of the National Assembly shall fill the vacancy by electing its Chairperson or Vice-Chairperson from amongst themselves.",
+      "textNp": "(३) राष्ट्रिय सभाको अध्यक्ष वा उपाध्यक्षको पद रिक्त भएमा राष्ट्रिय सभाका सदस्यहरूले आफूमध्येवाट राष्ट्रिय सभाको अध्यक्ष वा उपाध्यक्षको निर्वाचन गरी रिक्त स्थानको पूर्ति गर्ने छन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The Vice-Chairperson of the National Assembly shall, in the absence of its Chairperson, chair the National Assembly.",
+      "textNp": "(४) राष्ट्रिय सभाको अध्यक्षको अनुपस्थितिमा राष्ट्रिय सभाको उपाध्यक्षले राष्ट्रिय सभाको अध्यक्षता गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "If the election to the Chairperson and the Vice-Chairperson of the National Assembly is not held or if both the positions becomes vacant, the member who is by age the senior-most out of the attending members shall chair the meeting of the National Assembly.",
+      "textNp": "(५) राष्ट्रिय सभाको अध्यक्ष र उपाध्यक्षको निर्वाचन नभएको वा पद रिक्त भएको अवस्थामा राष्ट्रिय सभाको बैठकको अध्यक्षता उपस्थित सदस्यमध्ये उमेरको हिसावले ज्येष्ठ सदस्यले गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "The office of the Chairperson or Vice-Chairperson of the National Assembly shall become vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she ceases to be a member of the National Assembly,",
+          "textNp": "(क) निज राष्ट्रिय सभाको सदस्य नरहेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if he or she tenders resignation in writing,",
+          "textNp": "(ख) निजले लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if a resolution is passed by a majority of two-thirds of the total number of the then members of the National Assembly that his or her conduct is not compatible with his or her office.",
+          "textNp": "(ग) निजले पद अनुकूल आचरण नगरेको भन्ने प्रस्ताव राष्ट्रिय सभाको तत्काल कायम रहेको सम्पूर्ण सदस्य संख्याको दुई तिहाइ बहुमतबाट पारित भएमा ।"
+        }
+      ],
+      "textNp": "(६) देहायको कुनै अवस्थामा राष्ट्रिय सभाको अध्यक्ष वा उपाध्यक्षको पद रिक्त हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "The Vice-Chairperson of the National Assembly shall chair a meeting at which deliberations are to be held on a resolution that the conduct of the Chairperson of the National Assembly is not compatible with his or her office. The Chairperson of the National Assembly may take part and vote in the deliberations on such resolution.",
+      "textNp": "(७) राष्ट्रिय सभाको अध्यक्षले पद अनुकूलको आचरण नगरेको भन्ने प्रस्ताव उपर छलफल हुने बैठकको अध्यक्षता राष्ट्रिय सभाको उपाध्यक्षले गर्नेछ । त्यस्तो प्रस्तावको छलफलमा राष्ट्रिय सभाको अध्यक्षले भाग लिन र मत दिन पाउनेछ ।"
+    }
+  ],
+  "part_number": 8,
+  "titleNp": "राष्ट्रिय सभाको अध्यक्ष र उपाध्यक्ष"
+}

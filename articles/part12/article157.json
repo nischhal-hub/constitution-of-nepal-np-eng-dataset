@@ -1,0 +1,58 @@
+{
+  "article_number": 157,
+  "title": "Attorney General",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be an Attorney General of Nepal.",
+      "textNp": "(१) नेपालमा एक महान्यायाधिबक्ता रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The President shall, on recommendation of the Prime Minister, appoint the Attorney General. The Attorney General shall hold office during the pleasure of the Prime Minister.",
+      "textNp": "(२) राष्ट्रपतिले प्रधानमन्त्रीको सिफारिसमा महान्यायाधिबक्ताको नियुक्ति गर्नेछ । प्रधानमन्त्रीले चाहेको अबधिसम्म महान्यायाधिबक्ता आफ्नो पदमा बहाल रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "A person who is qualified to be appointed as a Judge of the Supreme Court shall be eligible to be appointed as the Attorney General.",
+      "textNp": "(३) सर्वोच्च अदालतको न्यायाधीश हुने योग्यता भएको व्यक्ति महान्यायाधिबक्ताको पदमा नियुक्तिका लागि योग्य हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The office of the Attorney General shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the President through the Prime Minister,",
+          "textNp": "(क) निजले प्रधानमन्त्री मार्फत राष्ट्रपति समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if he or she is removed from office by the President on recommendation of the Prime Minister,",
+          "textNp": "(ख) निजलाई प्रधानमन्त्रीको सिफारिसमा राष्ट्रपतिबाट पद्मुत्त गरिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if he or she dies.",
+          "textNp": "(ग) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(४) देहायको कुनै अबस्थामा महान्यायाधिबक्ताको पद रिक्त हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "The remuneration and other facilities of the Attorney General shall be similar to those of a Judge of the Supreme Court. Other conditions of service of the Attorney General shall be in accordance with law.",
+      "textNp": "(५) महान्यायाधिबक्ताको पारिश्रमिक तथा अन्य सुविधा सर्वोच्च अदालतको न्यायाधीश सरह हुनेछ । महान्यायाधिबक्ताको सेबाका अन्य शर्त कानून बमोजिम हुनेछन् ।"
+    }
+  ],
+  "part_number": 12,
+  "titleNp": "महान्यायाधिबक्ता"
+}

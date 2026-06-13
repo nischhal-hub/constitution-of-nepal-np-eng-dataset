@@ -1,0 +1,132 @@
+{
+  "article_number": 242,
+  "title": "Public Service Commission",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be a Public Service Commission of Nepal, consisting of the Chairperson and four other Members.",
+      "textNp": "(१) नेपालमा लोक सेवा आयोग रहनेछ जसमा अध्यक्ष र अन्य चार जना सदस्य रहनेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The President shall, on the recommendation of the Constitutional Council, appoint the Chairperson and Members.",
+      "textNp": "(२) राष्ट्रपतिले संवैधानिक परिषदको सिफारिसमा लोक सेवा आयोगका अध्यक्ष र सदस्यको नियुक्ति गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "At least fifty percent of the total number of Members of the Public Service Commission shall be appointed from amongst the persons who have worked for twenty or more in any government service, and the rest of the Members shall be appointed from amongst the persons who hold reputation after having done research, investigation, teaching or any other significant work in the field of science, technology, art, literature, law, public administration, sociology or other sphere of national life.",
+      "textNp": "(३) लोक सेवा आयोगका सदस्यहरूमध्ये कम्तीमा पचास प्रतिशत सदस्य बीस वर्ष वा सोभन्दा बढी अबधिसम्म कुनै सरकारी सेबामा रहेका व्यत्तिहरू मध्यबाट र बाँकी सदस्यहरू विज्ञान, प्रविधि, कला, साहित्य, कानून, जनप्रशासन, समाजशास्त्र वा राष्ट्रिय जीवनका अन्य क्षेत्रमा शोध, अनुसन्धान, अध्यापन वा अन्य कुनै महत्वपूर्ण कार्य गरी ख्याति प्राप्त गरेका व्यत्तिहरू मध्येबाट नियुक्त हुनेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The term of office of the Chairperson and Members of the Public Service Commission shall be six years from the date of appointment.",
+      "textNp": "(४) लोक सेवा आयोगको अध्यक्ष र सदस्यको पदाबधि नियुक्ति भएको मितिले छ बर्षको हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "The Chairperson and Members appointed under clause",
+      "textNp": "(५) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "shall not be eligible for reappointment. Provided that a Member may be appointed to the office of Chairperson, and when a Member is so appointed as the Chairperson, his or her term of office shall be so computed as to include his or her term as the Member.",
+      "textNp": "(२) बमोजिम नियुक्त अध्यक्ष तथा सदस्यको पुनः नियुक्ति हुन सक्ने छैन ।\nतर सदस्यलाई अध्यक्षको पदमा नियुक्ति गर्न सकिनेछ र त्यस्तो सदस्य अध्यक्षको पदमा नियुक्ति भएमा निजको पदाबधि गणना गर्दा सदस्य भएको अबधिलाई समेत जोडी गणना गरिनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "Notwithstanding anything contained in clause",
+      "textNp": "(६) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": ", the office of the Chairperson or a Member of the Public Service Commission shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the President,",
+          "textNp": "(क) निजले राष्ट्रपति समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if he or she attains the age of sixty-five years,",
+          "textNp": "(ख) निजको उमेर पैंसट्टी बर्ष पूरा भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if a motion of impeachment is passed against him or her under Article 101,",
+          "textNp": "(ग) निजको विरुद्ध धारा १०१ बमोजिम महाभियोगको प्रस्ताव पारित भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "if he or she is removed from office by the President on recommendation of the Constitutional Council on grounds of his or her inability to hold office and discharge the functions due to physical or mental illness,",
+          "textNp": "(घ) शारीरिक वा मानसिक अस्बस्थताको कारण सेबामा रही कार्य सम्पादन गर्न असमर्थ रहेको भनी संवैधानिक परिषदको सिफारिसमा राष्ट्रपतिले पदमुक्त गरेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "if he or she dies.",
+          "textNp": "(ङ) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(४) मा जुनसुकै कुरा लेखिएको भए तापनि देहायको कुनै अबस्थामा लोक सेवा आयोगको अध्यक्ष वा सदस्यको पद रिक्त हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "A person shall be eligible to be appointed as the Chairperson or a member of the Public Service Commission if he or she possesses the following qualification:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "holding a master's degree from a recognized university,",
+          "textNp": "(क) मान्यताप्राप्त विश्वविद्यालयबाट स्नातकोत्तर उपाधि प्राप्त गरेको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "not being a member of any political party at the time of appointment,",
+          "textNp": "(ख) नियुक्ति हुँदाका बखत कुनै राजनीतिक दलको सदस्य नरहेको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "having attained the age of forty five years, and",
+          "textNp": "(ग) पैतालिस बर्ष उमेर पूरा भएको, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "being of high moral character.",
+          "textNp": "(घ) उच्च नैतिक चरित्र भएको ।"
+        }
+      ],
+      "textNp": "(७) देहायको योग्यता भएको व्यक्ति लोक सेवा आयोगको अध्यक्ष वा सदस्यको पदमा नियुक्तिका लागि योग्य हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": "The remuneration and other conditions of service of the Chairperson and the members of the Public Service Commission shall be as provided for in the Federal law. The remuneration and conditions of service of the Chairperson and the Members of the Public Service Commission shall not, so long as they hold office, be altered to their disadvantage. Provided that this provision shall not apply in cases where a state of emergency is declared because of extreme economic disarrays.",
+      "textNp": "(८) लोक सेवा आयोगका अध्यक्ष र सदस्यको पारिश्रमिक र सेबाका शर्त संधीय कानून बमोजिम हुनेछ । लोक सेवा आयोगका अध्यक्ष र सदस्य आफ्नो पदमा बहाल रहेसम्म निजहरूलाई मर्का पर्ने गरी पारिश्रमिक र सेबाका शर्त परिवर्तन गरिने छैन ।\nर चरम आर्थिक बिशृंखलताका कारण सङ्कलकल घोषणा भएको अवस्थामा यो व्यवस्था लागू हुने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 9,
+      "text": "A person once appointed as the Chairperson and the members of the Public Service Commission shall not be eligible for appointment in other government service. Provided that nothing in this clause shall be deemed to be a bar to the appointment to any political position or to any position which has the responsibility of making investigations, inquiries or findings on any subject, or to any position which has the responsibility of submitting advice, opinion or recommendation after carrying out a study or research on any subject.",
+      "textNp": "(९) लोक सेवा आयोगको अध्यक्ष र सदस्य भइसकेको व्यक्ति अन्य सरकारी सेबामा नियुक्तिका लागि ग्राहय हुने छैन ।\nतर कुनै राजनीतिक पदमा वा कुनै बिषयको अनुसन्धान, जाँचबुझ वा छानबीन गर्ने वा कुनै बिषयको अध्ययन वा अन्वेषण गरी राय, मन्तव्य वा सिफारिस पेश गर्ने कुनै पदमा नियुक्त भई काम गर्न यस उपधारामा लेखिएको कुनै कुराले बाधा पुएयाएको मानिने छैन ।"
+    }
+  ],
+  "part_number": 23,
+  "titleNp": "लोक सेवा आयोग"
+}

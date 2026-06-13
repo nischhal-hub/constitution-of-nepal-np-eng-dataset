@@ -1,0 +1,58 @@
+{
+  "article_number": 119,
+  "title": "Estimates of revenues and expenditures",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The Minister for Finance of the Government of Nepal shall, in respect of every financial year, lay before the joint sitting of both Houses of the Federal Parliament an annual estimate setting out, inter alia, the following matters:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "an estimate of revenues,",
+          "textNp": "(क) राजस्वको अनुमान,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "the moneys required to meet the charges on the Federal Consolidated Fund, and",
+          "textNp": "(ख) संघीय सञ्चित कोषमाथि व्ययभार हुने आवश्यक रकमहरू, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "the moneys required to meet the expenditure to be provided for by a Federal Appropriation Act.",
+          "textNp": "(ग) संघीय विनियोजन ऐन बमोजिम व्यय हुने आवश्यक रकमहरू।"
+        }
+      ],
+      "textNp": "(१) नेपाल सरकारको अर्थमन्त्रीले प्रत्येक आर्थिक वर्षको सम्बन्धमा संघीय संसदका दुबै सदनको संयुक्त बैठकमा देहायका बिषयहरू समेत खुलाई वार्षिक अनुमान पेश गर्नु पर्नेछ:"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The annual estimate to be laid pursuant to clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall also be accompanied by a statement of the expenses allocated to every Ministry in the previous financial year and particulars of whether the objectives of the expenses have been achieved.",
+      "textNp": "(१) बमोजिम वार्षिक अनुमान पेश गर्दा अघिल्लो आर्थिक वर्षमा प्रत्येक मन्त्रालयलाई छुट्याइएको खर्चको रकम र त्यस्तो खर्च अनुसारको लक्ष्य हासिल भयो वा भएन त्यसको बिबरण पनि साथै पेश गर्नु पर्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The Minister for Finance of the Government of Nepal shall lay before the Federal Parliament an estimate of revenues and expenditures under clause",
+      "textNp": "(ङ) नेपाल सरकारको अर्थमन्त्रीले उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "on the 15th day of Jesta (mid May) each year.",
+      "textNp": "(१) बमोजिमको राजस्व र व्ययको अनुमान प्रत्येक वर्ष जेठ महीनाको पन्ध्र गते संघीय संसदमा पेश गर्नेछ।"
+    }
+  ],
+  "part_number": 10,
+  "titleNp": "राजस्व र व्ययको अनुमान"
+}

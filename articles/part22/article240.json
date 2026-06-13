@@ -1,0 +1,126 @@
+{
+  "article_number": 240,
+  "title": "Auditor General",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be an Auditor General of Nepal.",
+      "textNp": "(१) नेपालमा एक महालेखा परीक्षक हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The President shall, on the recommendation of the Constitutional Council, appoint the Auditor General.",
+      "textNp": "(२) राष्ट्रपतिले संबैधानिक परिषदको सिफारिसमा महालेखा परीक्षकको नियुक्ति गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The term of office of the Auditor General shall be six years from the date of appointment.",
+      "textNp": "(३) महालेखा परीक्षकको पदावधि नियुक्तिको मितिले छ वर्षको हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "Notwithstanding anything contained in clause",
+      "textNp": "(४) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": ", the office of the Auditor General shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the President,",
+          "textNp": "(क) निजले राष्ट्रपति समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if he or she attains the age of sixty-five years,",
+          "textNp": "(ख) निजको उमेर पैंसट्टी वर्ष पूरा भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if a motion of impeachment is passed against him or her under Article 101,",
+          "textNp": "(ग) निजको विरुद्ध धारा १०१ बमोजिम महाभियोगको प्रस्ताव पारित भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "if he or she is removed from office by the President on recommendation of the Constitutional Council on grounds of his or her inability to hold office and discharge the functions due to physical or mental illness,",
+          "textNp": "(घ) शारीरिक वा मानसिक अस्वस्थताको कारण सेबामा रही कार्य सम्पादन गर्न असमर्थ रहेको भनी संबैधानिक परिषदको सिफारिसमा राष्ट्रपतिले पदमुक्त गरेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "if he or she dies.",
+          "textNp": "(ङ) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(३) मा जुनसुकै कुरा लेखिएको भए तापनि देहायको कुनै अवस्थामा महालेखा परीक्षकको पद रिक्त हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "The Auditor General appointed under clause",
+      "textNp": "(५) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "shall not be eligible for reappointment.",
+      "textNp": "(२) बमोजिम नियुक्त महालेखा परीक्षकको पुनः नियुक्ति हुन सक्ने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "A person shall be eligible to be appointed as the Auditor General if he or she possesses the following qualification:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "having served in the Special Class of the Government of Nepal or having at least twenty years of experiences in audit related work, after having obtained a bachelor's degree in management, commerce or accounting from a recognized university or having passed a chartered accountancy examination,",
+          "textNp": "(क) मान्यताप्राप्त विश्वविद्यालयबाट व्यवस्थापन, बाणिज्यशास्त्र वा लेखामा स्नातक उपाधि प्राप्त गरी वा चार्टर्ड एकाउन्टेन्सी परीक्षा उत्तीर्ण गरी नेपाल सरकारको विशिष्ट श्रेणीको पदमा काम गरेको वा लेखा परीक्षण सम्बन्धी काममा कम्तीमा बीस वर्ष अनुभव प्राप्त गरेको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "not being a member of any political party at the time of appointment,",
+          "textNp": "(ख) नियुक्ति हुँदाका बखत कुनै राजनीतिक दलको सदस्य नरहेको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "having attained the age of forty five years, and",
+          "textNp": "(ग) पैंतालिस वर्ष उमेर पूरा भएको, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "being of high moral character.",
+          "textNp": "(घ) उच्च नैतिक चरित्र भएको ।"
+        }
+      ],
+      "textNp": "(६) देहायको योग्यता भएको व्यक्ति महालेखा परीक्षकको पदमा नियुक्तिका लागि योग्य हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "The remuneration and conditions of service of the Auditor General shall be as provided for in the Federal law. The remuneration and conditions of service of the Auditor General shall not, so long as he or she holds office, be altered to his or her disadvantage. Provided that this provision shall not apply in cases where a state of emergency is declared because of extreme economic disarrays.",
+      "textNp": "(७) महालेखा परीक्षकको पारिश्रमिक र सेबाका शर्त संघीय कानून बमोजिम हुनेछ । महालेखा परीक्षक आफ्नो पदमा बहाल रहेसम्म निजलाई मर्का पर्ने गरी पारिश्रमिक र सेबाका शर्त परिवर्तन गरिने छैन ।\nतर चरम आर्थिक बिश्रृंखलताका कारण सङ्कलकल घोषणा भएको अबस्थामा यो व्यवस्था लागू हुने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": "A person once appointed as the Auditor General shall not be eligible for appointment in another government service. Provided that nothing in this clause shall be deemed to be a bar to the appointment to any political position or to any position which has the responsibility of making investigations, inquiries or findings on any subject, or to any position which has the responsibility of submitting advice, opinion or recommendation after carrying out a study or research on any subject.",
+      "textNp": "(८) महालेखा परीक्षक भइसकेको व्यक्ति अन्य सरकारी सेबामा नियुक्तिका लागि ग्राहय हुने छैन ।\nतर कुनै राजनीतिक पदमा वा कुनै बिषयको अनुसन्धान, जाँचबुझ वा छानबीन गर्ने वा कुनै बिषयको अध्ययन वा अन्वेषण गरी राय, मन्तव्य वा सिफारिस पेश गर्ने कुनै पदमा नियुक्त भई काम गर्न यस उपधारामा लेखिएको कुनै कुराले बाधा पुर्याएको मानिने छैन ।"
+    }
+  ],
+  "part_number": 22,
+  "titleNp": "महालेखा परीक्षक"
+}

@@ -1,0 +1,34 @@
+{
+  "article_number": 4,
+  "title": "State of Nepal",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Nepal is an independent, indivisible, sovereign, secular, inclusive, democratic, socialism-oriented, federal democratic republican state. Explanation: For the purposes of this Article, \"secular\" means religious, cultural freedoms, including protection of religion, culture handed down from the time immemorial.",
+      "textNp": "(१) नेपाल स्वतन्त्र, अविभाज्य, सार्वभौमसत्तासम्पन्न, धर्मनिरपेक्ष, समावेशी, लोकतन्त्रात्मक, समाजवाद उन्मुख, संघीय लोकतान्त्रिक गणतन्त्रात्मक राज्य हो ।\nस्पष्टीकरण: यस धाराको प्रयोजनको लागि \"धर्मनिरपेक्ष\" भन्नाले सनातनदेखि चलिआएको धर्म संस्कृतिको संरक्षण लगायत धार्मिक, सांस्कृतिक स्वतन्त्रता सम्झनु पर्छ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The territory of Nepal shall comprise:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "the territory existing at the time of commencement of this Constitution, and",
+          "textNp": "(क) यो संविधान प्रारम्भ हुँदाका बखतको क्षेत्र, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "such other territory as may be acquired after the commencement of this Constitution.",
+          "textNp": "(ख) यो संविधान प्रारम्भ भएपछि प्राप्त हुने क्षेत्र ।"
+        }
+      ],
+      "textNp": "(२) नेपालको क्षेत्र देहाय बमोजिम हुनेछ:-"
+    }
+  ],
+  "part_number": 1,
+  "titleNp": "नेपाल राज्य"
+}

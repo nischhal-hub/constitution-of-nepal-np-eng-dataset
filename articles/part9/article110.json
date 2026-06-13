@@ -1,0 +1,88 @@
+{
+  "article_number": 110,
+  "title": "Procedures for introduction of Bills",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "A Bill may, subject to this Constitution, be introduced in any House of the Federal Parliament. Provided that a Money Bill shall be introduced only in the House of Representatives.",
+      "textNp": "(१) यस संविधानको अधीनमा रही संघीय संसदको कुनै पनि सदनमा विधेयक प्रस्तुत गर्न सकिनेछ। तर अर्थ विधेयक प्रतिनिधि सभामा मात्र प्रस्तुत गरिनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "A Money Bill and a Bill concerning a security body including the Nepal Army, Nepal Police and Armed Police Force, Nepal shall be introduced only as a Government Bill.",
+      "textNp": "(२) अर्थ विधेयक, नेपाली सेना, नेपाल प्रहरी वा सशस्त्र प्रहरी बल, नेपाल लगायत सुरक्षा निकायसँग सम्बन्धित विधेयक सरकारी विधेयकको रूपमा मात्र प्रस्तुत गरिनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "\"Money Bill\" means a Bill concerning any or all of the following subjects:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "the imposition, collection, abolition, remission, alteration or regulation of taxes,",
+          "textNp": "(क) कर लगाउने, उठाउने, खारेज गर्ने, छूट दिने, परिवर्तन गर्ने वा कर प्रणालीलाई व्यवस्थित गर्ने विषय,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "the preservation of the Federal Consolidated Fund or any other Federal Government Fund, the deposit of moneys into and the appropriation or the withdrawal of moneys from such Funds, or the reduction, increment or cancellation of appropriations or of proposed expenditures from such Funds,",
+          "textNp": "(ख) संघीय सञ्चित कोष वा अन्य कुनै संघीय सरकारी कोषको संरक्षण गर्ने, त्यस्तो कोषमा रकम जम्मा गर्ने वा त्यस्तो कोषबाट कुनै रकम विनियोजन वा खर्च गर्ने वा विनियोजन वा खर्च गर्न खोजिएको रकम घटाउने, बढाउने वा खारेज गर्ने विषय,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "the regulation of matters relating to the borrowing of money or the giving of guarantee by the Government of Nepal, or any matter pertaining to the amendment of the law with respect to any financial obligations undertaken or to be undertaken by the Government of Nepal,",
+          "textNp": "(ग) नेपाल सरकारले ऋण प्राप्त गर्ने वा जमानत दिने विषय व्यवस्थित गर्ने वा नेपाल सरकारले लिएको वा लिने आर्थिक दायित्व सम्बन्धी कानून संशोधन गर्ने विषय,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "the custody and investment of all revenues received by any Federal Government Fund, moneys acquired through the repayment of loans, and grant moneys, or accounts or audits of the accounts of the Government of Nepal, or",
+          "textNp": "(घ) संघीय सरकारी कोषमा प्राप्त हुने सबै प्रकारको राजस्व, ऋण असुलीबाट प्राप्त रकम र अनुदानको रकम जिम्मा राख्ने, लगानी गर्ने वा नेपाल सरकारको लेखा वा लेखापरीक्षण गर्ने विषय, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "Other matters directly related to any of the subjects specified in clause",
+          "textNp": "(ङ) खण्ड"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": ",",
+          "textNp": "(क) ,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": ",",
+          "textNp": "(ख) ,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "or",
+          "textNp": "(ग) वा"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": ". Provided that any Bill shall not be deemed to be a Money Bill by the reason only that it provides for the levying of any charges and fees such as license fee, application fee, renewal fee or for the imposition of fines or penalty of imprisonment.",
+          "textNp": "(घ) सँग प्रत्यक्ष सम्बन्ध भएका अन्य प्रासंगिक विषयहरू। तर कुनै अनुमतिपत्र दस्तुर, निबेदन दस्तुर, नवीकरण दस्तुर जस्ता दस्तुर, शुल्क वा महसूल लगाउने वा कुनै जरिवाना वा कैद हुने व्यवस्था भएको कारणले मात्र कुनै विधेयक अर्थ विधेयक मानिने छैन।"
+        }
+      ],
+      "textNp": "(३) अर्थ विधेयक भन्नाले देहायमा उल्लिखित सबै वा कुनै विषयसँग सम्बन्ध राख्ने विधेयकलाई जनाउँछ:"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "If any question arises whether a Bill is a Money Bill or not, the decision of the Speaker thereon shall be final.",
+      "textNp": "(४) कुनै विधेयक अर्थ विधेयक हो होइन भन्ने प्रश्न उठेमा सभामुखको निर्णय अन्तिम हुनेछ।"
+    }
+  ],
+  "part_number": 9,
+  "titleNp": "विधेयक प्रस्तुत गर्ने विधि"
+}

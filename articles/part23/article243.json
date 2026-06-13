@@ -1,0 +1,106 @@
+{
+  "article_number": 243,
+  "title": "Functions, duties and powers of the Public Service Commission",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "It shall be the duty of the Public Service Commission to conduct examinations for the selection of suitable candidates to be appointed to the positions in the Civil Service. Explanation: For the purposes of this Article, \"positions in the Civil Service\" means all positions in the services of the Government of Nepal, other than the positions in the services of Army personnel, Nepal Police or Armed Police Force, Nepal and such other positions in the services as are excluded by an Act from the Civil Service.",
+      "textNp": "(१) निजामती सेबाको पदमा नियुक्तिका लागि उपयुक्त उम्मेदबार छुर्तोट गर्न परीक्षा सज्चालन गर्नु लोक सेवा आयोगको कर्तव्य हुनेछ ।\nस्पष्टीकरणः यस धाराको प्रयोजनका लागि \"निजामती सेबाको पद\" भन्नाले सैनिक वा नेपाल प्रहरी वा सशस्त्र प्रहरी बल, नेपालको कर्मचारीको सेबाको पद तथा निजामती सेबाको पद होइन भनी ऐन बमोजिम तोकिएको अन्य सेबाको पद बाहेक नेपाल सरकारका अरु सबै सेबाको पद सम्झनु पर्छ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The Public Service Commission shall conduct written examinations to be given for appointment to the offices of the Nepal Army, Nepal Police, Armed Police Force, Nepal, other Federal governmental services and of bodies corporate, other than the positions in the Civil Service. Explanation: For the purposes of this Article, \"body corporate\" means a corporation, company, bank or board of which more than fifty percent or more of the shares or assets is owned or controlled by the Government of Nepal, except a university or Education Service Commission, or a commission, corporation, authority, body, academy, board, centre, council and other body corporate of similar nature established under the Federal law or formed by the Government of Nepal.",
+      "textNp": "(२) निजामती सेबाको पद बाहेक नेपाली सेना, नेपाल प्रहरी, सशस्त्र प्रहरी बल, नेपाल, अन्य संधीय सरकारी सेवा र सङटित संस्थाको पदमा पदपूर्तिका लागि लिईने लिखित परीक्षा लोकसेवा आयोगले सज्चालन गर्नेछ ।\nस्पष्टीकरण: यस धाराको प्रयोजनका लागि \"सङटित संस्था\" भन्नाले विश्वविद्यालय र शिक्षक सेवा आयोग बाहेकका पचास प्रतिशत वा सो भन्दा बढी शेयर वा जायजेथामा नेपाल सरकारको स्वामित्व वा नियन्त्रण भएको संस्थान, कम्पनी, बैंक, समिति वा संधीय कानून बमोजिम स्थापित वा नेपाल सरकारद्वारा गटित आयोग, संस्थान, प्राधिकरण, निगम, प्रतिष्ठान, बोर्ड, केन्द्र, परिषद र यस्तै प्रकृतिका अन्य सङटित संस्था सम्झनु पर्छ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The Public Service Commission shall be consulted on the general principles to be followed in the course of making appointment and promotion to any position of the Nepal army, Nepal Police, Armed Police Force, Nepal and other Federal government services.",
+      "textNp": "(३) नेपाली सेना, नेपाल प्रहरी, सशस्त्र प्रहरी बल, नेपाल र अन्य संघीय सरकारी सेबाका पदमा बढुवा गर्दा अपनाउनु पर्ने सामान्य सिद्धान्तको विषयमा लोक सेवा आयोगको परामर्श लिनु पर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The Public Service Commission shall be consulted on the laws relating to the conditions of service of the employees in the service of a body corporate and on the general principles to be followed in the course of making promotion to any position of such service and taking departmental action against any such employee.",
+      "textNp": "(४) कुनै सइटित संस्थाको सेबाका कर्मचारीको सेबाका शर्त सम्बन्धी कानून र त्यस्तो सेबाका पदमा बढुवा र विभागीय कारवाही गर्दा अपनाउनु पर्ने सामान्य सिद्धान्तको विषयमा लोक सेवा आयोगको परामर्श लिनु पर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "No permanent appointment to any pensionable position chargeable on the Government of Nepal shall be made except in consultation with the Public Service Commission.",
+      "textNp": "(५) नेपाल सरकारबाट निवृत्तिभरण पाउने पदमा लोक सेवा आयोगको परामर्श बिना स्थायी नियुक्ति गरिने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "The Public Service Commission shall be consulted on the following subjects:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "matters concerning the law relating to the conditions of service of the Federal Civil Service;",
+          "textNp": "(क) संघीय निजामती सेबाको शर्त सम्बन्धी कानुनको विषयमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "the principles to be followed in making appointments to, promotions to, the Federal Civil Service or positions thereof and taking departmental action;",
+          "textNp": "(ख) संघीय निजामती सेवा वा पदमा नियुक्ति, बढुवा र विभागीय कारवाही गर्दा अपनाउनु पर्ने सिद्धान्तको विषयमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "matters concerning the suitability of any candidate for appointment to the Federal Civil Service position for a period of more than six months;",
+          "textNp": "(ग) संघीय निजामती सेबाको पदमा छु महीनाभन्दा बढी समयका लागि नियुक्ति गर्दा उम्मेदवारको उपयुक्तताको विषयमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "matters concerning the suitability of any candidate for transfer or promotion from a position in one type of Federal Civil Service to a position in other type of Federal Civil Service or transfer or promotion from other government service to the Federal Civil Service or for a change in service or transfer from a position in a State Civil Service to a position in the Federal Civil Service or from a position in the Federal Civil Service to a State Civil Service,",
+          "textNp": "(घ) कुनै एक प्रकारको संघीय निजामती सेबाको पदबाट अर्को प्रकारको संघीय निजामती सेबाको पदमा वा अन्य सरकारी सेबाबाट संघीय निजामती सेबामा सरुवा वा बढुवा गर्दा वा कुनै प्रदेशको निजामती सेबाको पदबाट संघीय निजामती सेबाको पदमा वा संघीय निजामती सेबाको पदबाट प्रदेश निजामती सेबाको पदमा सेवा परिवर्तन वा स्थानान्तरण गर्दा उम्मेदवारको उपयुक्तताको विषयमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "matters concerning the permanent transfer or promotion of an employee working in any position which does not require consultation with the Public Service Commission to any position which requires consultation with the Public Service Commission; and",
+          "textNp": "(ड) लोक सेवा आयोगको परामर्श लिनु नपर्ने अवस्थाको पदमा बहाल रहेको कर्मचारीलाई लोक सेवा आयोगको परामर्श लिनु पर्ने अवस्थाको पदमा स्थायी सरुवा वा बढुवा गर्ने विषयमा, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "f",
+          "text": "matters relating to departmental action against any employee of the Federal Civil Service.",
+          "textNp": "(च) संघीय निजामती सेबाको कर्मचारीलाई दिइने विभागीय सजायको विषयमा ।"
+        }
+      ],
+      "textNp": "(६) देहायका विषयमा लोक सेवा आयोगको परामर्श लिनु पर्नेछ-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "Notwithstanding anything contained in clause",
+      "textNp": "(७) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": ", matters falling within the jurisdiction of the Judicial Service Commission under Article 154 shall be governed by that Article.",
+      "textNp": "(६) मा जुनसुकै कुरा लेखिएको भए तापनि धारा १४४ बमोजिमको न्याय सेवा आयोगको अधिकार क्षेत्रभित्र पर्ने विषयमा सोही बमोजिम हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": "The Public Service Commission may so delegate any of its functions, duties and powers to its Chairperson or Member, an employee of the Government of Nepal as to be exercised and complied with subject to the specified conditions.",
+      "textNp": "(८) लोक सेवा आयोगले आफ्नो काम, कर्तव्य र अधिकार मध्ये कुनै काम, कर्तव्य र अधिकार आयोगको अध्यक्ष वा कुनै सदस्य वा नेपाल सरकारको कर्मचारीलाई तोकिएको शर्तको अधीनमा रही प्रयोग तथा पालन गर्ने गरी प्रत्यायोजन गर्न सक्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 9,
+      "text": "Other functions, duties and powers and rules of procedure of the Public Service Commission shall be as provided for in the Federal law.",
+      "textNp": "(९) लोक सेवा आयोगको अन्य काम, कर्तव्य र अधिकार संघीय कानून बमोजिम हुनेछ ।"
+    }
+  ],
+  "part_number": 23,
+  "titleNp": "लोक सेवा आयोगको काम कर्तव्य र अधिकार"
+}

@@ -1,0 +1,46 @@
+{
+  "article_number": 207,
+  "title": "Estimates of revenues and expenditures",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The State Minister for Finance shall, in respect of every financial year, lay before the State Assembly an annual estimate setting out, inter alia, the following matters:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "an estimate of revenues,",
+          "textNp": "(क) राजस्वको अनुमान,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "the moneys required to meet the charges on the State Consolidated Fund, and",
+          "textNp": "(ख) प्रदेश सञ्चित कोषमाथि व्ययभार हुने आवश्यक रकमहरू, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "the moneys required to meet the expenditure to be provided for by a State Appropriation Act.",
+          "textNp": "(ग) प्रदेश विनियोजन ऐन बमोजिम व्यय हुने आवश्यक रकमहरू ।"
+        }
+      ],
+      "textNp": "(१) प्रदेशको अर्थमन्त्रीले प्रत्येक आर्थिक बर्षको सम्बन्धमा प्रदेश सभा समक्ष देहायका कुरा समेत खुलाई बार्षिक अनुमान पेश गर्न सक्नेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The annual estimate to be laid pursuant to clause",
+      "textNp": "(२) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "shall also be accompanied by a statement of the expenses allocated to every Ministry in the previous financial year and particulars of whether the objectives of the expenses have been achieved.",
+      "textNp": "(१) बमोजिम बार्षिक अनुमान पेश गर्दा अघिल्लो आर्थिक बर्षमा प्रत्येक मन्त्रालयलाई छुट्याइएको खर्चको रकम र खर्च अनुसारको लक्ष्य हासिल भयो वा भएन त्यसको बिबरण पनि साथै पेश गर्नु पर्नेछ ।"
+    }
+  ],
+  "part_number": 16,
+  "titleNp": "राजस्व र व्ययको अनुमान"
+}

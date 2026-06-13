@@ -1,0 +1,70 @@
+{
+  "article_number": 160,
+  "title": "Chief Attorney",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be a Chief Attorney in every State, who shall be subordinate to the Attorney General.",
+      "textNp": "(१) महान्यायाधिवक्ताको मातहतमा रहने गरी प्रत्येक प्रदेशमा एक मुख्य न्यायाधिवक्ता रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The Chief of State shall, on recommendation of the concerned Chief Minister, appoint the Chief Attorney. The Chief Attorney shall hold office during the pleasure of the Chief Minister.",
+      "textNp": "(२) मुख्य न्यायाधिवक्ताको नियुक्ति सम्बन्धित मुख्यमन्त्रीको सिफारिसमा प्रदेश प्रमुखबाट हुनेछ । मुख्यमन्त्रीले चाहेको अबधिसम्म मुख्य न्यायाधिवक्ता आफ्नो पदमा बहाल रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "A person who is qualified to be appointed as a Judge of High Court shall be eligible to be appointed as the Chief Attorney.",
+      "textNp": "(३) उच्च अदालतको न्यायाधीश हुने योग्यता भएको व्यक्ति मुख्य न्यायाधिवक्ताको पदमा नियुक्तिका लागि योग्य हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The office of the Chief Attorney shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the Chief of State through the Chief Minister,",
+          "textNp": "(क) निजले मुख्यमन्त्री मार्फत प्रदेश प्रमुख समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if he or she is removed from office by the Chief of State on recommendation of the Chief Minister,",
+          "textNp": "(ख) निजलाई मुख्यमन्त्रीको सिफारिसमा प्रदेश प्रमुखले पदमुक्त गरेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if he or she dies.",
+          "textNp": "(ग) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(४) देहायको कुनै अवस्थामा मुख्य न्यायाधिवक्ताको पद रिक्त हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "The Chief Attorney shall be the chief legal advisor to the State Government. It shall be the duty of the Chief Attorney to give opinions and advices on constitutional and legal matters to the State Government and such other authorities as the State Government may specify.",
+      "textNp": "(५) मुख्य न्यायाधिवक्ता प्रदेश सरकारको मुख्य कानूनी सल्लाहकार हुनेछ र संबैधानिक एवं कानूनी विषयमा प्रदेश सरकार वा प्रदेश सरकारले तोकिदिएको अन्य अधिकारीलाई राय सल्लाह दिनु मुख्य न्यायाधिवक्ताको कर्तव्य हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "The Office of Attorney General shall manage the employees under the Office of Chief Attorney.",
+      "textNp": "(६) मुख्य न्यायाधिवक्ताको कार्यालय अन्तर्गतका कर्मचारीहरूको व्यवस्थापन महान्यायाधिबक्ताको कार्यालयले गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "The remuneration and other facilities of the Chief Attorney shall be similar to those of a Judge of High Court. The functions, duties and powers and other conditions of service of the Chief Attorney shall be as provided for in the State law.",
+      "textNp": "(७) मुख्य न्यायाधिवक्ताको पारिश्रमिक तथा अन्य सुविधा उच्च अदालतको न्यायाधीश सरह हुनेछ । मुख्य न्यायाधिवक्ताको काम, कर्तव्य र अधिकार तथा सेबाका अन्य शर्त प्रदेश कानून बमोजिम हुनेछ ।"
+    }
+  ],
+  "part_number": 12,
+  "titleNp": "मुख्य न्यायाधिवक्ता"
+}

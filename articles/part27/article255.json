@@ -1,0 +1,132 @@
+{
+  "article_number": 255,
+  "title": "National Dalit Commission",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be a National Dalit Commission of Nepal, consisting of a Chairperson and four other members.",
+      "textNp": "(१) नेपालमा एक राष्ट्रिय दलित आयोग रहनेछ जसमा अध्यक्ष र अन्य चार जना सदस्य रहनेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The President shall, on the recommendation of the Constitutional Council, appoint the Chairperson and members of the National Dalit Commission.",
+      "textNp": "(२) राष्ट्रपतिले संबैधानिक परिषदको सिफारिसमा राष्ट्रिय दलित आयोगका अध्यक्ष र सदस्यको नियुक्ति गर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The term of office of the Chairperson and members of the National Dalit Commission shall be six years from the date of appointment.",
+      "textNp": "(३) राष्ट्रिय दलित आयोगका अध्यक्ष तथा सदस्यको पदावधि नियुक्ति भएको मितिले छ बर्षको हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "Notwithstanding anything contained in clause",
+      "textNp": "(४) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": ", the office of the Chairperson or member of the National Dalit Commission shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the President,",
+          "textNp": "(क) निजले राष्ट्रपति समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if he or she attains the age of sixty-five years,",
+          "textNp": "(ख) निजको उमेर पैंसट्टी बर्ष पूरा भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if a motion of impeachment is passed against him or her under Article 101,",
+          "textNp": "(ग) निजको विरुद्ध धारा १०१ बमोजिम महाभियोगको प्रस्ताव पारित भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "if he or she is removed from office by the President on recommendation of the Constitutional Council on grounds of his or her inability to hold office and discharge the functions due to physical or mental illness,",
+          "textNp": "(घ) शारीरिक वा मानसिक अस्बस्थताको कारण सेबामा रही कार्य सम्पादन गर्न असमर्थ रहेको भनी संबैधानिक परिषदको सिफारिसमा राष्ट्रपतिले पदमुक्त गरेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "if he or she dies.",
+          "textNp": "(ङ) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(३) मा जुनसुकै कुरा लेखिएको भए तापनि देहायको कुनै अबस्थामा राष्ट्रिय दलित आयोगका अध्यक्ष वा सदस्यको पद रिक्त हुनेछः"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "The Chairperson and members appointed under clause",
+      "textNp": "(५) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "shall not be eligible for reappointment. Provided that a member may be appointed to the office of Chairperson, and when a member is so appointed as the Chairperson, his or her term of office shall be so computed as to include his or her term as the member.",
+      "textNp": "(२) बमोजिम नियुक्त अध्यक्ष तथा सदस्यको पुनः नियुक्ति हुन सक्ने छैन । तर सदस्यलाई अध्यक्षको पदमा नियुक्ति गर्न सकिनेछ र त्यस्तो सदस्य अध्यक्षको पदमा नियुक्ति भएमा निजको पदावधि गणना गर्दा सदस्य भएको अबधिलाई समेत जोडी गणना गरिनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "A person shall be eligible to be appointed as the Chairperson or a member of the National Dalit Commission if he or she possesses the following qualification:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "being a person having rendered outstanding contribution to the field of rights and interests of the Dalit community or human rights and law, for at least ten years,",
+          "textNp": "(क) कम्तीमा दश बर्ष दलित समुदायको हक हित वा मानव अधिकार र कानूनको क्षेत्रमा महत्वपूर्ण योगदान पुए्याएको दलित,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "in the case of the Chairperson, holding at least a bachelor's degree from a recognized university,",
+          "textNp": "(ख) अध्यक्षको हकमा भास्यताप्राप्त विश्वविद्यालयबाट कम्तीमा स्नातक उपाधि प्राप्त गरेको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "having attained the age of forty five years,",
+          "textNp": "(ग) पैतालिस बर्ष उमेर पूरा भएको,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "not being a member of any political party at the time of appointment, and",
+          "textNp": "(घ) नियुक्ति हुँदाको बखत कुनै राजनीतिक दलको सदस्य नरहेको, र"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "e",
+          "text": "being of high moral character.",
+          "textNp": "(ड) उच्च नैतिक चरित्र भएको ।"
+        }
+      ],
+      "textNp": "(६) देहायको योग्यता भएको व्यक्ति राष्ट्रिय दलित आयोगको अध्यक्ष वा सदस्यको पदमा नियुक्तिका लागि योग्य हुनेछः"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "The remuneration and conditions of service of the Chairperson and members of the National Dalit Commission shall be as provided for in the Federal law, and their remuneration and conditions of service shall not, so long as they hold office, be altered to their disadvantage. Provided that this provision shall not apply in cases where a state of emergency is declared because of extreme economic disarrays.",
+      "textNp": "(७) राष्ट्रिय दलित आयोगको अध्यक्ष र सदस्यको पारिश्रमिक र सेबाका शर्त संधीय कानून बमोजिम हुनेछ र निजलाई मर्का पर्ने गरी पारिश्रमिक र सेबाका शर्त परिवर्तन गरिने छैन । तर चरम आर्थिक बिश्रृंखलताका कारण सङ्कलकल घोषणा भएको अबस्थामा यो व्यवस्था लागू हुने छैन ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": "A person once appointed as the Chairperson or a member of the National Dalit Commission shall not be eligible for appointment in other government service. Provided that nothing in this clause shall be deemed to be a bar to the appointment to any political position or to any position which has the responsibility of making investigations, inquiries or findings on any subject, or to any position which has the responsibility of submitting advice, opinion or recommendation after carrying out a study or research on any subject.",
+      "textNp": "(८) राष्ट्रिय दलित आयोगको अध्यक्ष वा सदस्य भइसकेको व्यक्ति अन्य सरकारी सेबामा नियुक्तिका लागि ग्राहय हुने छैन । तर कुनै राजनीतिक पदमा वा कुनै विषयको अनुसन्धान, जाँचबुझ वा छानबीन गर्ने वा कुनै विषयको अध्ययन वा अन्वेषण गरी राय, मन्तव्य वा सिफारिस पेश गर्ने कुनै पदमा नियुक्त भई काम गर्न यस उपधारामा लेखिएको कुनै कुराले बाधा पुए्याएको मानिने छैन ।"
+    }
+  ],
+  "part_number": 27,
+  "titleNp": "राष्ट्रिय दलित आयोग"
+}

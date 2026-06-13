@@ -1,0 +1,26 @@
+{
+  "article_number": 67,
+  "title": "Vice-President",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be a Vice-president of Nepal.",
+      "textNp": "(१) नेपालमा एक उपराष्ट्रपति रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The functions to be performed by the President shall be performed by the Vice-president during the absence of the President.",
+      "textNp": "(२) राष्ट्रपतिको अनुपस्थितिमा राष्ट्रपतिबाट गरिने कार्यहरू उपराष्ट्रपतिबाट सम्पादन गरिनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "If a person who holds a political office to be filled by way of election, nomination or appointment is appointed as the Vice-president, his or her such office shall ipso facto be vacant.",
+      "textNp": "(३) निर्बाचन, मनोनयन वा नियुक्ति हुने राजनीतिक पदमा बहाल रहेको कुनै व्यक्ति उपराष्ट्रपतिको पदमा निर्बाचित भएमा निजको त्यस्तो पद स्वतः रिक्त हुनेछ ।"
+    }
+  ],
+  "part_number": 6,
+  "titleNp": "उपराष्ट्रपति"
+}

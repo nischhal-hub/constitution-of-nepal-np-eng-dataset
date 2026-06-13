@@ -1,0 +1,58 @@
+{
+  "article_number": 234,
+  "title": "Inter-State Council",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "There shall be an Inter-State Council as follows to settle political disputes arising between the Federation and a State and between States:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "Prime Minister - Chairperson",
+          "textNp": "(क) प्रधानमन्त्री - अध्यक्ष,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "Minister for Home Affairs of the Government of Nepal - Member",
+          "textNp": "(ख) नेपाल सरकारका गृहमन्त्री - सदस्य,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "Minister for Finance of the Government of Nepal - Member",
+          "textNp": "(ग) नेपाल सरकारका अर्थमन्त्री - सदस्य,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "Chief Ministers of the concerned States - Member",
+          "textNp": "(घ) सम्बन्धित प्रदेशका मुख्यमन्त्री - सदस्य।"
+        }
+      ],
+      "textNp": "(१) संघ र प्रदेश बीच तथा प्रदेश-प्रदेश बीच उत्पन्न राजनीतिक बिबाद समाधान गर्न देहाय बमोजिमको एक अन्तर प्रदेश परिषद रहनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The Inter-State Council may meet as required.",
+      "textNp": "(२) अन्तर प्रदेश परिषदको बैठक आवश्यकता अनुसार बस्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "The Inter-State Council may invite to its meeting a Minister of the Government of Nepal and a Minister of the concerned State who is responsible for the matter of dispute and a concerned expert.",
+      "textNp": "(३) अन्तर प्रदेश परिषदले आफ्नो बैठकमा बिबादको बिषयसँग सम्बन्धित नेपाल सरकारको मन्त्री र सम्बन्धित प्रदेशको मन्त्री तथा विशेषज्ञलाई आमन्त्रण गर्न सक्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The rules of procedures of the meeting of the Inter-State Council shall be as determined by the Council itself.",
+      "textNp": "(४) अन्तर प्रदेश परिषदको बैठक सम्बन्धी कार्यबिधि सो परिषद आफैले निर्धारण गरे बमोजिम हुनेछ ।"
+    }
+  ],
+  "part_number": 20,
+  "titleNp": "अन्तर प्रदेश परिषद"
+}

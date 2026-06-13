@@ -1,0 +1,208 @@
+{
+  "article_number": 298,
+  "title": "Provisions relating to formation of Council of Ministers",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The Council of Ministers existing at the time of commencement of this Constitution shall continue to exist until the Council of Ministers set forth in clause",
+      "textNp": "(१) यो संविधान प्रारम्भ हुँदाका बखत कायम रहेको मन्त्रिपरिषद उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "is formed.",
+      "textNp": "(२) बमोजिमको मन्त्रिपरिषद गठन नभए सम्म कायम रहनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The Prime Minister shall, on the basis of political understanding, be elected no later than seven days after the date of the commencement of this Constitution where the Legislature-Parliament is not in recess at the time of commencement of this Constitution, and after the date on which the session of the Legislature-Parliament summoned in accordance with clause",
+      "textNp": "(२) यो संविधान प्रारम्भ हुँदाका बखत व्यवस्थापिका—संसदको अधिवेशन चलिरहेको रहेछ भने यो संविधान प्रारम्भ भएको मितिले र अधिवेशन चलिरहेको रहेनछ भने धारा २९६ को उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "of Article 286 commences where the Legislature-Parliament is in recess, and a Council of Ministers shall be formed under his or her chairpersonship.",
+      "textNp": "(६) बमोजिम आह्वान गरिएको व्यवस्थापिका-संसदको अधिवेशन प्रारम्भ भएको मितिले सात दिनभित्र राजनीतिक सहमतिका आधारमा प्रधानमन्त्रीको निर्वाचन सम्पन्न गरी निजको अध्यक्षतामा मन्त्रिपरिषदको गठन हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "In the event of failure to have an understanding under clause",
+      "textNp": "(३) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": ", the Prime Minister shall be elected by a majority of all the then members of the Legislature-Parliament.",
+      "textNp": "(२) बमोजिम सहमति कायम हुन नसकेमा व्यवस्थापिका—संसदको तत्काल कायम रहेका सम्पूर्ण सदस्य संख्याको बहुमतको आधारमा प्रधानमन्त्री निर्वाचित हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 4,
+      "text": "The composition and allocation of portfolios of the Council of Ministers to be formed in accordance with this Article shall be made through mutual understanding.",
+      "textNp": "(४) यस धारा बमोजिम गठन हुने मन्त्रिपरिषदको संरचना र कार्य विभाजन आपसी सहमतिबाट तय गरिनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": "The Council of Ministers to be formed in accordance with this Article shall consist of a Deputy Prime Minister and other Ministers, as required.",
+      "textNp": "(५) यस धारा बमोजिम गठन हुने मन्त्रिपरिषदमा आवश्यकता अनुसार उपप्रधानमन्त्री र अन्य मन्त्रीहरू रहनेछन् ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 6,
+      "text": "The Prime Minister appointed in accordance with this Article shall, in appointing Ministers in accordance with clause",
+      "textNp": "(६) यस धारा बमोजिम नियुक्त प्रधानमन्त्रीले उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 5,
+      "text": ", appoint Ministers from amongst the members of the Legislature-Parliament, on the recommendation of the concerned party.",
+      "textNp": "(५) बमोजिम मन्त्री नियुक्ति गर्दा सम्बन्धित दलको सिफारिसमा व्यवस्थापिका—संसदका सदस्यहरू मध्येबाट नियुक्ति गर्नु पर्नेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 7,
+      "text": "The Prime Minister and other Ministers appointed in accordance with this Article shall be collectively responsible to the Legislature-Parliament, and the Ministers shall be individually responsible to the Prime Minister and the Legislature- Parliament for the work of their respective Ministries.",
+      "textNp": "(७) यस धारा बमोजिम नियुक्त प्रधानमन्त्री र अन्य मन्त्रीहरू व्यवस्थापिका-संसदप्रति सामूहिक रूपमा उत्तरदायी हुनेछन् र मन्त्रीहरू आफ्ना मन्त्रालयको कामका लागि व्यक्तिगत रूपमा प्रधानमन्त्री र व्यवस्थापिका—संसदप्रति उत्तरदायी हुनेछन्।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": "The office of the Prime Minister appointed in accordance with this Article shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the President,",
+          "textNp": "(क) निजले राष्ट्रपति समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if a vote of no-confidence is passed against him or her or a vote of confidence is not passed in accordance with clause",
+          "textNp": "(ख) उपधारा"
+        }
+      ],
+      "textNp": "(८) देहायको कुनै अवस्थामा यस धारा बमोजिम नियुक्त प्रधानमन्त्री आफ्नो पदबाट मुक्त हुनेछ:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 14,
+      "text": ",",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if he or she ceases to be a member of the Legislature-Parliament,",
+          "textNp": "(ग) निज व्यवस्थापिका—संसदको सदस्य नरहेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "if he or she dies.",
+          "textNp": "(घ) निजको मृत्यु भएमा।"
+        }
+      ],
+      "textNp": "(१४) बमोजिम निजको विरुद्ध अविश्वासको प्रस्ताव पारित भएमा वा विश्वासको प्रस्ताव पारित हुन नसकेमा,"
+    },
+    {
+      "type": "clause",
+      "clause_number": 9,
+      "text": "The office of the Deputy Prime Minister, Minister, Minister of State and Assistance Minister appointed in accordance with this Article shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the Prime Minister,",
+          "textNp": "(क) निजले प्रधानमन्त्री समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if the Prime Minister is removed from office in accordance with clause",
+          "textNp": "(ख) उपधारा"
+        }
+      ],
+      "textNp": "(९) यस धारा बमोजिम नियुक्त उप—प्रधानमन्त्री, मन्त्री, राज्य मन्त्री तथा सहायक मन्त्री देहायको कुनै अवस्थामा आफ्नो पदबाट मुक्त हुनेछन्:-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": ",",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if he or she is removed from office by the Prime Minister on the recommendation or advice of the concerned party,",
+          "textNp": "(ग) सम्बन्धित दलको सिफारिसमा वा सम्बन्धित दलसँगको सल्लाहमा प्रधानमन्त्रीले निजलाई पदमुक्त गरेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "if he or she dies.",
+          "textNp": "(घ) निजको मृत्यु भएमा।"
+        }
+      ],
+      "textNp": "(द) बमोजिम प्रधानमन्त्री आफ्नो पदबाट मुक्त भएमा,"
+    },
+    {
+      "type": "clause",
+      "clause_number": 10,
+      "text": "Even though the office of the Prime Minister falls vacant under clause",
+      "textNp": "(१०) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 8,
+      "text": ", the same Council of Ministers shall continue to act until another Council of Ministers is constituted.",
+      "textNp": "(द) बमोजिम प्रधानमन्त्री आफ्नो पदबाट मुक्त भए पनि अर्को मन्त्रिपरिषद गठन नभएसम्म सोही मन्त्रिपरिषदले कार्य सञ्चालन गरी रहनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 11,
+      "text": "If the Prime Minister appointed in accordance with this Article dies, the Deputy Prime Minister or senior-most Minister shall act as the Prime Minister until another Prime Minister is appointed.",
+      "textNp": "(११) यस धारा बमोजिम नियुक्त प्रधानमन्त्रीको मृत्यु भएमा अर्को प्रधानमन्त्रीको चयन नभएसम्मका लागि उप—प्रधानमन्त्री वा बरिष्ठतम मन्त्रीले प्रधानमन्त्रीको रूपमा कार्य सञ्चालन गर्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 12,
+      "text": "The Prime Minister appointed in accordance with this Article may, whenever he or she considers necessary or appropriate to show/clarify that he or she has confidence from the Legislature-Parliament, table a resolution to that effect in the Legislature-Parliament for the vote of confidence.",
+      "textNp": "(१२) यस धारा बमोजिम नियुक्त प्रधानमन्त्रीले कुनै पनि बखत आफूमाथि व्यवस्थापिका—संसदको विश्वास छ भन्ने कुरा स्पष्ट गर्न आवश्यक वा उपयुक्त ठानेमा विश्वासको मतका लागि व्यवस्थापिका—संसद समक्ष प्रस्ताव राख्न सक्नेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 13,
+      "text": "At least one-fourth of the total number of the then members of the Legislature-Parliament may table in writing a motion of no-confidence against the Prime Minister appointed in accordance with this Article. Provided that a motion of no confidence shall not be tabled more than once in six moths' period against the same Prime Minister appointed in accordance with this Article.",
+      "textNp": "(१३) व्यवस्थापिका—संसदका सम्पूर्ण सदस्य संख्याको कम्तीमा एक चौथाइ सदस्यले यस धारा बमोजिम नियुक्त प्रधानमन्त्री उपर व्यवस्थापिका—संसदको विश्वास छैन भनी लिखित रूपमा अविश्वासको प्रस्ताव पेश गर्न सक्नेछन्। तर यस धारा बमोजिम नियुक्त एउटै प्रधानमन्त्री उपर छ महीनामा एक पटकभन्दा बढी अविश्वासको प्रस्ताव पेश गर्न सकिने छैन।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 14,
+      "text": "A motion tabled under clauses",
+      "textNp": "(१४) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 12,
+      "text": "and",
+      "textNp": "(१२) वा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 13,
+      "text": "shall be decided by a majority of the total number of the then members of the Legislature Parliament.",
+      "textNp": "(१३) बमोजिमको प्रस्तावको निर्णय व्यवस्थापिका-संसदमा तत्काल कायम रहेका सम्पूर्ण सदस्य संख्याको बहुमतबाट हुनेछ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 15,
+      "text": "The Government of Nepal shall, after the commencement of this Constitution, exercise the powers of a State until the Council of Ministers of the State set forth in this Constitution is formed.",
+      "textNp": "(१५) यो संविधान प्रारम्भ भएपछि यस संविधान बमोजिमको प्रदेश मन्त्रिपरिषदको गठन नभएसम्म प्रदेशको कार्यकारिणी अधिकार नेपाल सरकारले प्रयोग गर्नेछ।"
+    }
+  ],
+  "part_number": 33,
+  "titleNp": "मन्त्रिपरिषदको गठन सम्बन्धी व्यवस्था"
+}

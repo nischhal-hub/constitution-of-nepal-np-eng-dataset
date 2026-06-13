@@ -1,0 +1,40 @@
+{
+  "article_number": 165,
+  "title": "Vacation of office of Chief of State",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The office of the Chief of State shall become vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the President,",
+          "textNp": "(क) निजले राष्ट्रपति समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if his or her term of office expires and he or she is removed from office by the President prior to expiration of the term,",
+          "textNp": "(ख) निजको पदावधि समाप्त भएमा वा सो अगाबै राष्ट्रपतिले निजलाई पदमुक्त गरेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if he or she dies.",
+          "textNp": "(ग) निजको मृत्यु भएमा।"
+        }
+      ],
+      "textNp": "(१) देहायको कुनै अवस्थामा प्रदेश प्रमुखको पद रिक्त हुनेछ:"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "If the office of the Chief of State of any State falls vacant, the President may so designate the Chief of State of another State to act as such also for such State.",
+      "textNp": "(२) कुनै प्रदेशको प्रदेश प्रमुखको पद रिक्त भएको अवस्थामा प्रदेश प्रमुखको नियुक्ति नभएसम्मका लागि राष्ट्रपतिले अर्को कुनै प्रदेशको प्रदेश प्रमुखलाई त्यस्तो प्रदेशको समेत कामकाज गर्ने गरी तोक्न सक्नेछ।"
+    }
+  ],
+  "part_number": 13,
+  "titleNp": "प्रदेश प्रमुखको पद रिक्त हुने अवस्था"
+}

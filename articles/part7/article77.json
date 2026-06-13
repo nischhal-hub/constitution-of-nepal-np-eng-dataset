@@ -1,0 +1,110 @@
+{
+  "article_number": 77,
+  "title": "Vacation of office of Prime Minister and Minister",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "The office of the Prime Minister shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the President,",
+          "textNp": "(क) निजले राष्ट्रपति समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if a vote of confidence is not passed or a vote of no-confidence is passed against him or her under Article 100,",
+          "textNp": "(ख) धारा १०० बमोजिम विश्वासको प्रस्ताव पारित हुन नसकेमा वा निजको विरुद्ध अविश्वासको प्रस्ताव पारित भएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if he or she ceases to be a member of the House of Representatives,",
+          "textNp": "(ग) निज प्रतिनिधि सभाको सदस्य नरहेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "if he or she dies.",
+          "textNp": "(घ) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(१) देहायको कुनै अवस्थामा प्रधानमन्त्रीको पद रिक्त हुनेछः-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "The office of a Minister shall be vacant in any of the following circumstances:",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": "if he or she tenders resignation in writing to the Prime Minister,",
+          "textNp": "(क) निजले प्रधानमन्त्री समक्ष लिखित राजीनामा दिएमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "if the Prime Minister removes him or her from office,",
+          "textNp": "(ख) प्रधानमन्त्रीले निजलाई पदमुक्त गरेमा,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "if the office of Prime Minister falls vacant under sub-clause",
+          "textNp": "(ग) उपधारा"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "a",
+          "text": ",",
+          "textNp": "(१) को खण्ड"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "b",
+          "text": "or",
+          "textNp": "(क) ,"
+        },
+        {
+          "type": "subclause",
+          "subclause_number": "c",
+          "text": "of clause",
+          "textNp": "(ख) वा"
+        }
+      ],
+      "textNp": "(२) देहायको कुनै अवस्थामा मन्त्रीको पद रिक्त हुनेछः-"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": ",",
+      "subclauses": [
+        {
+          "type": "subclause",
+          "subclause_number": "d",
+          "text": "if he or she dies.",
+          "textNp": "(घ) निजको मृत्यु भएमा ।"
+        }
+      ],
+      "textNp": "(ग) बमोजिम प्रधानमन्त्रीको पद रिक्त भएमा,"
+    },
+    {
+      "type": "clause",
+      "clause_number": 3,
+      "text": "If the office of Prime Minister falls vacant under clause",
+      "textNp": "(३) उपधारा"
+    },
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": ", the same Council of Ministers shall continue to act until another Council of Ministers is constituted. Provided that if the Prime Minister dies, the senior-most Minister shall act as the Prime Minister until a new Prime Minister is appointed.",
+      "textNp": "(१) बमोजिम प्रधानमन्त्रीको पद रिक्त भएमा अर्को मन्त्रिपरिषद गटन नभएसम्म सोही मन्त्रिपरिषदले कार्य सज्चालन गर्नेछ । तर प्रधानमन्त्रीको मृत्यु भएमा अर्को प्रधानमन्त्री नियुक्ति नभएसम्मका लागि बरिष्ठतम मन्त्रीले प्रधानमन्त्रीको रूपमा कार्य सज्चालन गर्नेछु ।"
+    }
+  ],
+  "part_number": 7,
+  "titleNp": "प्रधानमन्त्री तथा मन्त्रीको पद रिक्त हुने अवस्था"
+}

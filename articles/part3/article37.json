@@ -1,0 +1,20 @@
+{
+  "article_number": 37,
+  "title": "Right to housing",
+  "content": [
+    {
+      "type": "clause",
+      "clause_number": 1,
+      "text": "Every citizen shall have the right to an appropriate housing.",
+      "textNp": "(१) प्रत्येक नागरिकलाई उपयुक्त आवासको हक हुनेछ ।"
+    },
+    {
+      "type": "clause",
+      "clause_number": 2,
+      "text": "No citizen shall be evicted from the residence owned by him or her nor shall his or her residence be infringed except in accordance with law.",
+      "textNp": "(२) कानून बमोजिम बाहेक कुनै पनि नागरिकलाई निजको स्वामित्वमा रहेको बासस्थानबाट हटाइने वा अतिक्रमण गरिने छैन ।"
+    }
+  ],
+  "part_number": 3,
+  "titleNp": "आवासको हक"
+}
