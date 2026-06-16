@@ -2,6 +2,8 @@
 
 This repository contains a structured, bilingual (English and Nepali) JSON dataset of the **Constitution of Nepal (संविधान सभाबाट जारी भएको नेपालको संविधान)**. It is designed to be developer-friendly, easily parsed, and suitable for building applications, search engines, or reference tools.
 
+This project was originally forked from: [computerclubkec/constitution-of-nepal-dataset](https://github.com/computerclubkec/constitution-of-nepal-dataset)
+
 ---
 
 ## 📂 Repository Structure
