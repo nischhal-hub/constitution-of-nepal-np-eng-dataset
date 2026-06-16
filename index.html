@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constitution of Nepal — नेपालको संविधान</title>
+  
+  <!-- Typography Import -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Geist:wght@300;400;500;600;700&display=swap');
+  </style>
+
+  <!-- CSS Design System -->
+  <style>
+    :root {
+      /* Typography */
+      --font-eng: 'Grift', 'Geist', 'Inter', -apple-system, sans-serif;
+      --font-nep: 'Poppins', 'Mukta', 'Segoe UI', sans-serif;
+      
+      /* Color Palette (Light Mode) */
+      --bg-page: #f6f8fa;
+      --bg-panel: #ffffff;
+      --bg-hover: #f1f5f9;
+      --bg-active: #e2e8f0;
+      --card-bg: #f8fafc;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      
+      /* Patriotic Accent Colors */
+      --accent-crimson: #dc143c;
+      --accent-blue: #003893;
+      --accent-bg-crimson: rgba(220, 20, 60, 0.05);
+      --accent-bg-blue: rgba(0, 56, 147, 0.06);
+      
+      /* Layout & Shadows */
+      --shadow-subtle: 0 4px 20px -2px rgba(0, 0, 0, 0.03), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
+      --shadow-card: 0 2px 8px -1px rgba(0, 0, 0, 0.02), 0 1px 3px -1px rgba(0, 0, 0, 0.01);
+      --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-medium: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Dark Mode overrides */
+    [data-theme="dark"] {
+      --bg-page: #090c15;
+      --bg-panel: #111522;
+      --bg-hover: #1e2538;
+      --bg-active: #2a344e;
+      --card-bg: #161b2a;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      
+      --accent-crimson: #ff4d6d;
+      --accent-blue: #3b82f6;
+      --accent-bg-crimson: rgba(255, 77, 109, 0.08);
+      --accent-bg-blue: rgba(59, 130, 246, 0.08);
+      
+      --shadow-subtle: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
+      --shadow-card: 0 4px 12px -2px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Reset & Base styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      display: flex;
+      flex-direction: column;
+      transition: background-color var(--transition-medium), color var(--transition-medium);
+    }
+
+    /* Set active font based on language state */
+    body.lang-en {
+      font-family: var(--font-eng);
+      line-height: 1.6;
+    }
+
+    body.lang-np {
+      font-family: var(--font-nep);
+      line-height: 1.8;
+      font-size: 0.98rem;
+    }
+
+    /* Layout structure */
+    .app-header {
+      background-color: var(--bg-panel);
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 2rem;
+      box-shadow: var(--shadow-subtle);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      transition: background-color var(--transition-medium);
+    }
+
+    .app-body {
+      display: flex;
+      flex: 1;
+      height: calc(100vh - 70px);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Header Logo */
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .nepal-logo {
+      width: 24px;
+      height: 28px;
+      transition: transform var(--transition-medium);
+    }
+
+    .logo-container:hover .nepal-logo {
+      transform: scale(1.05) rotate(-2deg);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title-en {
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .logo-title-np {
+      font-family: var(--font-nep);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-top: -2px;
+    }
+
+    /* Header Controls */
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* Toggle Switch Style */
+    .toggle-container {
+      display: flex;
+      align-items: center;
+      background: var(--bg-hover);
+      padding: 0.25rem;
+      border-radius: 9999px;
+      position: relative;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color var(--transition-fast);
+    }
+
+    .toggle-option {
+      padding: 0.35rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 9999px;
+      z-index: 2;
+      transition: color var(--transition-fast);
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .toggle-option.active {
+      color: #ffffff;
+    }
+
+    .toggle-slider {
+      position: absolute;
+      top: 0.25rem;
+      left: 0.25rem;
+      bottom: 0.25rem;
+      width: calc(50% - 0.25rem);
+      background-color: var(--accent-crimson);
+      border-radius: 9999px;
+      z-index: 1;
+      transition: transform var(--transition-medium), background-color var(--transition-fast);
+    }
+
+    body.lang-en .toggle-slider {
+      transform: translateX(0);
+    }
+
+    body.lang-np .toggle-slider {
+      transform: translateX(100%);
+    }
+
+    /* Dark Mode Toggle Button */
+    .icon-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      color: var(--text-secondary);
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .icon-button:hover {
+      background-color: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .icon-button svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2;
+    }
+
+    /* Sidebar Navigation */
+    .sidebar {
+      width: 320px;
+      height: 100%;
+      background-color: var(--bg-panel);
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      overflow: hidden;
+      transition: transform var(--transition-medium), background-color var(--transition-medium);
+      z-index: 90;
+    }
+
+    /* Search Container */
+    .search-container {
+      padding: 1.25rem;
+      position: relative;
+    }
+
+    .search-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      width: 100%;
+      background-color: var(--bg-page);
+      border: none;
+      outline: none;
+      padding: 0.75rem 1rem 0.75rem 2.5rem;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    body.lang-np .search-input {
+      font-family: var(--font-nep);
+    }
+
+    body.lang-en .search-input {
+      font-family: var(--font-eng);
+    }
+
+    .search-input:focus {
+      background-color: var(--bg-panel);
+      box-shadow: 0 0 0 2px var(--bg-active), var(--shadow-subtle);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 0.85rem;
+      color: var(--text-muted);
+      pointer-events: none;
+      width: 16px;
+      height: 16px;
+    }
+
+    .clear-search-btn {
+      position: absolute;
+      right: 0.85rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+    }
+
+    .clear-search-btn:hover {
+      color: var(--text-primary);
+    }
+
+    /* Navigation List */
+    .navigation-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 0 0.75rem 1.5rem 0.75rem;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+      user-select: none;
+      margin-bottom: 0.25rem;
+    }
+
+    .nav-item:hover {
+      background-color: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .nav-item.active {
+      background-color: var(--accent-bg-crimson);
+      color: var(--accent-crimson);
+    }
+
+    /* Accordion Section */
+    .part-accordion {
+      margin-bottom: 0.25rem;
+    }
+
+    .part-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8rem 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      transition: background-color var(--transition-fast);
+      user-select: none;
+    }
+
+    .part-header:hover {
+      background-color: var(--bg-hover);
+    }
+
+    .part-header.active {
+      color: var(--accent-blue);
+    }
+
+    .part-header-left {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+      padding-right: 0.5rem;
+    }
+
+    .part-header-number {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .part-header-title {
+      line-height: 1.3;
+    }
+
+    .part-chevron {
+      color: var(--text-muted);
+      width: 16px;
+      height: 16px;
+      transition: transform var(--transition-medium);
+      flex-shrink: 0;
+    }
+
+    .part-accordion.expanded .part-chevron {
+      transform: rotate(180deg);
+    }
+
+    .part-articles-list {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height var(--transition-medium);
+      padding-left: 0.75rem;
+    }
+
+    .part-accordion.expanded .part-articles-list {
+      max-height: 2000px; /* arbitrary high value for fluid height transitions */
+    }
+
+    .article-nav-item {
+      display: flex;
+      flex-direction: column;
+      padding: 0.6rem 0.85rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin: 0.2rem 0;
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+      position: relative;
+    }
+
+    .article-nav-item:hover {
+      background-color: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .article-nav-item.active {
+      background-color: var(--accent-bg-blue);
+      color: var(--accent-blue);
+      font-weight: 500;
+    }
+
+    .article-nav-item.active::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 25%;
+      bottom: 25%;
+      width: 3px;
+      background-color: var(--accent-blue);
+      border-radius: 0 4px 4px 0;
+    }
+
+    .article-nav-number {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-bottom: 0.1rem;
+    }
+
+    .article-nav-title {
+      line-height: 1.4;
+    }
+
+    /* Main Viewer Panel */
+    .viewer-panel {
+      flex: 1;
+      height: 100%;
+      padding: 2.5rem 3rem;
+      overflow-y: auto;
+      background-color: var(--bg-panel);
+      transition: background-color var(--transition-medium);
+      position: relative;
+    }
+
+    .content-container {
+      max-width: 800px;
+      margin: 0 auto;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    .content-container.loaded {
+      animation: fadeInContent var(--transition-medium) forwards;
+    }
+
+    @keyframes fadeInContent {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Content Typography & Elements */
+    .content-meta {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-blue);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .content-meta span.divider {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background-color: var(--text-muted);
+      display: inline-block;
+    }
+
+    .content-title {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    /* Summary Card style - Minimal and elegant */
+    .summary-card {
+      background-color: var(--accent-bg-blue);
+      padding: 1.5rem;
+      border-radius: 14px;
+      margin-bottom: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .summary-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--accent-crimson) 0%, var(--accent-blue) 100%);
+    }
+
+    .summary-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-blue);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .summary-title svg {
+      width: 14px;
+      height: 14px;
+      stroke-width: 2.5;
+    }
+
+    .summary-text {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    body.lang-np .summary-text {
+      font-style: normal;
+      line-height: 1.8;
+    }
+
+    /* Clause Items */
+    .clause-list {
+      list-style-type: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .clause-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .clause-number {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent-crimson);
+      background-color: var(--accent-bg-crimson);
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .clause-text {
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      line-height: 1.7;
+    }
+
+    body.lang-np .clause-text {
+      font-size: 1.08rem;
+      line-height: 1.9;
+    }
+
+    /* Keywords tags */
+    .keywords-container {
+      margin-top: 3rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .keywords-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-right: 0.5rem;
+    }
+
+    .keyword-tag {
+      background-color: var(--bg-hover);
+      color: var(--text-secondary);
+      padding: 0.3rem 0.8rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+      user-select: none;
+    }
+
+    .keyword-tag:hover {
+      background-color: var(--accent-bg-crimson);
+      color: var(--accent-crimson);
+    }
+
+    /* Search Results in Sidebar */
+    .search-results-header {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding: 0.5rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .search-results-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .search-result-item {
+      padding: 0.8rem 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color var(--transition-fast);
+      margin-bottom: 0.25rem;
+    }
+
+    .search-result-item:hover {
+      background-color: var(--bg-hover);
+    }
+
+    .search-result-item.active {
+      background-color: var(--accent-bg-blue);
+    }
+
+    .search-result-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.25rem;
+    }
+
+    .search-result-type {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+    }
+
+    .search-result-type.article-type {
+      background-color: var(--accent-bg-blue);
+      color: var(--accent-blue);
+    }
+
+    .search-result-type.preamble-type {
+      background-color: var(--accent-bg-crimson);
+      color: var(--accent-crimson);
+    }
+
+    .search-result-id {
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .search-result-title {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .search-result-snippet {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      margin-top: 0.25rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .highlight {
+      background-color: rgba(255, 235, 59, 0.35);
+      color: inherit;
+      padding: 0.05rem 0.15rem;
+      border-radius: 3px;
+    }
+
+    [data-theme="dark"] .highlight {
+      background-color: rgba(255, 235, 59, 0.18);
+    }
+
+    /* Skeleton Loading state */
+    .skeleton-loader {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .skeleton {
+      background: linear-gradient(90deg, var(--bg-hover) 25%, var(--bg-active) 50%, var(--bg-hover) 75%);
+      background-size: 200% 100%;
+      animation: loadingSkeleton 1.5s infinite;
+      border-radius: 8px;
+    }
+
+    @keyframes loadingSkeleton {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+
+    .skeleton-meta { height: 16px; width: 150px; }
+    .skeleton-title { height: 40px; width: 400px; margin-bottom: 1rem; }
+    .skeleton-card { height: 120px; width: 100%; border-radius: 14px; }
+    .skeleton-clause { height: 60px; width: 100%; }
+
+    /* Mobile Hamburguer button and Overlay */
+    .mobile-menu-btn {
+      display: none;
+    }
+
+    .sidebar-overlay {
+      display: none;
+      position: fixed;
+      top: 70px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(0, 0, 0, 0.4);
+      z-index: 85;
+      backdrop-filter: blur(2px);
+      opacity: 0;
+      transition: opacity var(--transition-medium);
+    }
+
+    /* Empty state */
+    .empty-state {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      text-align: center;
+      color: var(--text-secondary);
+      padding: 2rem;
+    }
+
+    .empty-state svg {
+      width: 48px;
+      height: 48px;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      stroke-width: 1.5;
+    }
+
+    .empty-state h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: var(--text-primary);
+    }
+
+    .empty-state p {
+      font-size: 0.88rem;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--text-muted);
+      border-radius: 10px;
+      opacity: 0.5;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--text-secondary);
+    }
+
+    /* Responsiveness */
+    @media (max-width: 900px) {
+      .app-header {
+        padding: 0 1rem;
+      }
+      .viewer-panel {
+        padding: 2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .mobile-menu-btn {
+        display: flex;
+      }
+
+      .sidebar {
+        position: fixed;
+        top: 70px;
+        bottom: 0;
+        left: 0;
+        width: 280px;
+        transform: translateX(-100%);
+        box-shadow: var(--shadow-subtle);
+        height: calc(100vh - 70px);
+      }
+
+      .sidebar.open {
+        transform: translateX(0);
+      }
+
+      .sidebar-overlay.open {
+        display: block;
+        opacity: 1;
+      }
+
+      .viewer-panel {
+        padding: 1.5rem 1rem;
+      }
+
+      .content-title {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body class="lang-np">
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="logo-container" id="logo-btn">
+      <svg class="nepal-logo" viewBox="0 0 24 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 2L18 13H8L20 25H4V2Z" fill="url(#nepalFlagGradient)" stroke="#003893" stroke-width="1.5" stroke-linejoin="round" />
+        <defs>
+          <linearGradient id="nepalFlagGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#DC143C" />
+            <stop offset="100%" stop-color="#B21030" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-title-en font-eng">Nepal Constitution</span>
+        <span class="logo-title-np font-nep">नेपालको संविधान</span>
+      </div>
+    </div>
+
+    <div class="header-controls">
+      <!-- Toggle Switch for Language -->
+      <div class="toggle-container" id="lang-toggle-btn">
+        <span class="toggle-option" id="toggle-opt-en">EN</span>
+        <span class="toggle-option active" id="toggle-opt-np">ने</span>
+        <div class="toggle-slider" id="toggle-slider-el"></div>
+      </div>
+
+      <!-- Theme switch button -->
+      <button class="icon-button" id="theme-btn" title="Toggle Dark/Light Mode">
+        <!-- Sun icon -->
+        <svg id="theme-icon-sun" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <!-- Moon icon -->
+        <svg id="theme-icon-moon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+
+      <!-- Menu Button (Mobile) -->
+      <button class="icon-button mobile-menu-btn" id="mobile-menu-toggle">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Body -->
+  <div class="app-body">
+    <!-- Mobile overlay -->
+    <div class="sidebar-overlay" id="sidebar-overlay-el"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar-el">
+      <div class="search-container">
+        <div class="search-wrapper">
+          <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" id="search-input-el" placeholder="खोज्नुहोस् (धारा, कुञ्जी शब्द)...">
+          <button class="clear-search-btn" id="clear-search-btn" style="display: none;">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Area (Dynamic) -->
+      <nav class="navigation-list" id="nav-list-el">
+        <!-- Static Items -->
+        <div class="nav-item active" id="nav-preamble-btn">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span class="nav-text-en" style="display:none;">Preamble</span>
+          <span class="nav-text-np font-nep">प्रस्तावना</span>
+        </div>
+
+        <!-- Dynamic Parts/Articles will load here -->
+        <div id="dynamic-nav-container"></div>
+      </nav>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="viewer-panel" id="viewer-panel-el">
+      <div class="content-container loaded" id="content-container-el">
+        <!-- Default content: Preamble -->
+        <div id="content-view">
+          <div class="skeleton-loader" id="skeleton-loader-el" style="display: none;">
+            <div class="skeleton skeleton-meta"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-card"></div>
+            <div class="skeleton skeleton-clause"></div>
+            <div class="skeleton skeleton-clause"></div>
+          </div>
+          <div id="actual-content-el">
+            <!-- Dynamically Rendered Content -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JavaScript Application Logic -->
+  <script>
+    // State Management
+    let datasetIndex = null;
+    let currentLanguage = 'np'; // 'en' or 'np'
+    let activeRoute = 'preamble'; // 'preamble' or 'partX-articleY'
+    let currentSearchQuery = '';
+
+    // Elements cache
+    const el = {
+      body: document.body,
+      logoBtn: document.getElementById('logo-btn'),
+      langToggleBtn: document.getElementById('lang-toggle-btn'),
+      toggleOptEn: document.getElementById('toggle-opt-en'),
+      toggleOptNp: document.getElementById('toggle-opt-np'),
+      toggleSlider: document.getElementById('toggle-slider-el'),
+      themeBtn: document.getElementById('theme-btn'),
+      themeIconSun: document.getElementById('theme-icon-sun'),
+      themeIconMoon: document.getElementById('theme-icon-moon'),
+      mobileMenuToggle: document.getElementById('mobile-menu-toggle'),
+      sidebar: document.getElementById('sidebar-el'),
+      sidebarOverlay: document.getElementById('sidebar-overlay-el'),
+      searchInput: document.getElementById('search-input-el'),
+      clearSearchBtn: document.getElementById('clear-search-btn'),
+      navPreambleBtn: document.getElementById('nav-preamble-btn'),
+      dynamicNavContainer: document.getElementById('dynamic-nav-container'),
+      skeletonLoader: document.getElementById('skeleton-loader-el'),
+      actualContent: document.getElementById('actual-content-el'),
+      contentContainer: document.getElementById('content-container-el')
+    };
+
+    // Initialize Application
+    async function init() {
+      setupEventListeners();
+      setupTheme();
+      await loadDataset();
+      handleHashRouting();
+    }
+
+    // Setup Theme (Dark / Light Mode)
+    function setupTheme() {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      updateThemeIcon(savedTheme);
+    }
+
+    function toggleTheme() {
+      const currentTheme = document.documentElement.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      updateThemeIcon(newTheme);
+    }
+
+    // Adjust theme icons
+    function updateThemeIcon(theme) {
+      if (theme === 'dark') {
+        el.themeIconSun.style.display = 'block';
+        el.themeIconMoon.style.display = 'none';
+      } else {
+        el.themeIconSun.style.display = 'none';
+        el.themeIconMoon.style.display = 'block';
+      }
+    }
+
+    // Setup Event Listeners
+    function setupEventListeners() {
+      // Logo Click
+      el.logoBtn.addEventListener('click', () => {
+        window.location.hash = 'preamble';
+        closeSidebarOnMobile();
+      });
+
+      // Language Switcher
+      el.langToggleBtn.addEventListener('click', toggleLanguage);
+
+      // Theme Switcher
+      el.themeBtn.addEventListener('click', toggleTheme);
+
+      // Mobile Menu Trigger
+      el.mobileMenuToggle.addEventListener('click', toggleSidebarMobile);
+      el.sidebarOverlay.addEventListener('click', closeSidebarOnMobile);
+
+      // Static Preamble Nav Click
+      el.navPreambleBtn.addEventListener('click', () => {
+        window.location.hash = 'preamble';
+        closeSidebarOnMobile();
+      });
+
+      // Search input listener
+      let searchTimeout;
+      el.searchInput.addEventListener('input', (e) => {
+        clearTimeout(searchTimeout);
+        searchTimeout = setTimeout(() => {
+          handleSearch(e.target.value);
+        }, 150);
+      });
+
+      // Clear search
+      el.clearSearchBtn.addEventListener('click', () => {
+        el.searchInput.value = '';
+        handleSearch('');
+        el.searchInput.focus();
+      });
+
+      // Hash Routing Change
+      window.addEventListener('hashchange', handleHashRouting);
+    }
+
+    // Toggle Language (EN / नेपाली)
+    function toggleLanguage() {
+      currentLanguage = currentLanguage === 'en' ? 'np' : 'en';
+      
+      // Update UI classes and components
+      if (currentLanguage === 'en') {
+        el.body.classList.remove('lang-np');
+        el.body.classList.add('lang-en');
+        el.toggleOptEn.classList.add('active');
+        el.toggleOptNp.classList.remove('active');
+        
+        // Update Search placeholder
+        el.searchInput.placeholder = "Search articles, keywords...";
+        
+        // Show English text in static nav
+        document.querySelectorAll('.nav-text-en').forEach(item => item.style.display = 'inline');
+        document.querySelectorAll('.nav-text-np').forEach(item => item.style.display = 'none');
+      } else {
+        el.body.classList.remove('lang-en');
+        el.body.classList.add('lang-np');
+        el.toggleOptEn.classList.remove('active');
+        el.toggleOptNp.classList.add('active');
+        
+        // Update Search placeholder
+        el.searchInput.placeholder = "खोज्नुहोस् (धारा, कुञ्जी शब्द)...";
+        
+        // Show Nepali text in static nav
+        document.querySelectorAll('.nav-text-en').forEach(item => item.style.display = 'none');
+        document.querySelectorAll('.nav-text-np').forEach(item => item.style.display = 'inline');
+      }
+
+      // Re-render sidebar/search list and detail view with new language
+      renderSidebar();
+      renderActiveView();
+    }
+
+    // Fetch and Load Core dataset index (index.json)
+    async function loadDataset() {
+      try {
+        const response = await fetch('index.json');
+        if (!response.ok) {
+          throw new Error('Failed to load constitution index');
+        }
+        datasetIndex = await response.json();
+        renderSidebar();
+      } catch (err) {
+        console.error(err);
+        el.actualContent.innerHTML = `
+          <div class="empty-state">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <h3>Unable to load dataset</h3>
+            <p>Please make sure you are running a local web server (e.g. <code>python -m http.server</code> or npm dev server) to allow loading JSON files.</p>
+          </div>
+        `;
+      }
+    }
+
+    // Handle Hash Routing
+    function handleHashRouting() {
+      const hash = window.location.hash.replace('#', '') || 'preamble';
+      activeRoute = hash;
+
+      // Update Active Nav Highlight
+      updateNavSelection();
+
+      // Load specific content based on route
+      loadRouteContent(activeRoute);
+    }
+
+    // Update selection indicators
+    function updateNavSelection() {
+      el.navPreambleBtn.classList.remove('active');
+      document.querySelectorAll('.part-header').forEach(item => item.classList.remove('active'));
+      document.querySelectorAll('.article-nav-item').forEach(item => item.classList.remove('active'));
+      document.querySelectorAll('.search-result-item').forEach(item => item.classList.remove('active'));
+
+      if (activeRoute === 'preamble') {
+        el.navPreambleBtn.classList.add('active');
+      } else {
+        const activeNavEl = document.getElementById(`nav-link-${activeRoute}`);
+        if (activeNavEl) {
+          activeNavEl.classList.add('active');
+          const accordion = activeNavEl.closest('.part-accordion');
+          if (accordion && !accordion.classList.contains('expanded')) {
+            toggleAccordion(accordion);
+          }
+          activeNavEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+
+        const searchResultEl = document.getElementById(`search-res-${activeRoute}`);
+        if (searchResultEl) {
+          searchResultEl.classList.add('active');
+        }
+      }
+    }
+
+    // Fetch and load file contents dynamically
+    let currentLoadedData = null;
+    
+    async function loadRouteContent(route) {
+      el.actualContent.style.opacity = '0';
+      el.skeletonLoader.style.display = 'flex';
+
+      try {
+        if (route === 'preamble') {
+          const res = await fetch(datasetIndex.preamble.file);
+          if (!res.ok) throw new Error('Failed to load preamble details');
+          currentLoadedData = await res.json();
+        } else {
+          const match = route.match(/^part(\d+)-article(\d+)$/);
+          if (match) {
+            const partNum = parseInt(match[1]);
+            const artNum = parseInt(match[2]);
+            
+            const part = datasetIndex.parts.find(p => p.part_number === partNum);
+            const article = part ? part.articles.find(a => a.article_number === artNum) : null;
+            
+            if (article) {
+              const res = await fetch(article.file);
+              if (!res.ok) throw new Error(`Failed to load Article ${artNum}`);
+              currentLoadedData = await res.json();
+            } else {
+              throw new Error('Article not found in dataset');
+            }
+          } else {
+            throw new Error('Invalid route format');
+          }
+        }
+
+        renderActiveView();
+      } catch (err) {
+        console.error(err);
+        el.actualContent.innerHTML = `
+          <div class="empty-state">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <h3>Error loading content</h3>
+            <p>${err.message}</p>
+          </div>
+        `;
+        el.skeletonLoader.style.display = 'none';
+        el.actualContent.style.opacity = '1';
+      }
+    }
+
+    // Render active view in main viewer
+    function renderActiveView() {
+      if (!currentLoadedData) return;
+
+      const isEnglish = currentLanguage === 'en';
+      let html = '';
+
+      el.contentContainer.classList.remove('loaded');
+
+      if (activeRoute === 'preamble') {
+        const title = isEnglish ? currentLoadedData.title : currentLoadedData.titleNp;
+        const summary = isEnglish ? currentLoadedData.summary : currentLoadedData.summaryNp;
+        
+        html += `
+          <div class="content-meta">
+            ${isEnglish ? 'Preface' : 'प्रस्तावना खण्ड'}
+          </div>
+          <h1 class="content-title">${title}</h1>
+        `;
+
+        if (summary) {
+          html += `
+            <div class="summary-card">
+              <div class="summary-title">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                ${isEnglish ? 'Summary' : 'संक्षिप्त सार'}
+              </div>
+              <div class="summary-text">${highlightSearchTerms(summary)}</div>
+            </div>
+          `;
+        }
+
+        html += `<ul class="clause-list">`;
+        currentLoadedData.content.forEach((item) => {
+          const text = isEnglish ? item.text : item.textNp;
+          html += `
+            <li class="clause-item">
+              <div class="clause-text">${highlightSearchTerms(text)}</div>
+            </li>
+          `;
+        });
+        html += `</ul>`;
+
+        if (currentLoadedData.keywords && currentLoadedData.keywords.length > 0) {
+          html += `
+            <div class="keywords-container">
+              <span class="keywords-label">${isEnglish ? 'Keywords:' : 'कुञ्जी शब्दहरू:'}</span>
+              ${currentLoadedData.keywords.map(kw => `
+                <span class="keyword-tag" onclick="triggerTagSearch('${kw.replace(/'/g, "\\'")}')">${highlightSearchTerms(kw)}</span>
+              `).join('')}
+            </div>
+          `;
+        }
+      } else {
+        const title = isEnglish ? currentLoadedData.title : currentLoadedData.titleNp;
+        const summary = isEnglish ? currentLoadedData.summary : currentLoadedData.summaryNp;
+        
+        const part = datasetIndex.parts.find(p => p.part_number === currentLoadedData.part_number);
+        const partTitle = part ? (isEnglish ? part.title : part.titleNp || 'अध्याय') : '';
+
+        html += `
+          <div class="content-meta">
+            ${isEnglish ? `Part ${currentLoadedData.part_number}` : `भाग ${nepalNumber(currentLoadedData.part_number)}`}
+            <span class="divider"></span>
+            ${partTitle}
+          </div>
+          <h1 class="content-title">
+            ${isEnglish ? `Article ${currentLoadedData.article_number}: ${title}` : `धारा ${nepalNumber(currentLoadedData.article_number)}: ${title}`}
+          </h1>
+        `;
+
+        if (summary) {
+          html += `
+            <div class="summary-card">
+              <div class="summary-title">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                ${isEnglish ? 'Summary' : 'संक्षिप्त सार'}
+              </div>
+              <div class="summary-text">${highlightSearchTerms(summary)}</div>
+            </div>
+          `;
+        }
+
+        html += `<ul class="clause-list">`;
+        currentLoadedData.content.forEach((item) => {
+          const text = isEnglish ? item.text : item.textNp;
+          
+          if (item.type === 'clause') {
+            const numLabel = isEnglish ? `(${item.clause_number})` : `(${nepalNumber(item.clause_number)})`;
+            html += `
+              <li class="clause-item">
+                <div class="clause-number">${numLabel}</div>
+                <div class="clause-text">${highlightSearchTerms(text)}</div>
+              </li>
+            `;
+          } else {
+            html += `
+              <li class="clause-item" style="padding-left: 2.5rem;">
+                <div class="clause-text">${highlightSearchTerms(text)}</div>
+              </li>
+            `;
+          }
+        });
+        html += `</ul>`;
+
+        if (currentLoadedData.keywords && currentLoadedData.keywords.length > 0) {
+          html += `
+            <div class="keywords-container">
+              <span class="keywords-label">${isEnglish ? 'Keywords:' : 'कुञ्जी शब्दहरू:'}</span>
+              ${currentLoadedData.keywords.map(kw => `
+                <span class="keyword-tag" onclick="triggerTagSearch('${kw.replace(/'/g, "\\'")}')">${highlightSearchTerms(kw)}</span>
+              `).join('')}
+            </div>
+          `;
+        }
+      }
+
+      el.actualContent.innerHTML = html;
+      
+      setTimeout(() => {
+        el.skeletonLoader.style.display = 'none';
+        el.actualContent.style.opacity = '1';
+        el.contentContainer.classList.add('loaded');
+      }, 80);
+    }
+
+    // Highlight search terms
+    function highlightSearchTerms(text) {
+      if (!currentSearchQuery) return text;
+      const escapedQuery = currentSearchQuery.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+      const regex = new RegExp(`(${escapedQuery})`, 'gi');
+      return text.replace(regex, '<span class="highlight">$1</span>');
+    }
+
+    // Convert digits to Nepali numerals
+    function nepalNumber(num) {
+      const numerals = {
+        '0': '०', '1': '१', '2': '२', '3': '३', '4': '४',
+        '5': '५', '6': '६', '7': '७', '8': '८', '9': '९'
+      };
+      return num.toString().split('').map(digit => numerals[digit] || digit).join('');
+    }
+
+    // Render the Sidebar Accordions
+    function renderSidebar() {
+      if (!datasetIndex) return;
+
+      const isEnglish = currentLanguage === 'en';
+
+      const preambleTextEn = el.navPreambleBtn.querySelector('.nav-text-en');
+      const preambleTextNp = el.navPreambleBtn.querySelector('.nav-text-np');
+      if (isEnglish) {
+        preambleTextEn.style.display = 'inline';
+        preambleTextNp.style.display = 'none';
+      } else {
+        preambleTextEn.style.display = 'none';
+        preambleTextNp.style.display = 'inline';
+      }
+
+      if (currentSearchQuery) {
+        renderSearchResults();
+        return;
+      }
+
+      let html = '';
+      datasetIndex.parts.forEach((part) => {
+        const partTitle = isEnglish ? part.title : part.titleNp || `भाग ${nepalNumber(part.part_number)}`;
+        const partLabel = isEnglish ? `Part ${part.part_number}` : `भाग ${nepalNumber(part.part_number)}`;
+        
+        html += `
+          <div class="part-accordion" id="accordion-part-${part.part_number}">
+            <div class="part-header" onclick="handleAccordionClick(${part.part_number})">
+              <div class="part-header-left">
+                <span class="part-header-number">${partLabel}</span>
+                <span class="part-header-title">${partTitle}</span>
+              </div>
+              <svg class="part-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </div>
+            <div class="part-articles-list">
+              ${part.articles.map(article => {
+                const artRoute = `part${part.part_number}-article${article.article_number}`;
+                const artTitle = isEnglish ? article.title : article.titleNp;
+                const artLabel = isEnglish ? `Article ${article.article_number}` : `धारा ${nepalNumber(article.article_number)}`;
+                
+                return `
+                  <div class="article-nav-item" id="nav-link-${artRoute}" onclick="navigateToRoute('${artRoute}')">
+                    <span class="article-nav-number">${artLabel}</span>
+                    <span class="article-nav-title">${artTitle}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      });
+
+      el.dynamicNavContainer.innerHTML = html;
+      updateNavSelection();
+    }
+
+    // Expand / collapse accordion
+    function handleAccordionClick(partNum) {
+      const accordionEl = document.getElementById(`accordion-part-${partNum}`);
+      if (accordionEl) {
+        toggleAccordion(accordionEl);
+      }
+    }
+
+    function toggleAccordion(accordionEl) {
+      const isExpanded = accordionEl.classList.contains('expanded');
+      
+      document.querySelectorAll('.part-accordion').forEach(acc => {
+        acc.classList.remove('expanded');
+        acc.querySelector('.part-articles-list').style.maxHeight = null;
+      });
+
+      if (!isExpanded) {
+        accordionEl.classList.add('expanded');
+        const listEl = accordionEl.querySelector('.part-articles-list');
+        listEl.style.maxHeight = listEl.scrollHeight + "px";
+      }
+    }
+
+    // In-memory Client Search
+    function handleSearch(query) {
+      currentSearchQuery = query.trim();
+      
+      if (currentSearchQuery) {
+        el.clearSearchBtn.style.display = 'flex';
+      } else {
+        el.clearSearchBtn.style.display = 'none';
+      }
+
+      renderSidebar();
+    }
+
+    // Render search list in sidebar
+    function renderSearchResults() {
+      const isEnglish = currentLanguage === 'en';
+      const q = currentSearchQuery.toLowerCase();
+      const results = [];
+
+      // 1. Preamble Search
+      const preTitle = isEnglish ? datasetIndex.preamble.title : datasetIndex.preamble.titleNp;
+      const preSummary = isEnglish ? datasetIndex.preamble.summary : datasetIndex.preamble.summaryNp;
+      const preKeywords = datasetIndex.preamble.keywords || [];
+
+      const preTitleMatch = preTitle.toLowerCase().includes(q);
+      const preSummaryMatch = preSummary ? preSummary.toLowerCase().includes(q) : false;
+      const preKeywordsMatch = preKeywords.some(k => k.toLowerCase().includes(q));
+
+      if (preTitleMatch || preSummaryMatch || preKeywordsMatch) {
+        results.push({
+          route: 'preamble',
+          type: 'preamble',
+          title: preTitle,
+          snippet: preSummary || '',
+          score: preTitleMatch ? 10 : (preKeywordsMatch ? 5 : 2)
+        });
+      }
+
+      // 2. Articles Search
+      datasetIndex.parts.forEach(part => {
+        part.articles.forEach(article => {
+          const title = isEnglish ? article.title : article.titleNp;
+          const summary = isEnglish ? article.summary : article.summaryNp;
+          const keywords = article.keywords || [];
+          const artNumStr = article.article_number.toString();
+
+          const artNumMatch = artNumStr === q || `article ${artNumStr}` === q || `धारा ${nepalNumber(artNumStr)}` === q;
+          const titleMatch = title.toLowerCase().includes(q);
+          const summaryMatch = summary ? summary.toLowerCase().includes(q) : false;
+          const keywordsMatch = keywords.some(k => k.toLowerCase().includes(q));
+
+          if (artNumMatch || titleMatch || summaryMatch || keywordsMatch) {
+            let snippetText = summary || '';
+            if (keywordsMatch && !summaryMatch) {
+              const matchedKw = keywords.filter(k => k.toLowerCase().includes(q)).slice(0, 3).join(', ');
+              snippetText = `${isEnglish ? 'Keywords' : 'कुञ्जी शब्दहरू'}: ${matchedKw} — ${snippetText}`;
+            }
+
+            results.push({
+              route: `part${part.part_number}-article${article.article_number}`,
+              type: 'article',
+              idLabel: isEnglish ? `P.${part.part_number} | Art.${article.article_number}` : `भाग ${nepalNumber(part.part_number)} | धारा ${nepalNumber(article.article_number)}`,
+              title: title,
+              snippet: snippetText,
+              score: artNumMatch ? 20 : (titleMatch ? 10 : (keywordsMatch ? 5 : 2))
+            });
+          }
+        });
+      });
+
+      // Sort by relevance score
+      results.sort((a, b) => b.score - a.score);
+
+      let html = `
+        <div class="search-results-header">
+          <span>${isEnglish ? 'Search Results' : 'खोज परिणामहरू'}</span>
+          <span>${results.length} ${isEnglish ? 'found' : 'भेटिए'}</span>
+        </div>
+        <div class="search-results-list">
+      `;
+
+      if (results.length === 0) {
+        html += `
+          <div style="padding: 2rem 1rem; text-align: center; color: var(--text-muted); font-size: 0.85rem;">
+            ${isEnglish ? 'No matches found.' : 'कुनै परिणाम फेला परेन।'}
+          </div>
+        `;
+      } else {
+        results.forEach(res => {
+          const typeBadge = res.type === 'preamble' 
+            ? `<span class="search-result-type preamble-type">${isEnglish ? 'Preamble' : 'प्रस्तावना'}</span>`
+            : `<span class="search-result-type article-type">${res.idLabel}</span>`;
+
+          html += `
+            <div class="search-result-item" id="search-res-${res.route}" onclick="navigateToRoute('${res.route}')">
+              <div class="search-result-header-row">
+                ${typeBadge}
+              </div>
+              <div class="search-result-title">${highlightSearchTerms(res.title)}</div>
+              <div class="search-result-snippet">${highlightSearchTerms(res.snippet)}</div>
+            </div>
+          `;
+        });
+      }
+
+      html += `</div>`;
+      el.dynamicNavContainer.innerHTML = html;
+      updateNavSelection();
+    }
+
+    // Tag click triggers search
+    function triggerTagSearch(keyword) {
+      el.searchInput.value = keyword;
+      handleSearch(keyword);
+      if (window.innerWidth <= 768) {
+        toggleSidebarMobile();
+      }
+    }
+
+    // Route transitions
+    function navigateToRoute(route) {
+      window.location.hash = route;
+      closeSidebarOnMobile();
+    }
+
+    // Mobile Navigation Controls
+    function toggleSidebarMobile() {
+      const isOpen = el.sidebar.classList.contains('open');
+      if (isOpen) {
+        closeSidebarOnMobile();
+      } else {
+        el.sidebar.classList.add('open');
+        el.sidebarOverlay.classList.add('open');
+      }
+    }
+
+    function closeSidebarOnMobile() {
+      el.sidebar.classList.remove('open');
+      el.sidebarOverlay.classList.remove('open');
+    }
+
+    // Run
+    window.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
