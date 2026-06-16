@@ -47,7 +47,14 @@ The root index maps the title, preamble location, and an array of constitution p
   "preamble": {
     "title": "Preamble",
     "file": "articles/preamble.json",
-    "titleNp": "प्रस्तावना"
+    "titleNp": "प्रस्तावना",
+    "summary": "We, the sovereign people of Nepal, ...",
+    "summaryNp": "हामी, नेपालका सार्वभौम जनताले, ...",
+    "keywords": [
+      "democracy",
+      "republic",
+      "..."
+    ]
   },
   "parts": [
     {
@@ -59,7 +66,14 @@ The root index maps the title, preamble location, and an array of constitution p
           "article_number": 1,
           "title": "Constitution as the fundamental law",
           "titleNp": "संविधान मूल कानून",
-          "file": "articles/part1/article1.json"
+          "file": "articles/part1/article1.json",
+          "summary": "This Constitution is the fundamental law of Nepal...",
+          "summaryNp": "यो संविधान नेपालको मूलकानून हो...",
+          "keywords": [
+            "1",
+            "constitution",
+            "..."
+          ]
         }
       ]
     }
@@ -78,12 +92,19 @@ The root index maps the title, preamble location, and an array of constitution p
       "text": "We, the Sovereign People of Nepal, ...",
       "textNp": "हामी सार्वभौमसत्तासम्पन्न नेपाली जनता; ..."
     }
+  ],
+  "summary": "We, the sovereign people of Nepal, ...",
+  "summaryNp": "हामी, नेपालका सार्वभौम जनताले, ...",
+  "keywords": [
+    "democracy",
+    "republic",
+    "..."
   ]
 }
 ```
 
 ### Article Schema (`articles/partX/articleY.json`)
-Each article is defined by its metadata and an array of content blocks representing clauses or sub-sections.
+Each article is defined by its metadata, an array of content blocks representing clauses or sub-sections, summaries, and keywords.
 
 ```json
 {
@@ -104,6 +125,13 @@ Each article is defined by its metadata and an array of content blocks represent
       "text": "It shall be the duty of every person to observe this Constitution.",
       "textNp": "(२) यस संविधानको पालना गर्नु प्रत्येक व्यत्तिको कर्तव्य हुनेछ ।"
     }
+  ],
+  "summary": "This Constitution is the fundamental law of Nepal...",
+  "summaryNp": "यो संविधान नेपालको मूलकानून हो...",
+  "keywords": [
+    "1",
+    "constitution",
+    "..."
   ]
 }
 ```
@@ -124,7 +152,7 @@ Contributions are welcome! If you notice typos, incorrect translations, missing 
    - Ensure all edited JSON files are valid and well-formatted.
    - Maintain the existing indentation (typically 2 spaces).
 4. **Bilingual Updates**:
-   - When correcting content, ensure both English (`text` / `title`) and Nepali (`textNp` / `titleNp`) fields are corrected if applicable.
+   - When correcting content, ensure both English (`text` / `title` / `summary`) and Nepali (`textNp` / `titleNp` / `summaryNp`) fields, as well as `keywords`, are corrected/updated if applicable.
    - Use official government sources (such as the Law Commission of Nepal) for text verification.
 5. **Sync the Index**:
    - If an article's title, number, or path changes, make sure to update both the individual article file and its reference inside `index.json`.
